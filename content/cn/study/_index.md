@@ -8,6 +8,7 @@
 
 1. 2026-06-08 [Money and Banking（货币经济学课程笔记）](https://yalinliu.org/books/monetary-economics/)
 2. 2026-12-13 [财务会计中的历史成本原则（Cost Principle）]({{< relref "cost-principle.md" >}})
+3. 2026-12-13 [会计恒等式中的负债（Liabilities）]({{< relref "accounting-liabilities.md" >}})
 
 ### 微观经济学
 
