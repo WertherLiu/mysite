@@ -10,6 +10,7 @@
 2. 2026-12-13 [财务会计中的历史成本原则（Cost Principle）]({{< relref "cost-principle.md" >}})
 3. 2026-12-13 [会计恒等式中的负债（Liabilities）]({{< relref "accounting-liabilities.md" >}})
 4. 2026-12-13 [应收账款与服务收入：一笔赊销服务交易]({{< relref "accounts-receivable-service-revenue.md" >}})
+5. 2026-12-13 [股票技术分析中的倒碗与三角旗]({{< relref "chart-patterns-rounding-top-pennant.md" >}})
 
 ### 微观经济学
 
