@@ -11,6 +11,7 @@
 3. 2026-12-13 [会计恒等式中的负债（Liabilities）]({{< relref "accounting-liabilities.md" >}})
 4. 2026-12-13 [应收账款与服务收入：一笔赊销服务交易]({{< relref "accounts-receivable-service-revenue.md" >}})
 5. 2026-12-13 [股票技术分析中的倒碗与三角旗]({{< relref "chart-patterns-rounding-top-pennant.md" >}})
+6. 2026-12-13 [股票技术分析中的阻力区、支撑区与多头信号]({{< relref "support-resistance-bullish-signals.md" >}})
 
 ### 微观经济学
 
