@@ -15,6 +15,7 @@
 7. 2026-12-13 [为什么技术分析可能失效？利润最大化与有效市场假说]({{< relref "technical-analysis-market-efficiency.md" >}})
 
 8. 2026-12-13 [财务会计中的预付费用与预收收入（Prepaid Expenses & Unearned Revenues）]({{< relref "prepaid-expenses-unearned-revenues.md" >}})
+9. 2026-12-13 [会计工作底稿中净利润的填列（Net Income in a Worksheet）]({{< relref "net-income-worksheet.md" >}})
 
 ### 微观经济学
 
