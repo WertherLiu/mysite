@@ -22,13 +22,11 @@ categories: ["经济学"]
 
 基本会计恒等式为：
 
+<div>
 $$
-\underbrace{\text{Assets}}_{\text{资产}}
-=
-\underbrace{\text{Liabilities}}_{\text{负债}}
-+
-\underbrace{\text{Stockholders' Equity}}_{\text{股东权益}}
+\underbrace{\text{Assets}}_{\text{资产}} = \underbrace{\text{Liabilities}}_{\text{负债}} + \underbrace{\text{Stockholders' Equity}}_{\text{股东权益}}
 $$
+</div>
 
 可以从两个角度理解这一恒等式：
 
@@ -42,13 +40,11 @@ $$
 
 例如，某企业成立时，股东投入60万元，同时向银行借款40万元。
 
+<div>
 $$
-\underbrace{100}_{\text{资产}}
-=
-\underbrace{40}_{\text{负债}}
-+
-\underbrace{60}_{\text{股东权益}}
+\underbrace{100}_{\text{资产}} = \underbrace{40}_{\text{负债}} + \underbrace{60}_{\text{股东权益}}
 $$
+</div>
 
 企业虽然拥有100万元资产，但银行拥有40万元的债权。在按账面价值清偿负债之后，剩余的60万元才属于股东权益。
 
