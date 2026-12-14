@@ -22,6 +22,7 @@
 13. 2026-12-14 [财务会计中的销货退回与折让（Sales Returns and Allowances）]({{< relref "sales-returns-allowances.md" >}})
 14. 2026-12-14 [财务会计中的结账分录（Closing Entries）]({{< relref "closing-entries.md" >}})
 15. 2026-12-14 [财务会计中的商品流通企业（Merchandising Company）]({{< relref "merchandising-company.md" >}})
+16. 2026-12-14 [财务会计中的成本与市价孰低法（Lower-of-Cost-or-Market）]({{< relref "lower-of-cost-or-market.md" >}})
 
 ### 微观经济学
 
