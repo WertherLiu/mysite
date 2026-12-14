@@ -20,6 +20,7 @@
 11. 2026-12-14 [财务会计中的 FOB Shipping Point 与 FOB Destination]({{< relref "fob-shipping-terms.md" >}})
 12. 2026-12-14 [财务会计中的购货折扣条款及隐含融资成本（Purchase Discounts Terms）]({{< relref "purchase-discounts.md" >}})
 13. 2026-12-14 [财务会计中的销货退回与折让（Sales Returns and Allowances）]({{< relref "sales-returns-allowances.md" >}})
+14. 2026-12-14 [财务会计中的结账分录（Closing Entries）]({{< relref "closing-entries.md" >}})
 
 ### 微观经济学
 
