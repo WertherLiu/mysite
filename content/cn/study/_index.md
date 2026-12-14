@@ -16,6 +16,7 @@
 
 8. 2026-12-13 [财务会计中的预付费用与预收收入（Prepaid Expenses & Unearned Revenues）]({{< relref "prepaid-expenses-unearned-revenues.md" >}})
 9. 2026-12-13 [会计工作底稿中净利润的填列（Net Income in a Worksheet）]({{< relref "net-income-worksheet.md" >}})
+10. 2026-12-14 [财务会计中的永续盘存制与定期盘存制（Inventory Systems）]({{< relref "inventory-systems.md" >}})
 
 ### 微观经济学
 
