@@ -1,0 +1,833 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "财务会计",
+    "section": "",
+    "text": "前言\n本书由个人网站“学习—经济学”栏目中的 13 篇财务会计学习笔记整理而成，保留原有案例、会计分录、公式及中英文术语，按知识体系重新编排。内容采用课程中的简化教学口径，适用于财务会计课程学习与期中复习。",
+    "crumbs": [
+      "前言"
+    ]
+  },
+  {
+    "objectID": "index.html#会计基础",
+    "href": "index.html#会计基础",
+    "title": "财务会计",
+    "section": "会计基础",
+    "text": "会计基础\n\n财务会计中的历史成本原则（Cost Principle）\n会计恒等式中的负债（Liabilities）\n应收账款与服务收入：一笔赊销服务交易",
+    "crumbs": [
+      "前言"
+    ]
+  },
+  {
+    "objectID": "index.html#会计循环与期末处理",
+    "href": "index.html#会计循环与期末处理",
+    "title": "财务会计",
+    "section": "会计循环与期末处理",
+    "text": "会计循环与期末处理\n\n财务会计中的预付费用与预收收入（Prepaid Expenses & Unearned Revenues）\n会计工作底稿中净利润的填列（Net Income in a Worksheet）\n财务会计中的结账分录（Closing Entries）",
+    "crumbs": [
+      "前言"
+    ]
+  },
+  {
+    "objectID": "index.html#商品流通与存货会计",
+    "href": "index.html#商品流通与存货会计",
+    "title": "财务会计",
+    "section": "商品流通与存货会计",
+    "text": "商品流通与存货会计\n\n财务会计中的商品流通企业（Merchandising Company）\n财务会计中的永续盘存制与定期盘存制（Inventory Systems）\n财务会计中的 FOB Shipping Point 与 FOB Destination\n财务会计中的购货折扣条款及隐含融资成本（Purchase Discounts Terms）\n财务会计中的销货退回与折让（Sales Returns and Allowances）\n财务会计中的成本与市价孰低法（Lower-of-Cost-or-Market）",
+    "crumbs": [
+      "前言"
+    ]
+  },
+  {
+    "objectID": "index.html#综合复习",
+    "href": "index.html#综合复习",
+    "title": "财务会计",
+    "section": "综合复习",
+    "text": "综合复习\n\n期中复习题目\n\n返回个人网站 · 学习—经济学",
+    "crumbs": [
+      "前言"
+    ]
+  },
+  {
+    "objectID": "chapters/01-cost-principle.html",
+    "href": "chapters/01-cost-principle.html",
+    "title": "1  财务会计中的历史成本原则（Cost Principle）",
+    "section": "",
+    "text": "1.1 如何理解成本原则？\nCost Principle（成本原则），也称为 Historical Cost Principle（历史成本原则），是指企业应当以取得资产时实际发生的成本作为资产的初始入账价值，而不是以资产当前的市场价值作为入账依据。\n假设一家企业以100万元购买了一块土地，随后土地的市场价格不断上涨。\n尽管土地的市场价值已经上涨至200万元，但按照历史成本计量，企业不会仅仅因为市场价格上涨，就将土地的账面价值调整为200万元。\n这就是课件中第一点的含义：\n资产不仅在购买时按照成本入账，在后续持有期间也以历史成本为计量基础。\n需要注意的是，这并不意味着资产的账面价值永远不变。固定资产折旧、资产减值等仍然可能导致账面价值发生变化。",
+    "crumbs": [
+      "会计基础",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>财务会计中的历史成本原则（Cost Principle）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-cost-principle.html#如何理解成本原则",
+    "href": "chapters/01-cost-principle.html#如何理解成本原则",
+    "title": "1  财务会计中的历史成本原则（Cost Principle）",
+    "section": "",
+    "text": "时间\n历史成本（Historical Cost）\n市场价值（Market Value）\n按历史成本计量的账面价值\n\n\n\n\n2023年\n100万元\n100万元\n100万元\n\n\n2024年\n100万元\n150万元\n100万元\n\n\n2025年\n100万元\n200万元\n100万元\n\n\n\n\n\n\nReported at cost when purchased and also over the time the asset is held.",
+    "crumbs": [
+      "会计基础",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>财务会计中的历史成本原则（Cost Principle）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-cost-principle.html#为什么采用成本原则",
+    "href": "chapters/01-cost-principle.html#为什么采用成本原则",
+    "title": "1  财务会计中的历史成本原则（Cost Principle）",
+    "section": "1.2 为什么采用成本原则？",
+    "text": "1.2 为什么采用成本原则？\n课件中的第二点：\n\nCost easily verified, whereas market value is often subjective.\n\n历史成本容易验证，而市场价值往往具有一定的主观性。\n例如，一家企业以500万元购买了一栋办公楼，这笔交易存在合同、发票、银行付款记录等客观证据。\n但是，如果要估计这栋办公楼当前的市场价值，不同评估机构可能给出550万元、600万元或650万元的估值。\n因此，历史成本具有以下优势：\n\nObjectivity（客观性）：基于真实发生的交易。\nVerifiability（可验证性）：存在相应的交易凭证。\nReliability（可靠性）：减少主观判断和人为操纵的空间。",
+    "crumbs": [
+      "会计基础",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>财务会计中的历史成本原则（Cost Principle）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-cost-principle.html#成本原则的局限性",
+    "href": "chapters/01-cost-principle.html#成本原则的局限性",
+    "title": "1  财务会计中的历史成本原则（Cost Principle）",
+    "section": "1.3 成本原则的局限性",
+    "text": "1.3 成本原则的局限性\n课件最后一句用红色强调：\n\nFair value information may be more useful.\n\n即公允价值信息可能更加有用。\n仍然以上述土地为例，如果投资者希望了解企业目前拥有的资产价值，那么200万元的当前公允价值可能比100万元的历史成本更具有参考意义。\n这实际上体现了会计信息质量中两个目标之间的权衡：\n\n\n\n比较维度\nHistorical Cost（历史成本）\nFair Value（公允价值）\n\n\n\n\n计量依据\n原始交易成本\n计量日的市场条件\n\n\n可验证性\n通常较高\n取决于市场及估值方法\n\n\n信息及时性\n较低\n较高\n\n\n主观判断程度\n通常较低\n可能较高\n\n\n决策相关性\n可能随时间推移而降低\n通常更能反映当前经济状况\n\n\n\n因此，现代财务会计并不完全采用历史成本计量，而是根据不同资产、负债的性质以及适用的会计准则，采用不同的计量方法。\n成本原则背后的核心逻辑，是会计信息的可靠性（Reliability）与相关性（Relevance）之间的权衡（Trade-off）。 历史成本强调客观、可验证的交易信息，而公允价值更强调信息对当前经济决策的价值。",
+    "crumbs": [
+      "会计基础",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>财务会计中的历史成本原则（Cost Principle）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-accounting-liabilities.html",
+    "href": "chapters/02-accounting-liabilities.html",
+    "title": "2  会计恒等式中的负债（Liabilities）",
+    "section": "",
+    "text": "2.1 负债的定义（Liabilities）\n根据课件，负债（Liabilities）的定义是：\n具体而言，负债是企业由于过去发生的交易或事项而承担的现时义务，未来通常需要通过支付现金、转移其他资产或提供商品与服务来履行。\n这里需要重点理解 Claims against assets（对资产的求偿权）。企业虽然拥有资产，但这些资产所对应的经济利益并不全部归属于股东，债权人也拥有一定的求偿权。",
+    "crumbs": [
+      "会计基础",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>会计恒等式中的负债（Liabilities）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-accounting-liabilities.html#负债的定义liabilities",
+    "href": "chapters/02-accounting-liabilities.html#负债的定义liabilities",
+    "title": "2  会计恒等式中的负债（Liabilities）",
+    "section": "",
+    "text": "Claims against assets (debts and obligations).\n对企业资产的求偿权（债务和义务）。",
+    "crumbs": [
+      "会计基础",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>会计恒等式中的负债（Liabilities）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-accounting-liabilities.html#如何从会计恒等式理解负债",
+    "href": "chapters/02-accounting-liabilities.html#如何从会计恒等式理解负债",
+    "title": "2  会计恒等式中的负债（Liabilities）",
+    "section": "2.2 如何从会计恒等式理解负债？",
+    "text": "2.2 如何从会计恒等式理解负债？\n基本会计恒等式为：\n\n\\[\n\\underbrace{\\text{Assets}}_{\\text{资产}} = \\underbrace{\\text{Liabilities}}_{\\text{负债}} + \\underbrace{\\text{Stockholders' Equity}}_{\\text{股东权益}}\n\\]\n\n可以从两个角度理解这一恒等式：\n\n\n\n项目\n经济含义\n\n\n\n\nAssets（资产）\n企业拥有或控制的经济资源\n\n\nLiabilities（负债）\n债权人对企业资产的求偿权\n\n\nStockholders’ Equity（股东权益）\n股东对企业资产的剩余索取权\n\n\n\n等式左侧反映企业控制了多少经济资源，右侧反映债权人和股东对这些经济资源的权利。\n例如，某企业成立时，股东投入60万元，同时向银行借款40万元。\n\n\\[\n\\underbrace{100}_{\\text{资产}} = \\underbrace{40}_{\\text{负债}} + \\underbrace{60}_{\\text{股东权益}}\n\\]\n\n企业虽然拥有100万元资产，但银行拥有40万元的债权。在按账面价值清偿负债之后，剩余的60万元才属于股东权益。\n因此，将会计恒等式变形，可以得到：\n\\[\n\\text{Stockholders' Equity}=\\text{Assets}-\\text{Liabilities}\n\\]\n这也是为什么股东权益被称为剩余索取权（Residual Claim）。",
+    "crumbs": [
+      "会计基础",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>会计恒等式中的负债（Liabilities）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-accounting-liabilities.html#债权人creditors",
+    "href": "chapters/02-accounting-liabilities.html#债权人creditors",
+    "title": "2  会计恒等式中的负债（Liabilities）",
+    "section": "2.3 债权人（Creditors）",
+    "text": "2.3 债权人（Creditors）\n课件对债权人的定义是：\n\nParty to whom money is owed.\n企业对其负有偿还款项义务的一方。\n\n债权人不仅包括银行，还包括尚未收到货款的供应商、尚未收到工资的员工等。\n与股东不同，在企业清算时，债权人的求偿权通常优先于股东的剩余索取权。",
+    "crumbs": [
+      "会计基础",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>会计恒等式中的负债（Liabilities）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-accounting-liabilities.html#常见的负债科目",
+    "href": "chapters/02-accounting-liabilities.html#常见的负债科目",
+    "title": "2  会计恒等式中的负债（Liabilities）",
+    "section": "2.4 常见的负债科目",
+    "text": "2.4 常见的负债科目\n课件列举了以下几种负债：\n\n\n\n\n\n\n\n\n会计科目\n中文名称\n经济含义\n\n\n\n\nAccounts Payable\n应付账款\n已购买商品或服务，但尚未支付的款项\n\n\nNotes Payable\n应付票据\n以书面票据形式确认的偿还义务\n\n\nWages Payable\n应付工资\n员工已经提供劳动，但企业尚未支付的工资\n\n\nSales Tax Payable\n应交销售税\n企业尚未向政府缴纳的销售税\n\n\nReal Estate Payable\n房地产相关应付款\n与房地产有关的尚未支付的款项",
+    "crumbs": [
+      "会计基础",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>会计恒等式中的负债（Liabilities）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-accounting-liabilities.html#负债不等于借款",
+    "href": "chapters/02-accounting-liabilities.html#负债不等于借款",
+    "title": "2  会计恒等式中的负债（Liabilities）",
+    "section": "2.5 负债不等于借款",
+    "text": "2.5 负债不等于借款\n这是理解负债时需要特别注意的一点。借款一定属于负债，但负债不一定来自借款。\n例如，企业赊购价值10万元的原材料，虽然没有向银行借钱，但产生了10万元的应付账款：\n\\[\n\\Delta\\text{Assets}=+10\n\\]\n\\[\n\\Delta\\text{Liabilities}=+10\n\\]\n股东权益保持不变，会计恒等式仍然成立。\n从经济学的角度来看，负债的本质是企业承担的经济义务，以及债权人对企业资产所拥有的求偿权，而不仅仅是企业借入的资金。",
+    "crumbs": [
+      "会计基础",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>会计恒等式中的负债（Liabilities）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-accounts-receivable-service-revenue.html",
+    "href": "chapters/03-accounts-receivable-service-revenue.html",
+    "title": "3  应收账款与服务收入：一笔赊销服务交易",
+    "section": "",
+    "text": "3.1 交易背景（Transaction）\n财务会计课件 E2-4 中，Hanshew Real Estate Agency 于10月6日发生以下交易：\n为 B. Kidman 出售了一栋房屋及其土地，并就已提供的房地产中介服务，向 B. Kidman 开具了 3,200 美元的账单。\n这里的 3,200 美元是中介公司的服务收入，而不是房屋及土地的售价。",
+    "crumbs": [
+      "会计基础",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>应收账款与服务收入：一笔赊销服务交易</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-accounts-receivable-service-revenue.html#交易背景transaction",
+    "href": "chapters/03-accounts-receivable-service-revenue.html#交易背景transaction",
+    "title": "3  应收账款与服务收入：一笔赊销服务交易",
+    "section": "",
+    "text": "Sells a house and lot for B. Kidman; bills B. Kidman $3,200 for realty services provided.",
+    "crumbs": [
+      "会计基础",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>应收账款与服务收入：一笔赊销服务交易</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-accounts-receivable-service-revenue.html#bills-是什么意思",
+    "href": "chapters/03-accounts-receivable-service-revenue.html#bills-是什么意思",
+    "title": "3  应收账款与服务收入：一笔赊销服务交易",
+    "section": "3.2 Bills 是什么意思？",
+    "text": "3.2 Bills 是什么意思？\n这里的 bill 是动词，表示向某人开具账单，要求其支付费用。\n常见表达为 bill somebody for something，即就某项商品或服务向某人收费。\nBill 强调的是开具账单、要求付款，并不意味着已经收到款项。",
+    "crumbs": [
+      "会计基础",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>应收账款与服务收入：一笔赊销服务交易</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-accounts-receivable-service-revenue.html#为什么应收账款accounts-receivable增加",
+    "href": "chapters/03-accounts-receivable-service-revenue.html#为什么应收账款accounts-receivable增加",
+    "title": "3  应收账款与服务收入：一笔赊销服务交易",
+    "section": "3.3 为什么应收账款（Accounts Receivable）增加？",
+    "text": "3.3 为什么应收账款（Accounts Receivable）增加？\n应收账款是企业已经提供商品或服务，但尚未收到款项时，对客户拥有的收款权利。\n在本例中：\n\n房地产中介公司已经完成中介服务。\n公司因此获得了 3,200 美元的服务收入（Service Revenue）。\n客户尚未支付这笔费用。\n公司拥有向客户收取 3,200 美元的权利，因此应收账款增加。\n\n根据权责发生制（Accrual Basis Accounting），在本例中，收入应在服务完成、赚取收入时确认，而不是等到收到现金时才确认。\n10月6日的会计分录（Journal Entry）如下，金额单位为美元：\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nAccounts Receivable（应收账款）\n3,200\n\n\n\nService Revenue（服务收入）\n\n3,200\n\n\n\n应收账款属于资产，增加记借方；服务收入增加记贷方。该交易使资产与股东权益均增加 3,200 美元，负债不变。",
+    "crumbs": [
+      "会计基础",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>应收账款与服务收入：一笔赊销服务交易</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-accounts-receivable-service-revenue.html#如果客户随后支付了款项呢",
+    "href": "chapters/03-accounts-receivable-service-revenue.html#如果客户随后支付了款项呢",
+    "title": "3  应收账款与服务收入：一笔赊销服务交易",
+    "section": "3.4 如果客户随后支付了款项呢？",
+    "text": "3.4 如果客户随后支付了款项呢？\n假设客户于10月15日支付全部款项，则会计分录为：\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nCash（现金）\n3,200\n\n\n\nAccounts Receivable（应收账款）\n\n3,200\n\n\n\n此时，现金增加，应收账款减少，资产总额不变。服务收入不会再次增加，因为收入已经在10月6日确认。",
+    "crumbs": [
+      "会计基础",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>应收账款与服务收入：一笔赊销服务交易</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-accounts-receivable-service-revenue.html#三种常见表达的区别",
+    "href": "chapters/03-accounts-receivable-service-revenue.html#三种常见表达的区别",
+    "title": "3  应收账款与服务收入：一笔赊销服务交易",
+    "section": "3.5 三种常见表达的区别",
+    "text": "3.5 三种常见表达的区别\n\n\n\n\n\n\n\n\n英文表达\n含义\n会计处理\n\n\n\n\nBill a customer\n向客户开具账单（本例为服务已完成、尚未收款）\n应收账款增加\n\n\nReceive cash for services provided\n提供服务并收到现金\n现金增加，收入增加（假设此前未确认收入）\n\n\nCollect accounts receivable\n收回应收账款\n现金增加，应收账款减少\n\n\n\n核心区别：赚取收入与收到现金是两个不同的经济事件，它们不一定发生在同一时间。",
+    "crumbs": [
+      "会计基础",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>应收账款与服务收入：一笔赊销服务交易</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-prepaid-expenses-unearned-revenues.html",
+    "href": "chapters/04-prepaid-expenses-unearned-revenues.html",
+    "title": "4  财务会计中的预付费用与预收收入（Prepaid Expenses & Unearned Revenues）",
+    "section": "",
+    "text": "4.1 预付费用（Prepaid Expenses）\n在权责发生制（Accrual Basis Accounting）下，现金的收付与收入、费用的确认并不一定发生在同一会计期间。预付费用与预收收入均属于递延项目（Deferrals），即现金收付先于费用或收入的确认。因此，企业需要在会计期末进行调整分录（Adjusting Entries）。\n预付费用是指企业已经支付款项，但尚未完全获得或消耗相应经济利益的支出。虽然名称中包含 Expenses，但尚未消耗的部分实际上属于资产（Assets）。\n预付费用所对应的经济利益可以通过两种方式逐渐消耗：\n期末调整分录具有两个目的：",
+    "crumbs": [
+      "会计循环与期末处理",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>财务会计中的预付费用与预收收入（Prepaid Expenses & Unearned Revenues）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-prepaid-expenses-unearned-revenues.html#预付费用prepaid-expenses",
+    "href": "chapters/04-prepaid-expenses-unearned-revenues.html#预付费用prepaid-expenses",
+    "title": "4  财务会计中的预付费用与预收收入（Prepaid Expenses & Unearned Revenues）",
+    "section": "",
+    "text": "消耗方式\n英文\n例子\n\n\n\n\n随时间推移\nWith the passage of time\n预付租金、预付保险费\n\n\n随实际使用\nThrough use\n办公用品、消耗性材料\n\n\n\n\n\n确认本会计期间已经消耗的部分为费用（Expenses）。\n将尚未消耗的成本（Unexpired Costs）继续保留在资产账户中。\n\n\n4.1.1 案例：预付租金\n假设一家企业于1月1日支付全年租金 12,000 美元，租赁服务在一年内均匀消耗。\n1月1日：支付租金\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nPrepaid Rent\n12,000\n\n\n\nCash\n\n12,000\n\n\n\n此时只是将现金转化为预付租金，资产总额不变，也没有确认费用。\n1月31日：调整分录\n经过一个月，企业已消耗价值 1,000 美元的租赁服务。\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nRent Expense\n1,000\n\n\n\nPrepaid Rent\n\n1,000\n\n\n\n调整后，当期租金费用为 1,000 美元，预付租金资产余额为 11,000 美元。\n\n\n4.1.2 不进行调整的影响\n\n\n\n会计项目\n影响\n原因\n\n\n\n\nAssets（资产）\nOverstated（高估）\n已消耗部分仍被记录为资产\n\n\nExpenses（费用）\nUnderstated（低估）\n未确认当期费用\n\n\nNet Income（净利润）\nOverstated（高估）\n费用被低估\n\n\nEquity（所有者权益）\nOverstated（高估）\n净利润被高估",
+    "crumbs": [
+      "会计循环与期末处理",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>财务会计中的预付费用与预收收入（Prepaid Expenses & Unearned Revenues）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-prepaid-expenses-unearned-revenues.html#预收收入unearned-revenues",
+    "href": "chapters/04-prepaid-expenses-unearned-revenues.html#预收收入unearned-revenues",
+    "title": "4  财务会计中的预付费用与预收收入（Prepaid Expenses & Unearned Revenues）",
+    "section": "4.2 预收收入（Unearned Revenues）",
+    "text": "4.2 预收收入（Unearned Revenues）\n预收收入是指企业已经收到客户支付的款项，但尚未提供相应的商品或服务。例如，健身房提前收取会员费、航空公司提前收取机票费用、房东提前收取租金。\n虽然名称中包含 Revenues，但在尚未履行相应义务时，预收收入属于负债（Liabilities）。负债并不一定意味着未来需要偿还现金，也可能意味着企业需要提供商品或服务。\n期末调整分录具有两个目的：\n\n确认已经赚取的收入（Revenue that has been earned）。\n将尚未履行的义务继续保留在负债账户中（Liability that remains）。\n\n这体现了收入确认原则（Revenue Recognition Principle）：企业在履行相应义务时确认收入，而不是单纯在收到现金时确认收入。\n\n4.2.1 案例：预收会员费\n假设一家健身房于1月1日收到全年会员费 1,200 美元，并在一年内均匀提供服务。\n1月1日：收到款项\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nCash\n1,200\n\n\n\nUnearned Revenue\n\n1,200\n\n\n\n资产和负债同时增加 1,200 美元，所有者权益不变。\n1月31日：调整分录\n经过一个月，健身房已经提供价值 100 美元的服务。\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nUnearned Revenue\n100\n\n\n\nService Revenue\n\n100\n\n\n\n调整后，当期服务收入为 100 美元，预收收入负债余额为 1,100 美元。\n\n\n4.2.2 不进行调整的影响\n\n\n\n\n\n\n\n\n会计项目\n影响\n原因\n\n\n\n\nLiabilities（负债）\nOverstated（高估）\n已履行的义务仍被记录为负债\n\n\nRevenues（收入）\nUnderstated（低估）\n未确认已经赚取的收入\n\n\nNet Income（净利润）\nUnderstated（低估）\n收入被低估\n\n\nEquity（所有者权益）\nUnderstated（低估）\n净利润被低估",
+    "crumbs": [
+      "会计循环与期末处理",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>财务会计中的预付费用与预收收入（Prepaid Expenses & Unearned Revenues）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-prepaid-expenses-unearned-revenues.html#预付费用与预收收入的比较",
+    "href": "chapters/04-prepaid-expenses-unearned-revenues.html#预付费用与预收收入的比较",
+    "title": "4  财务会计中的预付费用与预收收入（Prepaid Expenses & Unearned Revenues）",
+    "section": "4.3 预付费用与预收收入的比较",
+    "text": "4.3 预付费用与预收收入的比较\n\n\n\n比较项目\nPrepaid Expenses\nUnearned Revenues\n\n\n\n\n中文名称\n预付费用\n预收收入\n\n\n现金收付\n提前支付现金\n提前收到现金\n\n\n初始账户性质\n资产\n负债\n\n\n调整分录借方（Debit）\nExpense\nUnearned Revenue\n\n\n调整分录贷方（Credit）\nPrepaid Asset\nRevenue\n\n\n调整的本质\n资产减少并确认费用\n负债减少并确认收入\n\n\n调整对净利润的影响\n减少\n增加\n\n\n未调整时资产或负债\n资产高估\n负债高估\n\n\n未调整时净利润及权益\n高估\n低估\n\n\n\n净利润与收入、费用之间的基本关系为：\n\\[\n\\text{Net Income}=\\text{Revenue}-\\text{Expenses}\n\\]\n在其他条件不变的情况下，费用低估会导致净利润及所有者权益高估；收入低估则会导致净利润及所有者权益低估。上述高估或低估均相对于正确调整后的会计金额而言。\n核心区别：预付费用是先支付现金，后确认费用；预收收入是先收到现金，后确认收入。 两者的期末调整均不涉及现金账户，而是为了准确划分本期与未来期间的收入、费用及相应的资产、负债。\n学习资料：财务会计课程 Chapter 3，第18、27页。",
+    "crumbs": [
+      "会计循环与期末处理",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>财务会计中的预付费用与预收收入（Prepaid Expenses & Unearned Revenues）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-net-income-worksheet.html",
+    "href": "chapters/05-net-income-worksheet.html",
+    "title": "5  会计工作底稿中净利润的填列（Net Income in a Worksheet）",
+    "section": "",
+    "text": "5.1 为什么净利润填入利润表的借方？\n在编制会计工作底稿（Worksheet）时，净利润（Net Income）需要同时填入利润表（Income Statement）的借方和资产负债表（Balance Sheet）的贷方。理解这一规则的关键在于区分工作底稿的借贷平衡与正式会计分录的借贷记账规则。\n在工作底稿的利润表部分，收入（Revenues）通常列于贷方，费用（Expenses）通常列于借方。\n净利润的计算公式为：\n\\[\n\\text{Net Income}=\\text{Revenues}-\\text{Expenses}\n\\]\n假设一家企业当期收入为 10,000 美元，费用为 7,000 美元，则净利润为 3,000 美元。\n企业盈利时，贷方合计大于借方合计。因此，将净利润填入借方，可以补足两列之间的差额，使利润表部分的借贷金额相等。\n这并不意味着净利润属于费用，也不意味着净利润具有借方余额。 这里的借方填列仅用于平衡工作底稿。",
+    "crumbs": [
+      "会计循环与期末处理",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>会计工作底稿中净利润的填列（Net Income in a Worksheet）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-net-income-worksheet.html#为什么净利润填入利润表的借方",
+    "href": "chapters/05-net-income-worksheet.html#为什么净利润填入利润表的借方",
+    "title": "5  会计工作底稿中净利润的填列（Net Income in a Worksheet）",
+    "section": "",
+    "text": "Income Statement\nDebit\nCredit\n\n\n\n\nRevenues\n\n10,000\n\n\nExpenses\n7,000\n\n\n\nSubtotal（小计）\n7,000\n10,000\n\n\nNet Income\n3,000\n\n\n\nTotal（合计）\n10,000\n10,000",
+    "crumbs": [
+      "会计循环与期末处理",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>会计工作底稿中净利润的填列（Net Income in a Worksheet）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-net-income-worksheet.html#为什么净利润填入资产负债表的贷方",
+    "href": "chapters/05-net-income-worksheet.html#为什么净利润填入资产负债表的贷方",
+    "title": "5  会计工作底稿中净利润的填列（Net Income in a Worksheet）",
+    "section": "5.2 为什么净利润填入资产负债表的贷方？",
+    "text": "5.2 为什么净利润填入资产负债表的贷方？\n根据会计恒等式：\n\\[\n\\text{Assets}=\\text{Liabilities}+\\text{Equity}\n\\]\n对于股份公司，净利润会增加留存收益（Retained Earnings），进而增加所有者权益（Equity）。在不考虑其他权益变动的情况下：\n\\[\n\\text{Ending Retained Earnings}\n=\\text{Beginning Retained Earnings}+\\text{Net Income}-\\text{Dividends}\n\\]\n所有者权益增加的方向为贷方。因此，工作底稿的资产负债表部分需要将净利润填入贷方。\n延续上面的例子，假设资产为 20,000 美元，负债为 5,000 美元，尚未计入本期净利润的权益为 12,000 美元，暂不考虑股利及其他权益变动。\n\n\n\nBalance Sheet\nDebit\nCredit\n\n\n\n\nAssets\n20,000\n\n\n\nLiabilities\n\n5,000\n\n\nEquity（未计入本期净利润）\n\n12,000\n\n\nSubtotal（小计）\n20,000\n17,000\n\n\nNet Income\n\n3,000\n\n\nTotal（合计）\n20,000\n20,000\n\n\n\n将净利润填入贷方后，资产负债表部分也实现了借贷平衡。",
+    "crumbs": [
+      "会计循环与期末处理",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>会计工作底稿中净利润的填列（Net Income in a Worksheet）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-net-income-worksheet.html#净亏损net-loss的填列方向",
+    "href": "chapters/05-net-income-worksheet.html#净亏损net-loss的填列方向",
+    "title": "5  会计工作底稿中净利润的填列（Net Income in a Worksheet）",
+    "section": "5.3 净亏损（Net Loss）的填列方向",
+    "text": "5.3 净亏损（Net Loss）的填列方向\n如果费用大于收入，企业便出现净亏损。此时利润表部分的借方合计大于贷方合计，需要将净亏损填入贷方以实现平衡；同时，净亏损减少所有者权益，因此在资产负债表部分填入借方。\n\n\n\n经营结果\nIncome Statement\nBalance Sheet\n\n\n\n\nNet Income（净利润）\nDebit（借方）\nCredit（贷方）\n\n\nNet Loss（净亏损）\nCredit（贷方）\nDebit（借方）",
+    "crumbs": [
+      "会计循环与期末处理",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>会计工作底稿中净利润的填列（Net Income in a Worksheet）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-net-income-worksheet.html#工作底稿与正式会计分录的区别",
+    "href": "chapters/05-net-income-worksheet.html#工作底稿与正式会计分录的区别",
+    "title": "5  会计工作底稿中净利润的填列（Net Income in a Worksheet）",
+    "section": "5.4 工作底稿与正式会计分录的区别",
+    "text": "5.4 工作底稿与正式会计分录的区别\n在工作底稿中填列净利润并不是一笔正式的会计分录（Journal Entry），不会直接改变总分类账（General Ledger）的账户余额。工作底稿是编制财务报表的辅助工具；收入和费用账户的余额将在后续结账分录（Closing Entries）中结转。\n核心结论： 净利润填入工作底稿的利润表借方，是为了补足收入与费用之间的差额；填入资产负债表贷方，则是为了体现净利润增加所有者权益的经济含义。因此，课件复习题的正确选项为 D（Income Statement Debit Column and Balance Sheet Credit Column）。\n学习资料：财务会计课程 Chapter 4，课件第 4-15 页。以上金额为说明填列规则而设定的示例。",
+    "crumbs": [
+      "会计循环与期末处理",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>会计工作底稿中净利润的填列（Net Income in a Worksheet）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-closing-entries.html",
+    "href": "chapters/06-closing-entries.html",
+    "title": "6  财务会计中的结账分录（Closing Entries）",
+    "section": "",
+    "text": "6.1 第一步：结转收入账户\n结账分录（Closing Entries）是会计循环（Accounting Cycle）期末的一个重要环节。其目的是将收入、费用及收入抵减等临时性账户的余额清零，并将本期净利润或净亏损结转至留存收益（Retained Earnings），为下一会计期间做好准备。\n以下结合财务会计课程 Chapter 5 的例题 E5-8 (b)，说明商品销售企业如何进行结账。\nSales（销售收入）的正常余额在贷方，因此需要借记 Sales 350,000，使其余额归零，同时贷记 Income Summary 350,000。\nIncome Summary（本期损益汇总账户）是结账过程中使用的临时性账户，用于汇总本期收入、费用及收入抵减项目。完成第一笔分录后，其贷方余额为 350,000。",
+    "crumbs": [
+      "会计循环与期末处理",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>财务会计中的结账分录（Closing Entries）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-closing-entries.html#第一步结转收入账户",
+    "href": "chapters/06-closing-entries.html#第一步结转收入账户",
+    "title": "6  财务会计中的结账分录（Closing Entries）",
+    "section": "",
+    "text": "Account\nDebit\nCredit\n\n\n\n\nSales\n350,000\n\n\n\nIncome Summary\n\n350,000",
+    "crumbs": [
+      "会计循环与期末处理",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>财务会计中的结账分录（Closing Entries）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-closing-entries.html#第二步结转费用及收入抵减账户",
+    "href": "chapters/06-closing-entries.html#第二步结转费用及收入抵减账户",
+    "title": "6  财务会计中的结账分录（Closing Entries）",
+    "section": "6.2 第二步：结转费用及收入抵减账户",
+    "text": "6.2 第二步：结转费用及收入抵减账户\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nIncome Summary\n341,600\n\n\n\nCost of Goods Sold（销售成本）\n\n218,600\n\n\nFreight-out（销货运费）\n\n7,000\n\n\nInsurance Expense（保险费用）\n\n12,000\n\n\nRent Expense（租金费用）\n\n20,000\n\n\nSalary Expense（工资费用）\n\n61,000\n\n\nSales Discounts（销售折扣）\n\n10,000\n\n\nSales Returns（销货退回）\n\n13,000\n\n\nTotal\n341,600\n341,600\n\n\n\n上述各项费用和收入抵减账户的正常余额均在借方，因此需要贷记这些账户，使其余额归零，同时借记 Income Summary。\n需要注意，Sales Discounts 和 Sales Returns 虽然与费用一起结转，但它们属于 Contra-revenue Accounts（收入抵减账户），并不是费用账户。Cost of Goods Sold 则属于费用账户，但通常在利润表中与经营费用分开列示。\n完成前两笔结账分录后，Income Summary 的 T 型账户如下：\n\n\n\nDebit\nCredit\n\n\n\n\n341,600\n350,000\n\n\n\n其贷方余额为 8,400，代表本期净利润：\n\\[\n\\text{Net Income}=350{,}000-341{,}600=8{,}400\n\\]\n如果 Income Summary 在结转收入和费用之后呈现借方余额，则代表本期净亏损（Net Loss）。",
+    "crumbs": [
+      "会计循环与期末处理",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>财务会计中的结账分录（Closing Entries）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-closing-entries.html#第三步将净利润结转至留存收益",
+    "href": "chapters/06-closing-entries.html#第三步将净利润结转至留存收益",
+    "title": "6  财务会计中的结账分录（Closing Entries）",
+    "section": "6.3 第三步：将净利润结转至留存收益",
+    "text": "6.3 第三步：将净利润结转至留存收益\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nIncome Summary\n8,400\n\n\n\nRetained Earnings\n\n8,400\n\n\n\n借记 Income Summary 8,400，使其余额归零；贷记 Retained Earnings 8,400，将本期净利润转入留存收益。\nRetained Earnings 属于所有者权益（Equity）账户，增加时记在贷方。若本期发生净亏损，则结转方向相反，即借记 Retained Earnings、贷记 Income Summary。",
+    "crumbs": [
+      "会计循环与期末处理",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>财务会计中的结账分录（Closing Entries）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-closing-entries.html#结合利润表理解结账分录",
+    "href": "chapters/06-closing-entries.html#结合利润表理解结账分录",
+    "title": "6  财务会计中的结账分录（Closing Entries）",
+    "section": "6.4 结合利润表理解结账分录",
+    "text": "6.4 结合利润表理解结账分录\n将例题中的数据按照多步式利润表（Multiple-step Income Statement）的结构重新列示：\n\n\n\nIncome Statement\nAmount\n\n\n\n\nSales（销售总额）\n350,000\n\n\nLess: Sales Discounts（销售折扣）\n10,000\n\n\nLess: Sales Returns（销货退回）\n13,000\n\n\nNet Sales（净销售收入）\n327,000\n\n\nLess: Cost of Goods Sold（销售成本）\n218,600\n\n\nGross Profit（毛利润）\n108,400\n\n\nLess: Freight-out\n7,000\n\n\nLess: Insurance Expense\n12,000\n\n\nLess: Rent Expense\n20,000\n\n\nLess: Salary Expense\n61,000\n\n\nTotal Operating Expenses（经营费用合计）\n100,000\n\n\nNet Income（净利润）\n8,400\n\n\n\n净销售收入、毛利润及净利润的计算关系为：\n\\[\n\\begin{aligned}\n\\text{Net Sales}&=350{,}000-10{,}000-13{,}000\\\\\n&=327{,}000\\\\\n\\text{Gross Profit}&=327{,}000-218{,}600\\\\\n&=108{,}400\\\\\n\\text{Net Income}&=108{,}400-100{,}000\\\\\n&=8{,}400\n\\end{aligned}\n\\]\n利润表与结账分录反映的是同一经营成果，但用途不同：利润表用于呈现经营成果，结账分录则用于清零临时性账户并结转经营成果。",
+    "crumbs": [
+      "会计循环与期末处理",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>财务会计中的结账分录（Closing Entries）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-closing-entries.html#结账前后的账户余额",
+    "href": "chapters/06-closing-entries.html#结账前后的账户余额",
+    "title": "6  财务会计中的结账分录（Closing Entries）",
+    "section": "6.5 结账前后的账户余额",
+    "text": "6.5 结账前后的账户余额\n\n\n\n账户\n结账前余额\n完成上述三笔分录后的余额\n\n\n\n\nSales\n350,000（贷方）\n0\n\n\n费用及收入抵减账户\n341,600（借方）\n0\n\n\nIncome Summary\n0\n0\n\n\nRetained Earnings\n原有余额\n原有余额 + 8,400\n\n\n\n结账过程可以概括为：收入、费用及收入抵减账户 → Income Summary → Retained Earnings。\n收入、费用和收入抵减账户属于临时性账户（Temporary Accounts），需要在期末结账时清零；资产、负债及所有者权益账户则属于永久性账户（Permanent Accounts），其余额继续结转至下一会计期间。\n作为一般结账规则的补充，如果企业本期还有股利（Dividends），则通常另作一笔分录，借记 Retained Earnings、贷记 Dividends，将股利账户清零。本课件例题没有涉及股利金额，因此不另行编制该分录。\n核心结论： 结账的本质是将临时性账户记录的本期经营成果转入永久性账户，使本期净利润或净亏损体现于累积所有者权益之中。结账本身不会产生新的收入、费用或现金流。\n学习资料：财务会计课程 Chapter 5，课件第 5-37 页，例题 E5-8 (b)。利润表对照、T 型账户及股利结转规则为帮助理解结账过程所作的补充。",
+    "crumbs": [
+      "会计循环与期末处理",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>财务会计中的结账分录（Closing Entries）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-merchandising-company.html",
+    "href": "chapters/07-merchandising-company.html",
+    "title": "7  财务会计中的商品流通企业（Merchandising Company）",
+    "section": "",
+    "text": "7.1 三种企业类型的区别\nMerchandising Company（商品流通企业，也称商品销售企业）是指通过购入商品并将其转售给客户来获取利润的企业。其主要经营活动是商品购销，而非直接生产商品或单纯提供服务。\n商品流通企业又可分为批发商（Wholesaler）和零售商（Retailer）。前者主要向零售商等商业客户销售商品，后者主要向最终消费者销售商品。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>财务会计中的商品流通企业（Merchandising Company）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-merchandising-company.html#三种企业类型的区别",
+    "href": "chapters/07-merchandising-company.html#三种企业类型的区别",
+    "title": "7  财务会计中的商品流通企业（Merchandising Company）",
+    "section": "",
+    "text": "企业类型\n主要经营活动\n利润来源\n典型例子\n\n\n\n\nService Company（服务型企业）\n提供服务\n服务收入扣除相关成本与费用\n律师事务所、咨询公司\n\n\nMerchandising Company（商品流通企业）\n购入并销售商品\n商品购销差价扣除相关费用\n超市、百货商场\n\n\nManufacturing Company（制造型企业）\n采购原材料、生产并销售产品\n产品销售收入扣除生产成本及相关费用\n汽车制造厂、家具制造厂",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>财务会计中的商品流通企业（Merchandising Company）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-merchandising-company.html#经营循环operating-cycle",
+    "href": "chapters/07-merchandising-company.html#经营循环operating-cycle",
+    "title": "7  财务会计中的商品流通企业（Merchandising Company）",
+    "section": "7.2 经营循环（Operating Cycle）",
+    "text": "7.2 经营循环（Operating Cycle）\n以赊销为例，商品流通企业的经营循环可以表示为：\nCash（现金） → Merchandise Inventory（商品存货） → Accounts Receivable（应收账款） → Cash（现金）\n企业先购入商品，再将商品出售，最后收回货款。如果采用现金销售，则出售商品时直接收取现金，不经过应收账款环节。\n相较于服务型企业，商品流通企业的典型经营循环多了购入和持有商品存货的环节。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>财务会计中的商品流通企业（Merchandising Company）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-merchandising-company.html#重要会计科目",
+    "href": "chapters/07-merchandising-company.html#重要会计科目",
+    "title": "7  财务会计中的商品流通企业（Merchandising Company）",
+    "section": "7.3 重要会计科目",
+    "text": "7.3 重要会计科目\n\n\n\n会计科目\n中文含义\n科目性质\n正常余额方向\n\n\n\n\nMerchandise Inventory\n商品存货\n资产\n借方\n\n\nSales Revenue\n销售收入\n收入\n贷方\n\n\nCost of Goods Sold（COGS）\n销货成本\n费用\n借方\n\n\n\n购入但尚未出售的商品属于资产；当商品出售时，其相应成本从存货转入销货成本。\n例如，一家超市以 80 元购入一件商品，再以 100 元出售。在不考虑税费及其他因素的情况下，销售收入为 100 元，销货成本为 80 元，毛利润为 20 元。\n采用永续盘存制（Perpetual Inventory System）时，假设购销均使用现金，相关分录如下：\n\n\n\n交易\nAccount\nDebit\nCredit\n\n\n\n\n购入商品\nMerchandise Inventory\n80\n\n\n\n\nCash\n\n80\n\n\n确认销售收入\nCash\n100\n\n\n\n\nSales Revenue\n\n100\n\n\n结转销货成本\nCost of Goods Sold\n80\n\n\n\n\nMerchandise Inventory\n\n80\n\n\n\n销售商品涉及两个方面：一是确认销售收入，二是结转已售商品的成本。在定期盘存制下，通常于期末集中计算销货成本，而不是每次销售时结转。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>财务会计中的商品流通企业（Merchandising Company）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-merchandising-company.html#利润表的特点",
+    "href": "chapters/07-merchandising-company.html#利润表的特点",
+    "title": "7  财务会计中的商品流通企业（Merchandising Company）",
+    "section": "7.4 利润表的特点",
+    "text": "7.4 利润表的特点\n商品流通企业的多步式利润表（Multiple-step Income Statement）通常单独列示毛利润（Gross Profit）。\n\n\n\nService Company\nMerchandising Company\n\n\n\n\nService Revenue（服务收入）\nNet Sales（净销售收入）\n\n\n\n− Cost of Goods Sold（销货成本）\n\n\n\n= Gross Profit（毛利润）\n\n\n− Expenses（费用）\n− Operating Expenses（经营费用）\n\n\n= Net Income（净利润）\n= Net Income（净利润，简化情形）\n\n\n\n毛利润的计算公式为：\n\\[\n\\text{Gross Profit}=\\text{Net Sales}-\\text{COGS}\n\\]\n净销售收入等于销售总额扣除销售退回、折让及销售折扣。在不考虑其他收支和所得税的简化情形下：\n\\[\n\\text{Net Income}=\\text{Gross Profit}-\\text{Operating Expenses}\n\\]\n毛利润反映商品购销活动的经营成果，净利润则进一步考虑经营费用及其他适用收支。上述超市例子的 20 元是毛利润，并不一定是净利润。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>财务会计中的商品流通企业（Merchandising Company）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-merchandising-company.html#核心结论",
+    "href": "chapters/07-merchandising-company.html#核心结论",
+    "title": "7  财务会计中的商品流通企业（Merchandising Company）",
+    "section": "7.5 核心结论",
+    "text": "7.5 核心结论\n商品流通企业的会计处理重点在于区分商品存货、销售收入、销货成本和毛利润。尚未销售的商品成本作为资产列入资产负债表，已销售商品的成本则作为费用列入利润表。\n理解这一点，是进一步学习永续盘存制（Perpetual Inventory System）和定期盘存制（Periodic Inventory System）的基础。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>财务会计中的商品流通企业（Merchandising Company）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-inventory-systems.html",
+    "href": "chapters/08-inventory-systems.html",
+    "title": "8  财务会计中的永续盘存制与定期盘存制（Inventory Systems）",
+    "section": "",
+    "text": "8.1 永续盘存制（Perpetual System）\n存货核算制度（Inventory Systems）分为永续盘存制（Perpetual Inventory System）和定期盘存制（Periodic Inventory System）。二者的核心区别在于企业何时更新商品存货（Merchandise Inventory）以及何时确认销售成本（Cost of Goods Sold, COGS）。\n永续盘存制在每次商品购入、销售等交易发生时，持续更新存货及销售成本的账面记录。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>财务会计中的永续盘存制与定期盘存制（Inventory Systems）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-inventory-systems.html#永续盘存制perpetual-system",
+    "href": "chapters/08-inventory-systems.html#永续盘存制perpetual-system",
+    "title": "8  财务会计中的永续盘存制与定期盘存制（Inventory Systems）",
+    "section": "",
+    "text": "8.1.1 购入商品\n假设企业以现金购入价值 1,000 美元的商品：\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nMerchandise Inventory\n1,000\n\n\n\nCash\n\n1,000\n\n\n\n进货运费（Freight-in）增加存货成本，购货退回与折让（Purchase Returns and Allowances）、购货折扣（Purchase Discounts）减少存货成本，均直接影响 Merchandise Inventory 账户。\n\n\n8.1.2 销售商品\n假设企业以现金销售一件售价为 500 美元、成本为 300 美元的商品。需要同时记录两笔分录：\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nCash\n500\n\n\n\nSales Revenue\n\n500\n\n\nCost of Goods Sold\n300\n\n\n\nMerchandise Inventory\n\n300\n\n\n\n前两行确认销售收入，后两行确认销售成本并减少存货。企业因此可以持续获得账面存货余额和累计销售成本。\n期末仍需进行实物盘点（Physical Count），核实账面存货与实际存货是否一致，并识别存货损耗及记录错误。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>财务会计中的永续盘存制与定期盘存制（Inventory Systems）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-inventory-systems.html#定期盘存制periodic-system",
+    "href": "chapters/08-inventory-systems.html#定期盘存制periodic-system",
+    "title": "8  财务会计中的永续盘存制与定期盘存制（Inventory Systems）",
+    "section": "8.2 定期盘存制（Periodic System）",
+    "text": "8.2 定期盘存制（Periodic System）\n定期盘存制在会计期间内不逐笔更新存货成本账户，而在期末进行实物盘点，确定期末存货，并据此计算销售成本。\n\n8.2.1 购入商品\n同样以现金购入价值 1,000 美元的商品：\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nPurchases\n1,000\n\n\n\nCash\n\n1,000\n\n\n\n此时使用临时性的 Purchases（购货）账户，而不是 Merchandise Inventory。进货运费、购货退回与折让、购货折扣通常也分别记录在独立账户中。\n\n\n8.2.2 销售商品\n同样以现金出售售价为 500 美元、成本为 300 美元的商品：\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nCash\n500\n\n\n\nSales Revenue\n\n500\n\n\n\n销售时仅确认销售收入，不逐笔确认销售成本或冲减存货账户。\n\n\n8.2.3 期末计算销售成本\n期末存货数量通过实物盘点确定，再结合存货计价方法确定其金额。销售成本计算公式为：\n\\[\n\\begin{aligned}\n\\text{COGS}={}&\\text{Beginning Inventory}\\\\\n&+\\text{Net Cost of Purchases}\\\\\n&-\\text{Ending Inventory}\n\\end{aligned}\n\\]\n其中净购货成本等于购货金额减去购货退回、折让和折扣，再加上进货运费。\n以课件第 5-9 页为例：\n\n\n\n项目\n金额（美元）\n\n\n\n\nBeginning Inventory（期初存货）\n100,000\n\n\nPurchases, net（净购货成本，按课件简化列示）\n800,000\n\n\nGoods Available for Sale（可供销售商品成本）\n900,000\n\n\nLess: Ending Inventory（期末存货）\n125,000\n\n\nCost of Goods Sold（销售成本）\n775,000\n\n\n\n\\[\n\\text{COGS}=100{,}000+800{,}000-125{,}000=775{,}000\n\\]\n需要注意，定期盘存制下未被单独识别的存货损耗也可能包含在上述差额中。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>财务会计中的永续盘存制与定期盘存制（Inventory Systems）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-inventory-systems.html#两种制度的比较",
+    "href": "chapters/08-inventory-systems.html#两种制度的比较",
+    "title": "8  财务会计中的永续盘存制与定期盘存制（Inventory Systems）",
+    "section": "8.3 两种制度的比较",
+    "text": "8.3 两种制度的比较\n\n\n\n比较项目\n永续盘存制\n定期盘存制\n\n\n\n\n购货时使用的账户\nMerchandise Inventory\nPurchases\n\n\n销售时确认收入\n是\n是\n\n\n销售时确认销售成本\n是\n否\n\n\n销售时减少存货账户\n是\n否\n\n\n账面存货余额\n持续更新\n期末更新\n\n\n销售成本\n逐笔确认\n期末统一计算\n\n\n实物盘点的主要目的\n核实账面存货\n确定期末存货\n\n\n日常存货管理\n更便于实时监控\n账面成本信息相对滞后",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>财务会计中的永续盘存制与定期盘存制（Inventory Systems）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-inventory-systems.html#直观案例",
+    "href": "chapters/08-inventory-systems.html#直观案例",
+    "title": "8  财务会计中的永续盘存制与定期盘存制（Inventory Systems）",
+    "section": "8.4 直观案例",
+    "text": "8.4 直观案例\n假设一家超市期初有 100 瓶饮料，本期购入 80 瓶，销售了 120 瓶，每瓶成本均为 5 元，且不存在存货损耗。\n永续盘存制：每卖出一瓶饮料，就减少 5 元存货并确认 5 元销售成本。销售 120 瓶后，累计销售成本为 600 元，账面剩余存货为 300 元。\n定期盘存制：期末盘点发现还剩 60 瓶饮料，再倒推出销售成本：\n\\[\n\\text{COGS}=(100+80-60)\\times5=600\n\\]\n两种制度在此例中得到相同的销售成本与期末存货。在不存在损耗差异且采用相同成本计价结果的条件下，两种制度可以得出相同的结果。\n核心结论： 永续盘存制通过逐笔交易记录确定账面剩余存货与销售成本；定期盘存制通过期末实物盘点确定剩余存货，再倒推出本期销售成本。\n学习资料：财务会计课程 Chapter 5，课件第 5-8、5-9 页。购销分录及饮料案例为辅助理解而设定的示例。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>财务会计中的永续盘存制与定期盘存制（Inventory Systems）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-fob-shipping-terms.html",
+    "href": "chapters/09-fob-shipping-terms.html",
+    "title": "9  财务会计中的 FOB Shipping Point 与 FOB Destination",
+    "section": "",
+    "text": "9.1 FOB Shipping Point（装运地交货）\n在商品购销业务中，FOB（Free On Board）交货条件决定了运输费用由谁承担，以及在途商品应由哪一方计入存货。财务会计教材中常见的两种交货条件是 FOB Shipping Point（装运地交货）和 FOB Destination（目的地交货）。\n按照课件中的交易设定，当卖方将商品交给承运人时，商品所有权便转移给买方，运输费用由买方承担。\n卖方仓库 → 承运人（所有权转移）→ 买方仓库\n因此，运输途中的商品属于买方的存货。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>财务会计中的 FOB Shipping Point 与 FOB Destination</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-fob-shipping-terms.html#fob-shipping-point装运地交货",
+    "href": "chapters/09-fob-shipping-terms.html#fob-shipping-point装运地交货",
+    "title": "9  财务会计中的 FOB Shipping Point 与 FOB Destination",
+    "section": "",
+    "text": "9.1.1 会计处理\n假设买方赊购价值 1,000 美元的商品，并以现金支付 100 美元的进货运费。在永续盘存制（Perpetual Inventory System）下，买方需要记录以下两笔分录：\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nMerchandise Inventory\n1,000\n\n\n\nAccounts Payable\n\n1,000\n\n\nMerchandise Inventory\n100\n\n\n\nCash\n\n100\n\n\n\n商品的实际存货成本为：\n\\[\n\\text{Inventory Cost}=1{,}000+100=1{,}100\n\\]\n这 100 美元称为 Freight-in（进货运费）。由于它是取得存货并使其达到可供销售状态所发生的成本，因此计入商品存货，而不是立即确认为费用。当商品售出时，相应的存货成本才转入 Cost of Goods Sold（销售成本）。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>财务会计中的 FOB Shipping Point 与 FOB Destination</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-fob-shipping-terms.html#fob-destination目的地交货",
+    "href": "chapters/09-fob-shipping-terms.html#fob-destination目的地交货",
+    "title": "9  财务会计中的 FOB Shipping Point 与 FOB Destination",
+    "section": "9.2 FOB Destination（目的地交货）",
+    "text": "9.2 FOB Destination（目的地交货）\n按照课件中的交易设定，只有当商品送达买方指定地点时，商品所有权才转移给买方，运输费用由卖方承担。\n卖方仓库 → 承运人 → 买方仓库（所有权转移）\n因此，运输途中的商品仍属于卖方的存货。\n\n9.2.1 会计处理\n假设商品售价为 1,000 美元，卖方以现金支付 100 美元的配送运费。按照本课件的处理方式，卖方对运费的分录为：\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nFreight-out（Delivery Expense）\n100\n\n\n\nCash\n\n100\n\n\n\n这 100 美元称为 Freight-out（销货运费），在本课件中被归类为卖方的 Operating Expense（经营费用），而非存货成本。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>财务会计中的 FOB Shipping Point 与 FOB Destination</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-fob-shipping-terms.html#两种交货条件的比较",
+    "href": "chapters/09-fob-shipping-terms.html#两种交货条件的比较",
+    "title": "9  财务会计中的 FOB Shipping Point 与 FOB Destination",
+    "section": "9.3 两种交货条件的比较",
+    "text": "9.3 两种交货条件的比较\n\n\n\n\n\n\n\n\n比较项目\nFOB Shipping Point\nFOB Destination\n\n\n\n\n中文名称\n装运地交货\n目的地交货\n\n\n所有权转移时点\n商品交给承运人时\n商品送达买方指定地点时\n\n\n运费承担者\n买方\n卖方\n\n\n在途存货归属\n买方\n卖方\n\n\n通常承担运输风险的一方\n买方\n卖方\n\n\n运费核算账户\nMerchandise Inventory（买方，永续盘存制）\nDelivery Expense（卖方）\n\n\n运费的会计性质\n存货成本\n经营费用",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>财务会计中的 FOB Shipping Point 与 FOB Destination</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-fob-shipping-terms.html#对期末存货与收入确认的影响",
+    "href": "chapters/09-fob-shipping-terms.html#对期末存货与收入确认的影响",
+    "title": "9  财务会计中的 FOB Shipping Point 与 FOB Destination",
+    "section": "9.4 对期末存货与收入确认的影响",
+    "text": "9.4 对期末存货与收入确认的影响\n假设卖方于 12 月 28 日发货，买方于次年 1 月 3 日收到商品，双方均在 12 月 31 日编制年度财务报表。\n\n\n\n12 月 31 日的会计处理\nFOB Shipping Point\nFOB Destination\n\n\n\n\n在途商品归属\n买方\n卖方\n\n\n买方是否将商品计入期末存货\n是\n否\n\n\n卖方是否将商品计入期末存货\n否\n是\n\n\n卖方确认销售收入的期间（假定其他确认条件均满足）\n本年\n次年\n\n\n\n这说明，判断期末存货归属不能仅依据商品是否已经进入企业仓库，还要考虑交货条款及商品控制权的转移情况。实际收入确认也需依据适用的会计准则及合同条件，而非仅凭 FOB 名称判断。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>财务会计中的 FOB Shipping Point 与 FOB Destination</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-fob-shipping-terms.html#为什么进货运费计入资产而销货运费计入费用",
+    "href": "chapters/09-fob-shipping-terms.html#为什么进货运费计入资产而销货运费计入费用",
+    "title": "9  财务会计中的 FOB Shipping Point 与 FOB Destination",
+    "section": "9.5 为什么进货运费计入资产，而销货运费计入费用？",
+    "text": "9.5 为什么进货运费计入资产，而销货运费计入费用？\n\nFreight-in（进货运费）： 为了取得商品并使其达到可供销售状态而发生的支出，计入存货成本（Capitalization）。\nFreight-out（销货运费）： 本课件所述的销售配送支出，作为卖方的经营费用（Expensing）。\n\n核心结论： 在本课件的交易设定中，FOB Shipping Point 表示装运时转移所有权，买方承担运费；FOB Destination 表示送达时转移所有权，卖方承担运费。进货运费计入存货成本，销货运费按课件处理计入经营费用。\n学习资料：财务会计课程 Chapter 5，课件第 5-13 页。分录及跨年运输案例为辅助理解而设定的示例。本文讨论的是财务会计教材中的 FOB 用法，不应将其直接等同于国际贸易 Incoterms 中的 FOB 条款。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>财务会计中的 FOB Shipping Point 与 FOB Destination</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-purchase-discounts.html",
+    "href": "chapters/10-purchase-discounts.html",
+    "title": "10  财务会计中的购货折扣条款及隐含融资成本（Purchase Discounts Terms）",
+    "section": "",
+    "text": "10.1 常见的购货折扣与付款条款\n购货折扣（Purchase Discounts）是卖方为了鼓励买方提前付款而提供的现金折扣。理解购货折扣不仅需要掌握会计分录，还需要理解放弃折扣所产生的隐含融资成本。\nEOM 是 End of Month（月末）的缩写；n 表示 Net（应付净额）。付款期限通常自发票日期起计算，具体以交易约定为准。\n实际交易中，折扣条款通常与最终付款期限组合使用。例如，2/10, n/30 表示买方若在 10 天内付款，可以享受 2% 的折扣；否则须在 30 天内付清应付货款。\n假设企业于 6 月 1 日赊购价值 10,000 美元的商品，采用从发票次日起算天数的惯例：\n另一个例子是 1/10 EOM, n/60：次月 10 日（含当日）前付款可享受 1% 折扣；若不享受折扣，应在发票日起 60 天内付清货款。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>财务会计中的购货折扣条款及隐含融资成本（Purchase Discounts Terms）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-purchase-discounts.html#常见的购货折扣与付款条款",
+    "href": "chapters/10-purchase-discounts.html#常见的购货折扣与付款条款",
+    "title": "10  财务会计中的购货折扣条款及隐含融资成本（Purchase Discounts Terms）",
+    "section": "",
+    "text": "条款\n含义\n\n\n\n\n2/10\n10 天内付款，享受 2% 折扣\n\n\n1/10 EOM\n次月前 10 天内付款，享受 1% 折扣\n\n\nn/30\n30 天内付清应付货款\n\n\nn/60\n60 天内付清应付货款\n\n\nn/10 EOM\n次月前 10 天内付清应付货款\n\n\n\n\n\n\n\n\n\n付款日期\n折扣率\n实际付款金额（美元）\n\n\n\n\n6 月 5 日\n2%\n9,800\n\n\n6 月 11 日\n2%\n9,800\n\n\n6 月 20 日\n0%\n10,000\n\n\n7 月 1 日\n0%\n10,000",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>财务会计中的购货折扣条款及隐含融资成本（Purchase Discounts Terms）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-purchase-discounts.html#购货折扣的会计处理",
+    "href": "chapters/10-purchase-discounts.html#购货折扣的会计处理",
+    "title": "10  财务会计中的购货折扣条款及隐含融资成本（Purchase Discounts Terms）",
+    "section": "10.2 购货折扣的会计处理",
+    "text": "10.2 购货折扣的会计处理\n在永续盘存制（Perpetual Inventory System）下，采用教材常见的总额法（Gross Method），并假定相关商品仍在库存中，实际取得的购货折扣直接减少 Merchandise Inventory（商品存货）账户。\n\n10.2.1 赊购商品时\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nMerchandise Inventory\n10,000\n\n\n\nAccounts Payable\n\n10,000\n\n\n\n\n\n10.2.2 在折扣期限内付款\n折扣金额为：\n\\[\n10{,}000\\times 2\\%=200\n\\]\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nAccounts Payable\n10,000\n\n\n\nCash\n\n9,800\n\n\nMerchandise Inventory\n\n200\n\n\n\n贷记 Merchandise Inventory 的原因是购货折扣降低了商品的实际取得成本。购货折扣并不是买方额外获得的收入。\n\n\n10.2.3 超过折扣期限后付款\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nAccounts Payable\n10,000\n\n\n\nCash\n\n10,000\n\n\n\n由于无法享受折扣，采用总额法时不需要因折扣调整存货成本。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>财务会计中的购货折扣条款及隐含融资成本（Purchase Discounts Terms）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-purchase-discounts.html#放弃购货折扣的隐含融资成本",
+    "href": "chapters/10-purchase-discounts.html#放弃购货折扣的隐含融资成本",
+    "title": "10  财务会计中的购货折扣条款及隐含融资成本（Purchase Discounts Terms）",
+    "section": "10.3 放弃购货折扣的隐含融资成本",
+    "text": "10.3 放弃购货折扣的隐含融资成本\n卖方提供现金折扣，可以加快资金回笼、降低应收账款占用及坏账风险。对于买方而言，放弃折扣虽然能够延迟现金流出，但并不是免费的融资。\n\n10.3.1 将延期付款理解为一笔借款\n以 2/10, n/30 为例，假设发票金额为 10,000 美元，并比较折扣期限与信用期限的最后一天：\n\n\n\n付款方案\n付款时间\n付款金额（美元）\n\n\n\n\n享受折扣\n第 10 天\n9,800\n\n\n放弃折扣\n第 30 天\n10,000\n\n\n\n若选择第二种方案，相当于企业在第 10 天保留了本应支付的 9,800 美元，继续使用这笔资金 20 天，并在第 30 天支付 10,000 美元。\n从经济意义上看，这相当于向卖方借入 9,800 美元，借款期限为 20 天，隐含利息为 200 美元。它是一种商业信用（Trade Credit），而非额外签订的银行贷款。\n\n\n10.3.2 计算期间利率\n\\[\nr_{20}=\\frac{200}{9{,}800}=\\frac{2\\%}{1-2\\%}\\approx2.04\\%\n\\]\n分母是 9,800 而非 10,000，因为前者才是企业通过延迟付款实际保留的资金。\n\n\n10.3.3 计算简单年化融资成本\n按一年 365 天、单利年化：\n\\[\nr_{\\text{annual}}=\\frac{200}{9{,}800}\\times\\frac{365}{20}\n\\approx37.24\\%\n\\]\n如果假设同样的融资条件可在一年内反复滚动，并按复利计算，有效年化利率（Effective Annual Rate, EAR）为：\n\\[\nEAR=\\left(1+\\frac{200}{9{,}800}\\right)^{365/20}-1\n\\approx44.59\\%\n\\]\n年化利率是用于比较融资成本的标准化指标，并不意味着这一次 20 天延期实际产生了全年 37.24% 或 44.59% 的利息。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>财务会计中的购货折扣条款及隐含融资成本（Purchase Discounts Terms）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-purchase-discounts.html#一般化公式",
+    "href": "chapters/10-purchase-discounts.html#一般化公式",
+    "title": "10  财务会计中的购货折扣条款及隐含融资成本（Purchase Discounts Terms）",
+    "section": "10.4 一般化公式",
+    "text": "10.4 一般化公式\n设折扣率为 \\(d\\)，折扣期限为 \\(t\\) 天，最终付款期限为 \\(T\\) 天，且 \\(T&gt;t\\)。以发票金额 \\(P\\) 表示：\n\n实际保留的资金：\\(P(1-d)\\)；\n放弃折扣的金额：\\(Pd\\)；\n延期融资天数：\\(T-t\\)。\n\n因此，放弃现金折扣的简单年化融资成本（Cost of Forgoing Cash Discounts）为：\n\\[\n\\boxed{r=\\frac{d}{1-d}\\times\\frac{365}{T-t}}\n\\]\n相应的有效年化利率为：\n\\[\nEAR=\\left(1+\\frac{d}{1-d}\\right)^{365/(T-t)}-1\n\\]\n这里假设买方在折扣期最后一天与最终付款日之间进行比较，并按 365 天计年。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>财务会计中的购货折扣条款及隐含融资成本（Purchase Discounts Terms）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-purchase-discounts.html#与银行贷款的比较",
+    "href": "chapters/10-purchase-discounts.html#与银行贷款的比较",
+    "title": "10  财务会计中的购货折扣条款及隐含融资成本（Purchase Discounts Terms）",
+    "section": "10.5 与银行贷款的比较",
+    "text": "10.5 与银行贷款的比较\n假设企业可以按 5% 的简单年利率向银行借款。为了提前支付 9,800 美元的货款，借款 20 天所产生的利息为：\n\\[\n9{,}800\\times5\\%\\times\\frac{20}{365}\\approx26.85\n\\]\n\n\n\n融资方式\n20 天融资成本（美元）\n\n\n\n\n银行贷款\n26.85\n\n\n放弃购货折扣\n200.00\n\n\n\n在忽略手续费、其他融资约束及风险的情况下，通过银行借款提前支付货款，可以节省约 173.15 美元。实际决策应比较相同期限、相同口径的全部融资成本。\n核心结论： 在会计上，购货折扣减少商品的取得成本；在经济学和财务管理上，放弃购货折扣相当于以折扣损失为代价获得短期商业信用，其隐含融资成本可能很高。\n学习资料：财务会计课程 Chapter 5，课件第 5-19 页。会计分录、融资成本推导与银行贷款比较为结合课堂条款所作的学习拓展。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>财务会计中的购货折扣条款及隐含融资成本（Purchase Discounts Terms）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-sales-returns-allowances.html",
+    "href": "chapters/11-sales-returns-allowances.html",
+    "title": "11  财务会计中的销货退回与折让（Sales Returns and Allowances）",
+    "section": "",
+    "text": "11.1 销货退回与销货折让的区别\n销货退回与折让（Sales Returns and Allowances）是商品销售业务中用于记录退货和价格减让的会计科目。理解这一知识点的关键是区分收入抵减与费用，以及理解为何企业不直接冲减 Sales Revenue（销售收入）。\n例如，企业以 500 美元的价格出售一件商品，客户收到商品后发现质量问题。若客户退回商品，卖方退还或免除 500 美元货款，则属于销货退回；若客户保留商品，卖方给予 100 美元的价格减让，则属于销货折让。\n课件将 Sales Returns and Allowances 称为 Purchase Returns and Allowances 的 “Flipside”（另一面）。同一笔退货或折让交易，从买方角度看是购货退回与折让，从卖方角度看则是销货退回与折让。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>财务会计中的销货退回与折让（Sales Returns and Allowances）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-sales-returns-allowances.html#销货退回与销货折让的区别",
+    "href": "chapters/11-sales-returns-allowances.html#销货退回与销货折让的区别",
+    "title": "11  财务会计中的销货退回与折让（Sales Returns and Allowances）",
+    "section": "",
+    "text": "概念\n中文含义\n经济含义\n\n\n\n\nSales Returns\n销货退回\n买方将商品退还给卖方\n\n\nSales Allowances\n销货折让\n买方保留商品，但卖方给予一定的价格减让",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>财务会计中的销货退回与折让（Sales Returns and Allowances）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-sales-returns-allowances.html#收入抵减账户contra-revenue-account",
+    "href": "chapters/11-sales-returns-allowances.html#收入抵减账户contra-revenue-account",
+    "title": "11  财务会计中的销货退回与折让（Sales Returns and Allowances）",
+    "section": "11.2 收入抵减账户（Contra-revenue Account）",
+    "text": "11.2 收入抵减账户（Contra-revenue Account）\nSales Returns and Allowances 是收入抵减账户，其正常余额方向为借方（Debit），与 Sales Revenue 的正常余额方向相反。\n\n\n\nAccount\n科目性质\n正常余额方向\n\n\n\n\nSales Revenue\n收入\nCredit（贷方）\n\n\nSales Returns and Allowances\n收入抵减\nDebit（借方）\n\n\n\n收入抵减账户并不是费用账户。它的作用是抵减销售收入，以反映企业实际取得或应取得的销售收入净额。\n在不考虑销售折扣（Sales Discounts）的情况下：\n\\[\n\\begin{aligned}\n\\text{Net Sales}={}&\\text{Sales Revenue}\\\\\n&-\\text{Sales Returns and Allowances}\n\\end{aligned}\n\\]",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>财务会计中的销货退回与折让（Sales Returns and Allowances）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-sales-returns-allowances.html#永续盘存制下的会计分录",
+    "href": "chapters/11-sales-returns-allowances.html#永续盘存制下的会计分录",
+    "title": "11  财务会计中的销货退回与折让（Sales Returns and Allowances）",
+    "section": "11.3 永续盘存制下的会计分录",
+    "text": "11.3 永续盘存制下的会计分录\n假设企业赊销一件售价为 500 美元、成本为 300 美元的商品，采用永续盘存制（Perpetual Inventory System），且客户尚未付款。以下分别讨论退货与折让两种独立情形。\n\n11.3.1 销货退回（Sales Return）\n客户退回整件商品时，第一笔分录抵减销售收入及应收账款：\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nSales Returns and Allowances\n500\n\n\n\nAccounts Receivable\n\n500\n\n\n\n假设退回的商品完好，可以按原成本重新计入存货，则第二笔分录为：\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nMerchandise Inventory\n300\n\n\n\nCost of Goods Sold\n\n300\n\n\n\n商品重新成为企业的存货资产，因此需要冲销此前确认的销售成本。若退回商品已受损，则不能机械地按原成本恢复存货价值。\n\n\n11.3.2 销货折让（Sales Allowance）\n若客户保留商品，而卖方同意减免 100 美元货款，则会计分录为：\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nSales Returns and Allowances\n100\n\n\n\nAccounts Receivable\n\n100\n\n\n\n由于商品没有被退回，因此这笔折让不需要调整 Merchandise Inventory（商品存货）和 Cost of Goods Sold（销售成本）。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>财务会计中的销货退回与折让（Sales Returns and Allowances）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-sales-returns-allowances.html#为什么不直接借记-sales-revenue",
+    "href": "chapters/11-sales-returns-allowances.html#为什么不直接借记-sales-revenue",
+    "title": "11  财务会计中的销货退回与折让（Sales Returns and Allowances）",
+    "section": "11.4 为什么不直接借记 Sales Revenue？",
+    "text": "11.4 为什么不直接借记 Sales Revenue？\n从净销售收入的计算结果来看，直接借记 Sales Revenue 与通过收入抵减账户核算可以得到相同的净额。但课件指出，直接冲减 Sales Revenue 会掩盖销货退回与折让相对于销售总额的重要性，也可能影响不同会计期间销售总额的比较。\n假设一家企业连续两年的经营数据如下：\n\n\n\n项目\n第一年（美元）\n第二年（美元）\n\n\n\n\nSales Revenue（销售总额）\n100,000\n120,000\n\n\nSales Returns and Allowances（销货退回与折让）\n5,000\n25,000\n\n\nNet Sales（净销售收入）\n95,000\n95,000\n\n\n销货退回与折让占比\n5.00%\n20.83%\n\n\n\n销货退回与折让占比的计算公式为：\n\\[\n\\text{Returns and Allowances Ratio}\n=\\frac{\\text{Sales Returns and Allowances}}{\\text{Sales Revenue}}\\times100\\%\n\\]\n如果只记录冲减后的销售收入，两年的金额均为 95,000 美元，便难以从销售收入账户本身识别经营结构的变化。\n实际上，销售总额增长了 20%，销货退回与折让金额增长了 400%，其占销售总额的比例由 5% 上升至约 20.83%。这可能提示产品质量、客户满意度或销售政策等方面发生变化，但具体原因仍需要进一步分析。\n独立设置收入抵减账户有两个主要作用：\n\n便于经营分析：衡量销货退回与折让占销售总额的比例。\n便于跨期比较：区分销售总额的变化与退货、折让产生的影响。\n\n核心结论： Sales Returns and Allowances 是正常余额在借方的收入抵减账户，而非费用账户。独立核算能够在正确计算净销售收入的同时，保留具有经济意义的经营信息。\n学习资料：财务会计课程 Chapter 5，课件第 5-28 页。会计分录与跨期比较案例为结合课件所作的学习拓展。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>财务会计中的销货退回与折让（Sales Returns and Allowances）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-lower-of-cost-or-market.html",
+    "href": "chapters/12-lower-of-cost-or-market.html",
+    "title": "12  财务会计中的成本与市价孰低法（Lower-of-Cost-or-Market）",
+    "section": "",
+    "text": "12.1 基本原理\nLower-of-Cost-or-Market（成本与市价孰低法，简称 LCM）是存货期末计价的一项原则，体现了会计学中的谨慎性原则（Conservatism）。\n按照课件中的简化规则，企业在确定期末存货的账面价值时，应在历史成本（Cost）与当前市价（Market Value）之间选择较低者。\n\\[\n\\text{Inventory Value}=\\min\\{\\text{Cost},\\text{Market Value}\\}\n\\]\n当市价下降至历史成本以下时，需要确认相应的价值损失；当市价高于历史成本时，不提前确认尚未实现的收益。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>财务会计中的成本与市价孰低法（Lower-of-Cost-or-Market）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-lower-of-cost-or-market.html#基本原理",
+    "href": "chapters/12-lower-of-cost-or-market.html#基本原理",
+    "title": "12  财务会计中的成本与市价孰低法（Lower-of-Cost-or-Market）",
+    "section": "",
+    "text": "历史成本\n当前市价\n存货账面价值\n\n\n\n\n100\n80\n80\n\n\n100\n100\n100\n\n\n100\n120\n100",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>财务会计中的成本与市价孰低法（Lower-of-Cost-or-Market）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-lower-of-cost-or-market.html#存货减记inventory-write-down",
+    "href": "chapters/12-lower-of-cost-or-market.html#存货减记inventory-write-down",
+    "title": "12  财务会计中的成本与市价孰低法（Lower-of-Cost-or-Market）",
+    "section": "12.2 存货减记（Inventory Write-down）",
+    "text": "12.2 存货减记（Inventory Write-down）\nWrite down 是指降低资产的账面价值。按照课件的简化规则，如果存货市价低于历史成本，企业应在价格下降发生的会计期间进行减记，而不是等到商品实际出售时才确认损失。\n例如，一家手机零售商购入 100 部手机，每部成本为 500 美元。由于新款手机上市，旧款手机的重置成本下降至每部 400 美元。\n\n\n\n项目\n金额（美元）\n\n\n\n\n原始存货成本\n50,000\n\n\n当前市价（按重置成本计算）\n40,000\n\n\n存货减记金额\n10,000\n\n\n\n在采用上述简化计量规则并满足减记条件时，一种常见的会计分录为：\n\n\n\nAccount\nDebit\nCredit\n\n\n\n\nCost of Goods Sold\n10,000\n\n\n\nInventory\n\n10,000\n\n\n\n也可以根据适用的会计处理要求，单独确认存货减记损失。\n不考虑所得税及其他因素，该调整使资产减少 10,000 美元，费用增加 10,000 美元，净利润和所有者权益各减少 10,000 美元。该分录本身不涉及现金流动。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>财务会计中的成本与市价孰低法（Lower-of-Cost-or-Market）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-lower-of-cost-or-market.html#market-value-与-replacement-cost",
+    "href": "chapters/12-lower-of-cost-or-market.html#market-value-与-replacement-cost",
+    "title": "12  财务会计中的成本与市价孰低法（Lower-of-Cost-or-Market）",
+    "section": "12.3 Market Value 与 Replacement Cost",
+    "text": "12.3 Market Value 与 Replacement Cost\n本课件将 Market Value 简化定义为 Replacement Cost（重置成本），即在当前市场条件下重新购入相同或类似存货所需要支付的成本。\n\n\n\n概念\n含义\n\n\n\n\nHistorical Cost（历史成本）\n最初购入商品的成本\n\n\nReplacement Cost（重置成本）\n当前重新购入商品的成本\n\n\nSelling Price（销售价格）\n将商品出售给客户所能获得的价格\n\n\n\n例如，一件商品最初购入成本为 100 美元，现在重新购入仅需 80 美元，而售价为 110 美元。按照课件中的简化规则，存货按 80 美元计价，而不是 110 美元。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>财务会计中的成本与市价孰低法（Lower-of-Cost-or-Market）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-lower-of-cost-or-market.html#谨慎性原则conservatism",
+    "href": "chapters/12-lower-of-cost-or-market.html#谨慎性原则conservatism",
+    "title": "12  财务会计中的成本与市价孰低法（Lower-of-Cost-or-Market）",
+    "section": "12.4 谨慎性原则（Conservatism）",
+    "text": "12.4 谨慎性原则（Conservatism）\n谨慎性原则要求企业在存在不确定性的情况下避免高估资产和收益，也避免低估负债和费用，但并不意味着可以故意低估资产或利润。\nLCM 体现了对未实现损失与未实现收益的不同处理：及时确认符合条件的存货价值损失，但不因存货市价上涨至历史成本以上而提前确认收益。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>财务会计中的成本与市价孰低法（Lower-of-Cost-or-Market）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-lower-of-cost-or-market.html#与历史成本原则cost-principle的关系",
+    "href": "chapters/12-lower-of-cost-or-market.html#与历史成本原则cost-principle的关系",
+    "title": "12  财务会计中的成本与市价孰低法（Lower-of-Cost-or-Market）",
+    "section": "12.5 与历史成本原则（Cost Principle）的关系",
+    "text": "12.5 与历史成本原则（Cost Principle）的关系\n历史成本原则强调资产初始确认时以取得成本计量；LCM 则是在期末存货价值下降时对历史成本计量作出修正。\n补充说明： 本笔记沿用课件中传统 LCM 的简化教学口径。实际会计准则中的存货减记还涉及可变现净值（Net Realizable Value，NRV），传统 LCM 下的重置成本也可能受到上下限约束。具体计量方法取决于适用准则及存货计价方法，不能将重置成本直接等同于所有情况下的存货计量基础。\n核心结论： 成本与市价孰低法的重点在于及时反映符合条件的存货价值下降，避免高估期末存货及当期利润。",
+    "crumbs": [
+      "商品流通与存货会计",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>财务会计中的成本与市价孰低法（Lower-of-Cost-or-Market）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/13-accounting-midterm-review.html",
+    "href": "chapters/13-accounting-midterm-review.html",
+    "title": "13  期中复习题目",
+    "section": "",
+    "text": "13.1 题目（Transaction Cases）\n本题根据财务会计复习课件《Review for MIDI》第2页的 Transaction 案例整理。要求根据13笔交易编制 Journal（日记账）、Ledger（分类账）和 Income Statement（利润表）。\n以下金额单位均为千（Thousands）。\n原题将第1–2笔归为 Financing Activities，第3–4笔归为 Investing Activities，第5–13笔列在 Operating Activities 下。该分组不等同于正式现金流量表分类；例如现金股利通常可列入筹资活动。\n解题假设： 公司期初各账户余额为零；第3、4笔假定为现金购买；采用永续盘存制，简化生产成本结转，不单列在产品账户；不考虑题目未给出的折旧、应计利息或其他期末调整。",
+    "crumbs": [
+      "综合复习",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>期中复习题目</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/13-accounting-midterm-review.html#题目transaction-cases",
+    "href": "chapters/13-accounting-midterm-review.html#题目transaction-cases",
+    "title": "13  期中复习题目",
+    "section": "",
+    "text": "No.\nTransaction（原题交易内容）\n\n\n\n\n1\nShareholders invest 3,200 to start a business.\n\n\n2\nThe company borrows 5,100 from the bank for six months.\n\n\n3\nPurchases PPE for 5,700.\n\n\n4\nPurchases land for 150.\n\n\n5\nPurchases raw materials for 2,400, pays 1,600 in cash, and will pay the balance next year.\n\n\n6\nProduces finished goods valued at 3,600, consuming raw materials costing 2,400 and paying labor costs of 1,200 in cash.\n\n\n7\nMakes revenue of 4,300 with COGS of 3,100; receives cash of 3,000 and will receive the balance next year.\n\n\n8\nPays 150 in cash for next year’s purchase of raw materials.\n\n\n9\nPays administrative expenses of 150 and selling expenses of 250 in cash.\n\n\n10\nPays research and development expenses of 50 in cash.\n\n\n11\nPays bank interest of 130 in cash.\n\n\n12\nPays income taxes of 100 in cash.\n\n\n13\nPays cash dividends of 100.",
+    "crumbs": [
+      "综合复习",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>期中复习题目</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/13-accounting-midterm-review.html#journal日记账",
+    "href": "chapters/13-accounting-midterm-review.html#journal日记账",
+    "title": "13  期中复习题目",
+    "section": "13.2 Journal（日记账）",
+    "text": "13.2 Journal（日记账）\n\n\n\nNo.\nAccount Title\nDebit\nCredit\n\n\n\n\n1\nCash\n3,200\n\n\n\n\nShare Capital\n\n3,200\n\n\n2\nCash\n5,100\n\n\n\n\nShort-term Notes Payable\n\n5,100\n\n\n3\nProperty, Plant and Equipment (excluding land)\n5,700\n\n\n\n\nCash\n\n5,700\n\n\n4\nLand\n150\n\n\n\n\nCash\n\n150\n\n\n5\nRaw Materials Inventory\n2,400\n\n\n\n\nCash\n\n1,600\n\n\n\nAccounts Payable\n\n800\n\n\n6\nFinished Goods Inventory\n3,600\n\n\n\n\nRaw Materials Inventory\n\n2,400\n\n\n\nCash\n\n1,200\n\n\n7(a)\nCash\n3,000\n\n\n\n\nAccounts Receivable\n1,300\n\n\n\n\nSales Revenue\n\n4,300\n\n\n7(b)\nCost of Goods Sold\n3,100\n\n\n\n\nFinished Goods Inventory\n\n3,100\n\n\n8\nAdvances to Suppliers (Prepaid Expenses)\n150\n\n\n\n\nCash\n\n150\n\n\n9\nAdministrative Expenses\n150\n\n\n\n\nSelling Expenses\n250\n\n\n\n\nCash\n\n400\n\n\n10\nResearch and Development Expenses\n50\n\n\n\n\nCash\n\n50\n\n\n11\nInterest Expense\n130\n\n\n\n\nCash\n\n130\n\n\n12\nIncome Tax Expense\n100\n\n\n\n\nCash\n\n100\n\n\n13\nDividends\n100\n\n\n\n\nCash\n\n100\n\n\n\nTotal\n28,480\n28,480\n\n\n\n\n13.2.1 关键交易解析\n\nTransaction 6：生产产品。 原材料成本 2,400 与直接人工成本 1,200 共同构成产成品成本 3,600。人工成本在此计入存货，而不是直接确认为当期费用。为简化分录，省略 Work in Process（在产品）中间账户。\nTransaction 7：销售商品。 永续盘存制下须同时记录销售收入和销售成本。即使有 1,300 尚未收到，也应确认全部销售收入 4,300；销售成本 3,100 从产成品存货转入 COGS。\nTransaction 8：预付采购款。 150 对应下一年的原材料采购，应确认为预付资产（Advances to Suppliers），不是本期费用。\nTransaction 13：支付股利。 Dividends 是向股东分配利润，不属于费用，不影响本期净利润。",
+    "crumbs": [
+      "综合复习",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>期中复习题目</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/13-accounting-midterm-review.html#ledger分类账",
+    "href": "chapters/13-accounting-midterm-review.html#ledger分类账",
+    "title": "13  期中复习题目",
+    "section": "13.3 Ledger（分类账）",
+    "text": "13.3 Ledger（分类账）\n以下为结账前分类账，括号内为交易编号。Dr. 表示借方余额，Cr. 表示贷方余额。\n\n13.3.1 Assets（资产）\n\n\n\n\n\n\n\n\n\nAccount\nDebit postings\nCredit postings\nEnding Balance\n\n\n\n\nCash\n3,200 (1); 5,100 (2); 3,000 (7)\n5,700 (3); 150 (4); 1,600 (5); 1,200 (6); 150 (8); 400 (9); 50 (10); 130 (11); 100 (12); 100 (13)\n1,720 Dr.\n\n\nAccounts Receivable\n1,300 (7)\n—\n1,300 Dr.\n\n\nRaw Materials Inventory\n2,400 (5)\n2,400 (6)\n0\n\n\nFinished Goods Inventory\n3,600 (6)\n3,100 (7)\n500 Dr.\n\n\nAdvances to Suppliers\n150 (8)\n—\n150 Dr.\n\n\nPPE (excluding land)\n5,700 (3)\n—\n5,700 Dr.\n\n\nLand\n150 (4)\n—\n150 Dr.\n\n\nTotal Assets\n\n\n9,520\n\n\n\n以 Cash 的 T-account 为例：\n\n\n\nDebit\nCredit\n\n\n\n\n3,200\n5,700\n\n\n5,100\n150\n\n\n3,000\n1,600\n\n\n\n1,200\n\n\n\n150\n\n\n\n400\n\n\n\n50\n\n\n\n130\n\n\n\n100\n\n\n\n100\n\n\n11,300\n9,580\n\n\nEnding balance: 1,720 Dr.\n\n\n\n\n\n\n13.3.2 Liabilities（负债）\n\n\n\nAccount\nDebit postings\nCredit postings\nEnding Balance\n\n\n\n\nShort-term Notes Payable\n—\n5,100 (2)\n5,100 Cr.\n\n\nAccounts Payable\n—\n800 (5)\n800 Cr.\n\n\nTotal Liabilities\n\n\n5,900\n\n\n\n\n\n13.3.3 Stockholders’ Equity（股东权益）\n\n\n\nAccount\nDebit postings\nCredit postings\nEnding Balance\n\n\n\n\nShare Capital\n—\n3,200 (1)\n3,200 Cr.\n\n\nDividends\n100 (13)\n—\n100 Dr.\n\n\n\n\n\n13.3.4 Revenue（收入）\n\n\n\nAccount\nDebit postings\nCredit postings\nEnding Balance\n\n\n\n\nSales Revenue\n—\n4,300 (7)\n4,300 Cr.\n\n\n\n\n\n13.3.5 Expenses（费用）\n\n\n\nAccount\nDebit postings\nCredit postings\nEnding Balance\n\n\n\n\nCost of Goods Sold\n3,100 (7)\n—\n3,100 Dr.\n\n\nAdministrative Expenses\n150 (9)\n—\n150 Dr.\n\n\nSelling Expenses\n250 (9)\n—\n250 Dr.\n\n\nResearch and Development Expenses\n50 (10)\n—\n50 Dr.\n\n\nInterest Expense\n130 (11)\n—\n130 Dr.\n\n\nIncome Tax Expense\n100 (12)\n—\n100 Dr.\n\n\nTotal Expenses\n3,780\n\n3,780 Dr.\n\n\n\n试算平衡（Trial Balance）：借方余额合计为 9,520 + 100 + 3,780 = 13,400；贷方余额合计为 5,900 + 3,200 + 4,300 = 13,400。",
+    "crumbs": [
+      "综合复习",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>期中复习题目</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/13-accounting-midterm-review.html#income-statement利润表",
+    "href": "chapters/13-accounting-midterm-review.html#income-statement利润表",
+    "title": "13  期中复习题目",
+    "section": "13.4 Income Statement（利润表）",
+    "text": "13.4 Income Statement（利润表）\n采用多步式利润表（Multi-step Income Statement）。\n\n\n\nItems\nAmount (Thousands)\n\n\n\n\nSales Revenue（销售收入）\n4,300\n\n\nLess: Cost of Goods Sold（销售成本）\n(3,100)\n\n\nGross Profit（毛利润）\n1,200\n\n\nOperating Expenses（营业费用）\n\n\n\nAdministrative Expenses\n(150)\n\n\nSelling Expenses\n(250)\n\n\nResearch and Development Expenses\n(50)\n\n\nTotal Operating Expenses\n(450)\n\n\nOperating Income（营业利润）\n750\n\n\nLess: Interest Expense\n(130)\n\n\nIncome Before Tax（税前利润）\n620\n\n\nLess: Income Tax Expense\n(100)\n\n\nNet Income（净利润）\n520\n\n\n\n\n\n\nProfitability Ratio\nCalculation\nResult\n\n\n\n\nGross Profit Margin（毛利率）\n1,200 ÷ 4,300\n27.91%\n\n\nOperating Profit Margin（营业利润率）\n750 ÷ 4,300\n17.44%\n\n\nNet Profit Margin（净利率）\n520 ÷ 4,300\n12.09%",
+    "crumbs": [
+      "综合复习",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>期中复习题目</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/13-accounting-midterm-review.html#会计恒等式验证accounting-equation",
+    "href": "chapters/13-accounting-midterm-review.html#会计恒等式验证accounting-equation",
+    "title": "13  期中复习题目",
+    "section": "13.5 会计恒等式验证（Accounting Equation）",
+    "text": "13.5 会计恒等式验证（Accounting Equation）\n期初留存收益为零，期末 Retained Earnings = Net Income − Dividends = 520 − 100 = 420。\n\n\n\n\n\n\n\n\n\nAssets\nAmount\nLiabilities & Equity\nAmount\n\n\n\n\nCash\n1,720\nShort-term Notes Payable\n5,100\n\n\nAccounts Receivable\n1,300\nAccounts Payable\n800\n\n\nInventory\n500\nShare Capital\n3,200\n\n\nAdvances to Suppliers\n150\nRetained Earnings\n420\n\n\nPPE (excluding land)\n5,700\n\n\n\n\nLand\n150\n\n\n\n\nTotal Assets\n9,520\nTotal Liabilities & Equity\n9,520\n\n\n\nAssets = Liabilities + Stockholders’ Equity，即 9,520 = 5,900 + 3,620，会计恒等式成立。\n补充说明： 若13笔交易严格按题目顺序发生，第6笔结束后现金余额暂为 −350，意味着存在资金周转缺口。题目没有提供额外融资记录，因此不自行增加融资分录，保留原题数据。期末现金余额仍为 1,720。",
+    "crumbs": [
+      "综合复习",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>期中复习题目</span>"
+    ]
+  }
+]
