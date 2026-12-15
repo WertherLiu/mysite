@@ -23,6 +23,7 @@
 14. 2026-12-14 [财务会计中的结账分录（Closing Entries）]({{< relref "closing-entries.md" >}})
 15. 2026-12-14 [财务会计中的商品流通企业（Merchandising Company）]({{< relref "merchandising-company.md" >}})
 16. 2026-12-14 [财务会计中的成本与市价孰低法（Lower-of-Cost-or-Market）]({{< relref "lower-of-cost-or-market.md" >}})
+17. 2026-12-15 [期中复习题目]({{< relref "accounting-midterm-review.md" >}})
 
 ### 微观经济学
 
