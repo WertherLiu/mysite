@@ -1,0 +1,67 @@
+[
+  {
+    "id": "cost-principle",
+    "chapter": "chapters/01-cost-principle.qmd",
+    "original_sha": "95220865bb7161d29e8b83718d2203675a6c9cb0"
+  },
+  {
+    "id": "accounting-liabilities",
+    "chapter": "chapters/02-accounting-liabilities.qmd",
+    "original_sha": "e6ef75795a9d03f588235451b3b4877bbf029974"
+  },
+  {
+    "id": "accounts-receivable-service-revenue",
+    "chapter": "chapters/03-accounts-receivable-service-revenue.qmd",
+    "original_sha": "cfbcc74d6c26d43379c9e19115283ad537a94071"
+  },
+  {
+    "id": "prepaid-expenses-unearned-revenues",
+    "chapter": "chapters/04-prepaid-expenses-unearned-revenues.qmd",
+    "original_sha": "a8bbe14b6108ae33aef2676fb66ca66962755fe9"
+  },
+  {
+    "id": "net-income-worksheet",
+    "chapter": "chapters/05-net-income-worksheet.qmd",
+    "original_sha": "33e33a8d9b4fe842de1e8c304649c25c96100580"
+  },
+  {
+    "id": "closing-entries",
+    "chapter": "chapters/06-closing-entries.qmd",
+    "original_sha": "a34b7d22f47576fbd32f28e740d4a7f6647504c1"
+  },
+  {
+    "id": "merchandising-company",
+    "chapter": "chapters/07-merchandising-company.qmd",
+    "original_sha": "4d53f8920ecd2d12b0bb206e395e7d61ecda5cec"
+  },
+  {
+    "id": "inventory-systems",
+    "chapter": "chapters/08-inventory-systems.qmd",
+    "original_sha": "d79d0ca1d0108b2ca6bc769cdc4607940a4fa7b6"
+  },
+  {
+    "id": "fob-shipping-terms",
+    "chapter": "chapters/09-fob-shipping-terms.qmd",
+    "original_sha": "b045c85a4f03f0ba671b9a9c9ae3d076a72e6629"
+  },
+  {
+    "id": "purchase-discounts",
+    "chapter": "chapters/10-purchase-discounts.qmd",
+    "original_sha": "4a12a0f5640660b928ded0af089ac217ac3a5f40"
+  },
+  {
+    "id": "sales-returns-allowances",
+    "chapter": "chapters/11-sales-returns-allowances.qmd",
+    "original_sha": "c1d13ccb97d2607cf77664ed09ba41d1487a62a9"
+  },
+  {
+    "id": "lower-of-cost-or-market",
+    "chapter": "chapters/12-lower-of-cost-or-market.qmd",
+    "original_sha": "d6c6623ab084a51599ccee36fef7f77424dbb8b9"
+  },
+  {
+    "id": "accounting-midterm-review",
+    "chapter": "chapters/13-accounting-midterm-review.qmd",
+    "original_sha": "cfdc350c54b7f63781c5050236d261a8dcff86a6"
+  }
+]

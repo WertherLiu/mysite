@@ -1,0 +1,30 @@
+# 前言 {.unnumbered}
+
+本书由个人网站“学习—经济学”栏目中的 13 篇财务会计学习笔记整理而成，保留原有案例、会计分录、公式及中英文术语，按知识体系重新编排。内容采用课程中的简化教学口径，适用于财务会计课程学习与期中复习。
+
+## 会计基础
+
+- [财务会计中的历史成本原则（Cost Principle）](chapters/01-cost-principle.qmd)
+- [会计恒等式中的负债（Liabilities）](chapters/02-accounting-liabilities.qmd)
+- [应收账款与服务收入：一笔赊销服务交易](chapters/03-accounts-receivable-service-revenue.qmd)
+
+## 会计循环与期末处理
+
+- [财务会计中的预付费用与预收收入（Prepaid Expenses & Unearned Revenues）](chapters/04-prepaid-expenses-unearned-revenues.qmd)
+- [会计工作底稿中净利润的填列（Net Income in a Worksheet）](chapters/05-net-income-worksheet.qmd)
+- [财务会计中的结账分录（Closing Entries）](chapters/06-closing-entries.qmd)
+
+## 商品流通与存货会计
+
+- [财务会计中的商品流通企业（Merchandising Company）](chapters/07-merchandising-company.qmd)
+- [财务会计中的永续盘存制与定期盘存制（Inventory Systems）](chapters/08-inventory-systems.qmd)
+- [财务会计中的 FOB Shipping Point 与 FOB Destination](chapters/09-fob-shipping-terms.qmd)
+- [财务会计中的购货折扣条款及隐含融资成本（Purchase Discounts Terms）](chapters/10-purchase-discounts.qmd)
+- [财务会计中的销货退回与折让（Sales Returns and Allowances）](chapters/11-sales-returns-allowances.qmd)
+- [财务会计中的成本与市价孰低法（Lower-of-Cost-or-Market）](chapters/12-lower-of-cost-or-market.qmd)
+
+## 综合复习
+
+- [期中复习题目](chapters/13-accounting-midterm-review.qmd)
+
+[返回个人网站 · 学习—经济学](/study/)

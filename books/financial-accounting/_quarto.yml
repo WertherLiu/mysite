@@ -1,0 +1,48 @@
+project:
+  type: book
+  output-dir: docs
+
+lang: zh
+
+book:
+  title: "财务会计"
+  subtitle: "Financial Accounting｜课程笔记与期中复习"
+  author: "刘亚林"
+  search: true
+  page-navigation: true
+  chapters:
+    - index.qmd
+    - part: "会计基础"
+      chapters:
+        - chapters/01-cost-principle.qmd
+        - chapters/02-accounting-liabilities.qmd
+        - chapters/03-accounts-receivable-service-revenue.qmd
+    - part: "会计循环与期末处理"
+      chapters:
+        - chapters/04-prepaid-expenses-unearned-revenues.qmd
+        - chapters/05-net-income-worksheet.qmd
+        - chapters/06-closing-entries.qmd
+    - part: "商品流通与存货会计"
+      chapters:
+        - chapters/07-merchandising-company.qmd
+        - chapters/08-inventory-systems.qmd
+        - chapters/09-fob-shipping-terms.qmd
+        - chapters/10-purchase-discounts.qmd
+        - chapters/11-sales-returns-allowances.qmd
+        - chapters/12-lower-of-cost-or-market.qmd
+    - part: "综合复习"
+      chapters:
+        - chapters/13-accounting-midterm-review.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    code-copy: true
+    html-math-method: mathjax
+
+execute:
+  enabled: false
