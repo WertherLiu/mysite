@@ -25,6 +25,7 @@
 9. 2026-12-16 [霍特林模型（一）：市场覆盖、重叠与边界截断（Observation 1–2）]({{< relref "hotelling-coverage.md" >}})
 10. 2026-12-16 [霍特林模型（二）：统一定价与最优选址（Observation 3–4）]({{< relref "hotelling-pricing-location.md" >}})
 11. 2026-12-16 [霍特林模型（三）：最优开店数量与产品多样性（Takeaway 1.11–1.12）]({{< relref "hotelling-optimal-variety.md" >}})
+12. 2026-12-16 [古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）]({{< relref "cournot-heterogeneous-costs-hhi.md" >}})
 
 ### 宏观经济学
 
