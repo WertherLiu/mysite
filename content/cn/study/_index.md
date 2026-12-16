@@ -21,6 +21,7 @@
 5. 2026-12-16 [非线性定价与完美价格歧视（Non-linear Pricing and Perfect Price Discrimination）]({{< relref "nonlinear-pricing-perfect-discrimination.md" >}})
 6. 2026-12-16 [纵向产品差异化与二级价格歧视：信息租金为何扭曲质量？]({{< relref "vertical-differentiation-screening.md" >}})
 7. 2026-12-16 [两部收费与捆绑销售：二级价格歧视与市场效率]({{< relref "two-part-tariff-and-bundling.md" >}})
+8. 2026-12-16 [搭售、捆绑销售与批量定价（Tying、Bundling 与 Bulk Pricing）]({{< relref "tying-bundling-bulk-pricing.md" >}})
 
 ### 宏观经济学
 
