@@ -15,6 +15,7 @@
 ### 微观经济学
 
 1. 2026-12-16 [经济学中的弹性（Elasticity）：直觉、导数与应用]({{< relref "elasticity.md" >}})
+2. 2026-12-16 [Lerner’s Formula 与 Lerner’s Index：市场势力的衡量]({{< relref "lerner-index.md" >}})
 
 ### 宏观经济学
 
