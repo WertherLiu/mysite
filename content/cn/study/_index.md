@@ -18,6 +18,7 @@
 2. 2026-12-16 [Lerner’s Formula 与 Lerner’s Index：市场势力的衡量]({{< relref "lerner-index.md" >}})
 3. 2026-12-16 [垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）]({{< relref "monopoly-welfare-dwl.md" >}})
 4. 2026-12-16 [三级价格歧视的福利效应：Bergemann, Brooks and Morris (2015)]({{< relref "third-degree-price-discrimination-welfare.md" >}})
+5. 2026-12-16 [非线性定价与完美价格歧视（Non-linear Pricing and Perfect Price Discrimination）]({{< relref "nonlinear-pricing-perfect-discrimination.md" >}})
 
 ### 宏观经济学
 
