@@ -16,6 +16,7 @@
 
 1. 2026-12-16 [经济学中的弹性（Elasticity）：直觉、导数与应用]({{< relref "elasticity.md" >}})
 2. 2026-12-16 [Lerner’s Formula 与 Lerner’s Index：市场势力的衡量]({{< relref "lerner-index.md" >}})
+3. 2026-12-16 [垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）]({{< relref "monopoly-welfare-dwl.md" >}})
 
 ### 宏观经济学
 
