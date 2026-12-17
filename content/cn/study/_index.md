@@ -12,6 +12,7 @@
 4. 2026-12-13 [股票技术分析中的阻力区、支撑区与多头信号]({{< relref "support-resistance-bullish-signals.md" >}})
 5. 2026-12-13 [为什么技术分析可能失效？利润最大化与有效市场假说]({{< relref "technical-analysis-market-efficiency.md" >}})
 6. 2026-12-17 [套利限制（Limits to Arbitrage）：对冲与基本面风险]({{< relref "limits-to-arbitrage.md" >}})
+7. 2026-12-17 [梅尔文资本做空游戏驿站：卖空约束、保证金与逼空]({{< relref "melvin-capital-gamestop-short-squeeze.md" >}})
 
 ### 微观经济学
 
