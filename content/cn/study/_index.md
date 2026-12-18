@@ -16,22 +16,7 @@
 
 ### 微观经济学
 
-1. 2026-12-16 [经济学中的弹性（Elasticity）：直觉、导数与应用]({{< relref "elasticity.md" >}})
-2. 2026-12-16 [Lerner’s Formula 与 Lerner’s Index：市场势力的衡量]({{< relref "lerner-index.md" >}})
-3. 2026-12-16 [垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）]({{< relref "monopoly-welfare-dwl.md" >}})
-4. 2026-12-16 [三级价格歧视的福利效应：Bergemann, Brooks and Morris (2015)]({{< relref "third-degree-price-discrimination-welfare.md" >}})
-5. 2026-12-16 [非线性定价与完美价格歧视（Non-linear Pricing and Perfect Price Discrimination）]({{< relref "nonlinear-pricing-perfect-discrimination.md" >}})
-6. 2026-12-16 [纵向产品差异化与二级价格歧视：信息租金为何扭曲质量？]({{< relref "vertical-differentiation-screening.md" >}})
-7. 2026-12-16 [两部收费与捆绑销售：二级价格歧视与市场效率]({{< relref "two-part-tariff-and-bundling.md" >}})
-8. 2026-12-16 [搭售、捆绑销售与批量定价（Tying、Bundling 与 Bulk Pricing）]({{< relref "tying-bundling-bulk-pricing.md" >}})
-9. 2026-12-16 [霍特林模型（一）：市场覆盖、重叠与边界截断（Observation 1–2）]({{< relref "hotelling-coverage.md" >}})
-10. 2026-12-16 [霍特林模型（二）：统一定价与最优选址（Observation 3–4）]({{< relref "hotelling-pricing-location.md" >}})
-11. 2026-12-16 [霍特林模型（三）：最优开店数量与产品多样性（Takeaway 1.11–1.12）]({{< relref "hotelling-optimal-variety.md" >}})
-12. 2026-12-17 [古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补]({{< relref "cournot-duopoly-strategic-substitutes.md" >}})
-13. 2026-12-16 [古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）]({{< relref "cournot-heterogeneous-costs-hhi.md" >}})
-14. 2026-12-18 [差异化 Bertrand 竞争：为什么对手涨价，我也愿意涨价？]({{< relref "bertrand-differentiated-products.md" >}})
-15. 2026-12-18 [序贯价格竞争：为什么价格跟随者具有后发优势？]({{< relref "sequential-price-competition.md" >}})
-16. 2026-12-18 [竞争中的个性化定价：为什么价格歧视可能使消费者受益？]({{< relref "personalized-pricing-under-competition.md" >}})
+1. 2026-12-18 [产业组织理论（Industrial Organization）](/books/industrial-organization/)
 
 ### 宏观经济学
 

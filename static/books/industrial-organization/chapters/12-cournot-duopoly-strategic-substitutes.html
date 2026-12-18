@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-Hans" xml:lang="zh-Hans"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>12&nbsp; 古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补 – 产业组织理论</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/13-cournot-heterogeneous-costs-hhi.html" rel="next">
+<link href="../chapters/11-tying-bundling-bulk-pricing.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-566be7d0eb6ba3379b28ff1b366fd2d2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "没有结果",
+    "search-matching-documents-text": "匹配的文档",
+    "search-copy-link-title": "复制搜索链接",
+    "search-hide-matches-text": "隐藏其它匹配结果",
+    "search-more-match-text": "更多匹配结果",
+    "search-more-matches-text": "更多匹配结果",
+    "search-clear-button-title": "清除",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "提交",
+    "search-label": "搜索"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">跳至主要内容</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="工具栏">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="展开或折叠侧边栏导航" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/12-cournot-duopoly-strategic-substitutes.html">寡头竞争（Oligopoly Competition）</a></li><li class="breadcrumb-item"><a href="../chapters/12-cournot-duopoly-strategic-substitutes.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="搜索" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="网站">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">产业组织理论</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="搜索"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">前言</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">垄断企业行为（Monopoly Behaviors）</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01-elasticity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">经济学中的弹性（Elasticity）：直觉、导数与应用</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02-lerner-index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Lerner’s Formula 与 Lerner’s Index：市场势力的衡量</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03-monopoly-welfare-dwl.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04-third-degree-price-discrimination-welfare.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">三级价格歧视的福利效应：Bergemann, Brooks and Morris (2015)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05-nonlinear-pricing-perfect-discrimination.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">非线性定价与完美价格歧视（Non-linear Pricing and Perfect Price Discrimination）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06-vertical-differentiation-screening.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">纵向产品差异化与二级价格歧视：信息租金为何扭曲质量？</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07-hotelling-coverage.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">霍特林模型（一）：市场覆盖、重叠与边界截断（Observation 1–2）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08-hotelling-pricing-location.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">霍特林模型（二）：统一定价与最优选址（Observation 3–4）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09-hotelling-optimal-variety.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">霍特林模型（三）：最优开店数量与产品多样性（Takeaway 1.11–1.12）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10-two-part-tariff-and-bundling.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">两部收费与捆绑销售：二级价格歧视与市场效率</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11-tying-bundling-bulk-pricing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">搭售、捆绑销售与批量定价（Tying、Bundling 与 Bulk Pricing）</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">寡头竞争（Oligopoly Competition）</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/12-cournot-duopoly-strategic-substitutes.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/13-cournot-heterogeneous-costs-hhi.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/14-bertrand-differentiated-products.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">差异化 Bertrand 竞争：为什么对手涨价，我也愿意涨价？</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/15-sequential-price-competition.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">序贯价格竞争：为什么价格跟随者具有后发优势？</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/16-personalized-pricing-under-competition.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">竞争中的个性化定价：为什么价格歧视可能使消费者受益？</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">目录</h2>
+   
+  <ul class="collapse">
+  <li><a href="#对手减产为什么我愿意扩产" id="toc-对手减产为什么我愿意扩产" class="nav-link active" data-scroll-target="#对手减产为什么我愿意扩产"><span class="header-section-number">12.1</span> 对手减产，为什么我愿意扩产？</a></li>
+  <li><a href="#战略替代性如何体现在最优反应中" id="toc-战略替代性如何体现在最优反应中" class="nav-link" data-scroll-target="#战略替代性如何体现在最优反应中"><span class="header-section-number">12.2</span> 战略替代性如何体现在最优反应中？</a></li>
+  <li><a href="#对手的成本上涨-3-元谁会增产多少" id="toc-对手的成本上涨-3-元谁会增产多少" class="nav-link" data-scroll-target="#对手的成本上涨-3-元谁会增产多少"><span class="header-section-number">12.3</span> 对手的成本上涨 3 元，谁会增产多少？</a></li>
+  <li><a href="#低成本企业为什么没有包揽全部生产" id="toc-低成本企业为什么没有包揽全部生产" class="nav-link" data-scroll-target="#低成本企业为什么没有包揽全部生产"><span class="header-section-number">12.4</span> 低成本企业为什么没有包揽全部生产？</a></li>
+  <li><a href="#高成本企业何时停产" id="toc-高成本企业何时停产" class="nav-link" data-scroll-target="#高成本企业何时停产"><span class="header-section-number">12.5</span> 高成本企业何时停产？</a></li>
+  <li><a href="#换成价格竞争为什么会出现战略互补" id="toc-换成价格竞争为什么会出现战略互补" class="nav-link" data-scroll-target="#换成价格竞争为什么会出现战略互补"><span class="header-section-number">12.6</span> 换成价格竞争，为什么会出现战略互补？</a></li>
+  <li><a href="#讲义思考题高成本企业的成本上升行业总利润会下降吗" id="toc-讲义思考题高成本企业的成本上升行业总利润会下降吗" class="nav-link" data-scroll-target="#讲义思考题高成本企业的成本上升行业总利润会下降吗"><span class="header-section-number">12.7</span> 讲义思考题：高成本企业的成本上升，行业总利润会下降吗？</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/12-cournot-duopoly-strategic-substitutes.html">寡头竞争（Oligopoly Competition）</a></li><li class="breadcrumb-item"><a href="../chapters/12-cournot-duopoly-strategic-substitutes.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>对应讲义：第 2.1.5 节。</em></p>
+<p>假设两家企业销售同一种产品。对手每件产品的成本上涨 3 元，我的成本没有变化，为什么我会愿意多生产一件？如果我能接手对手的全部订单，为什么还会留给它一部分市场？</p>
+<p>这两个问题都可以从企业的同一个决策入手。<strong>多卖一件能赚多少钱，又会让原来卖出的每一件少赚多少钱？</strong></p>
+<section id="对手减产为什么我愿意扩产" class="level2" data-number="12.1">
+<h2 data-number="12.1" class="anchored" data-anchor-id="对手减产为什么我愿意扩产"><span class="header-section-number">12.1</span> 对手减产，为什么我愿意扩产？</h2>
+<p>两家企业同时选择产量，市场逆需求为 <span class="math inline">\(P=A-B(q_1+q_2)\)</span>，其中 <span class="math inline">\(B&gt;0\)</span>。两家的边际成本恒定，满足 <span class="math inline">\(c_1\le c_2&lt;A\)</span>，没有固定成本和产能限制。先从企业 1 的角度看，给定对手的产量 <span class="math inline">\(q_2\)</span>，它面对的剩余逆需求是</p>
+<p><span class="math display">\[
+P=(A-Bq_2)-Bq_1.
+\]</span></p>
+<p>假设 <span class="math inline">\(P=100-q_1-q_2\)</span>，企业 1 的边际成本为 10。对手生产 10 件时，企业 1 生产 40 件，市场价格为 50，利润为 1,600。此时多生产一件划算吗？</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 26%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>对手产量</th>
+<th style="text-align: right;">我生产 40 件的利润</th>
+<th style="text-align: right;">我生产 41 件的利润</th>
+<th style="text-align: right;">多生产一件的净收益</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>10 件</td>
+<td style="text-align: right;">1,600</td>
+<td style="text-align: right;">1,599</td>
+<td style="text-align: right;">−1</td>
+</tr>
+<tr class="even">
+<td>8 件</td>
+<td style="text-align: right;">1,680</td>
+<td style="text-align: right;">1,681</td>
+<td style="text-align: right;">+1</td>
+</tr>
+</tbody>
+</table>
+<p>以第二行为例，多生产一件会让价格从 52 降到 51。新卖出的这一件能赚 41 元，原来的 40 件各少赚 1 元，合计净赚 1 元。<strong>对手少生产两件，抬高了我能卖出的价格，但我扩产给原有销量造成的降价损失仍是 40 元。</strong> 所以，同样是第 41 件，现在值得生产了。</p>
+</section>
+<section id="战略替代性如何体现在最优反应中" class="level2" data-number="12.2">
+<h2 data-number="12.2" class="anchored" data-anchor-id="战略替代性如何体现在最优反应中"><span class="header-section-number">12.2</span> 战略替代性如何体现在最优反应中？</h2>
+<p>企业 1 的利润和边际收益分别为</p>
+<p><span class="math display">\[
+\pi_1=[A-B(q_1+q_2)-c_1]q_1,
+\]</span></p>
+<p><span class="math display">\[
+MR_1=A-Bq_2-2Bq_1.
+\]</span></p>
+<p>对手增产会降低我的边际收益。令边际收益等于边际成本，并考虑产量不能为负，得到两条最优反应函数。</p>
+<p><span class="math display">\[
+BR_1(q_2)=\max\left\{0,\frac{A-c_1}{2B}-\frac{q_2}{2}\right\},
+\]</span></p>
+<p><span class="math display">\[
+BR_2(q_1)=\max\left\{0,\frac{A-c_2}{2B}-\frac{q_1}{2}\right\}.
+\]</span></p>
+<p>只要我的最优产量为正，对手每多生产两件，我的最优产量就减少一件。这种最优反应随对方行动水平上升而下降的关系，称为<strong>战略替代性（strategic substitutes）</strong>。</p>
+<p>这里要分清两个问题。对手的<strong>产量</strong>改变时，我沿自己的最优反应曲线移动。对手的<strong>成本</strong>上升时，它的反应曲线向内移动，我的反应曲线保持不变。两条曲线的新交点才是新的均衡。两家同时决策，推理时无需假设谁先行动。</p>
+</section>
+<section id="对手的成本上涨-3-元谁会增产多少" class="level2" data-number="12.3">
+<h2 data-number="12.3" class="anchored" data-anchor-id="对手的成本上涨-3-元谁会增产多少"><span class="header-section-number">12.3</span> 对手的成本上涨 3 元，谁会增产多少？</h2>
+<p>当两家都生产时，联立两条最优反应函数可得</p>
+<p><span class="math display">\[
+q_1^*=\frac{A-2c_1+c_2}{3B},\qquad q_2^*=\frac{A-2c_2+c_1}{3B}.
+\]</span></p>
+<p><span class="math display">\[
+Q^*=\frac{2A-c_1-c_2}{3B},\qquad P^*=\frac{A+c_1+c_2}{3}.
+\]</span></p>
+<p>沿用前面的例子，固定 <span class="math inline">\(c_1=10\)</span>，让 <span class="math inline">\(c_2\)</span> 从 40 上升到 43。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;">企业 2 的边际成本</th>
+<th style="text-align: right;">企业 1 产量</th>
+<th style="text-align: right;">企业 2 产量</th>
+<th style="text-align: right;">总产量</th>
+<th style="text-align: right;">价格</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">50</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">49</td>
+<td style="text-align: right;">51</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">变化</td>
+<td style="text-align: right;">+1</td>
+<td style="text-align: right;">−2</td>
+<td style="text-align: right;">−1</td>
+<td style="text-align: right;">+1</td>
+</tr>
+</tbody>
+</table>
+<p>这就是开头两行利润计算中，对手产量从 10 变成 8 的原因。企业 2 的成本上升，企业 1 只补上了它减产的一半，市场总产量因此下降，价格上升。</p>
+<p>讲义 Takeaway 2.3 的前三点可以直接从均衡式读出。在两家都生产的范围内，任一家成本上升，自己的产量减少，对手的产量增加，总产量下降，价格上升。两家产量之差为</p>
+<p><span class="math display">\[
+q_1^*-q_2^*=\frac{c_2-c_1}{B}.
+\]</span></p>
+<p>因此，成本较低的企业占有更大的市场份额。注意反应函数的斜率是 <span class="math inline">\(-1/2\)</span>，而对手成本对我均衡产量的影响是 <span class="math inline">\(1/(3B)\)</span>。前者问对手多生产一件会怎样，后者问对手成本多一元会怎样。</p>
+</section>
+<section id="低成本企业为什么没有包揽全部生产" class="level2" data-number="12.4">
+<h2 data-number="12.4" class="anchored" data-anchor-id="低成本企业为什么没有包揽全部生产"><span class="header-section-number">12.4</span> 低成本企业为什么没有包揽全部生产？</h2>
+<p>回到 <span class="math inline">\(c_2=40\)</span> 的情形。市场价格为 50，高成本企业每件仍赚 10 元，生产 10 件可以获得 100 元利润。</p>
+<p>从社会角度，维持总产量 50 件，把这 10 件交给企业 1，生产成本会从 <span class="math inline">\(40\times10+10\times40=800\)</span> 降到 <span class="math inline">\(50\times10=500\)</span>。同样的产量可以节约 300 元，这就是<strong>生产无效率</strong>。</p>
+<p>但企业 1 只能决定自己的产量。若它单方面从 40 件增产到 50 件，对手仍生产 10 件，市场总产量就会达到 60 件，价格跌到 40。企业 1 的利润从 1,600 降至 <span class="math inline">\(50\times(40-10)=1{,}500\)</span>。</p>
+<p><strong>把对手的 10 件转给自己生产，与自己单方面多生产 10 件，后果完全不同。</strong> 这解释了为什么社会可以节约生产成本，而企业 1 却没有单方面扩产的激励。</p>
+<p>此外，价格 50 仍高于最低边际成本 10。若由企业 1 生产，社会有效产量为 90 件。即使解决了谁来生产的问题，生产多少仍然影响福利，这属于配置效率问题。</p>
+</section>
+<section id="高成本企业何时停产" class="level2" data-number="12.5">
+<h2 data-number="12.5" class="anchored" data-anchor-id="高成本企业何时停产"><span class="header-section-number">12.5</span> 高成本企业何时停产？</h2>
+<p>若企业 1 独占市场，它会选择</p>
+<p><span class="math display">\[
+q_1^M=\frac{A-c_1}{2B},\qquad P_1^M=\frac{A+c_1}{2}.
+\]</span></p>
+<p>在这个产量下，企业 2 从零开始生产的边际收益恰好是 <span class="math inline">\(P_1^M\)</span>。如果连第一小单位的边际收益都无法超过成本，继续增产只会更不划算。因此</p>
+<p><span class="math display">\[
+q_2^*&gt;0\quad\Longleftrightarrow\quad c_2&lt;P_1^M.
+\]</span></p>
+<p>例子中的门槛是 55。当 <span class="math inline">\(c_2\ge55\)</span> 时，企业 2 停产，企业 1 生产 45 件，价格为 55。此后企业 2 的成本即使继续上升，市场价格和产量也不再变化。这是 Takeaway 2.3 后两点所强调的共存条件与停产边界。</p>
+</section>
+<section id="换成价格竞争为什么会出现战略互补" class="level2" data-number="12.6">
+<h2 data-number="12.6" class="anchored" data-anchor-id="换成价格竞争为什么会出现战略互补"><span class="header-section-number">12.6</span> 换成价格竞争，为什么会出现战略互补？</h2>
+<p>假设两家企业出售差异化的替代品，同时定价。企业 1 面对的需求为 <span class="math inline">\(q_1=a-bp_1+dp_2\)</span>，其中 <span class="math inline">\(b&gt;d&gt;0\)</span>。最大化 <span class="math inline">\((p_1-c_1)q_1\)</span>，可得内点最优价格</p>
+<p><span class="math display">\[
+BR_1(p_2)=\frac{a+dp_2+bc_1}{2b},\qquad BR_1'(p_2)=\frac{d}{2b}&gt;0.
+\]</span></p>
+<p>对手涨价后，部分顾客转向我。在这个线性需求模型中，我每涨一元损失的销量仍为 <span class="math inline">\(b\)</span>，但能享受更高售价的顾客更多了，因此我也愿意提高价格。这叫<strong>战略互补性（strategic complements）</strong>。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>模型</th>
+<th>对手的行动</th>
+<th>对我的边际激励</th>
+<th>我的最优反应</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>同质品古诺竞争</td>
+<td>增产</td>
+<td>扩产的收益降低</td>
+<td>减产，战略替代</td>
+</tr>
+<tr class="even">
+<td>上述差异化伯特兰竞争</td>
+<td>涨价</td>
+<td>提价的收益提高</td>
+<td>涨价，战略互补</td>
+</tr>
+</tbody>
+</table>
+<p>更一般地，若策略是一维连续变量，最优解在内部且自身利润二阶导数严格为负，对一阶条件做隐函数求导可得</p>
+<p><span class="math display">\[
+BR_i'(s_j)=-\frac{\partial^2\pi_i/\partial s_i\partial s_j}{\partial^2\pi_i/\partial s_i^2}.
+\]</span></p>
+<p>此时看交叉偏导的符号即可判断最优反应的方向。古诺例子中它为 <span class="math inline">\(-B\)</span>，伯特兰例子中它为 <span class="math inline">\(d\)</span>。</p>
+<p><strong>产品替代性看消费者如何转移购买，战略替代性看企业如何调整决策。</strong> 在伯特兰例子里，消费者把两种产品当作替代品，两家企业的定价策略却相互补充。</p>
+</section>
+<section id="讲义思考题高成本企业的成本上升行业总利润会下降吗" class="level2" data-number="12.7">
+<h2 data-number="12.7" class="anchored" data-anchor-id="讲义思考题高成本企业的成本上升行业总利润会下降吗"><span class="header-section-number">12.7</span> 讲义思考题：高成本企业的成本上升，行业总利润会下降吗？</h2>
+<p>两家都生产时，由一阶条件 <span class="math inline">\(P^*-c_i=Bq_i^*\)</span> 可得 <span class="math inline">\(\pi_i^*=B(q_i^*)^2\)</span>。因此行业总利润的变化率为</p>
+<p><span class="math display">\[
+\frac{d(\pi_1^*+\pi_2^*)}{dc_2}=\frac{2}{3}(q_1^*-2q_2^*)=\frac{2(5c_2-A-4c_1)}{9B}.
+\]</span></p>
+<p>当两家规模接近时，企业 2 的利润损失更大，行业利润下降。当企业 1 的产量超过企业 2 的两倍时，企业 1 从涨价和扩产中获得的利润足以抵消企业 2 的损失。</p>
+<p>在本例中，转折点为 <span class="math inline">\(c_2=(100+4\times10)/5=28\)</span>。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;">企业 2 的边际成本</th>
+<th style="text-align: right;">企业 1 利润</th>
+<th style="text-align: right;">企业 2 利润</th>
+<th style="text-align: right;">行业总利润</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">900</td>
+<td style="text-align: right;">900</td>
+<td style="text-align: right;">1,800</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">1,296</td>
+<td style="text-align: right;">324</td>
+<td style="text-align: right;">1,620</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">1,600</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">1,700</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">1,681</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">1,745</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">55 及以上</td>
+<td style="text-align: right;">2,025</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2,025</td>
+</tr>
+</tbody>
+</table>
+<p>所以行业利润先降后升，随后维持在垄断利润水平。回看开头的成本冲击，行业利润增加了 45 元，消费者却要多付一元才能买到一件商品。行业利润的增加本身不能说明社会福利改善。</p>
+<hr>
+<p>依据《IO Notes》第 2.1.5 节 <em>Duopoly with heterogeneous costs</em>、Takeaway 2.3 及第 38 页思考题整理。第 6 节用差异化价格竞争作对照。</p>
+<p>延伸阅读：<a href="../chapters/13-cournot-heterogeneous-costs-hhi.html">古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）</a></p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "已复制");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "已复制");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"可滚动的代码","output":"可滚动的输出"};
+  </script>
+<nav class="page-navigation" aria-label="页面">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/11-tying-bundling-bulk-pricing.html" class="pagination-link" aria-label="搭售、捆绑销售与批量定价（Tying、Bundling 与 Bulk Pricing）">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">搭售、捆绑销售与批量定价（Tying、Bundling 与 Bulk Pricing）</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/13-cournot-heterogeneous-costs-hhi.html" class="pagination-link" aria-label="古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）">
+        <span class="nav-page-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

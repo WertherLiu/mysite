@@ -1,0 +1,999 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "产业组织理论",
+    "section": "",
+    "text": "前言\n本书汇编了个人网站微观经济学栏目中有关产业组织理论的 16 篇学习笔记，按照Chen Lyu 老师的 Lecture Notes on Industrial Organization（Peking University HSBC Business School，2026 年 11 月 16 日版）的知识顺序重新编排。阅读重点是经济学直觉、模型推导、均衡结果与福利分析。",
+    "crumbs": [
+      "前言"
+    ]
+  },
+  {
+    "objectID": "index.html#阅读路线",
+    "href": "index.html#阅读路线",
+    "title": "产业组织理论",
+    "section": "阅读路线",
+    "text": "阅读路线\n\n第一篇：垄断企业行为。 从需求弹性、定价与市场势力出发，学习社会福利、价格歧视、产品差异化，以及捆绑与搭售。\n第二篇：寡头竞争。 从异质成本的 Cournot 模型出发，理解战略替代与互补、差异化 Bertrand 竞争、序贯定价和竞争中的个性化定价。\n\n本书为现有笔记汇编，而非讲义逐章翻译或完整教材。因此未单独整理的讲义章节暂不补写，后续可逐步扩充。每章开头注明与讲义的对应关系；跨主题笔记保留原文中的交叉链接与参考资料。",
+    "crumbs": [
+      "前言"
+    ]
+  },
+  {
+    "objectID": "index.html#章节与讲义对照",
+    "href": "index.html#章节与讲义对照",
+    "title": "产业组织理论",
+    "section": "章节与讲义对照",
+    "text": "章节与讲义对照\n\n\n\n本书章节\nIO Notes 对应节\n\n\n\n\n1. 经济学中的弹性（Elasticity）：直觉、导数与应用\n1.1.1\n\n\n2. Lerner’s Formula 与 Lerner’s Index：市场势力的衡量\n1.2.1（并延伸至 2.1.6）\n\n\n3. 垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）\n1.2.2\n\n\n4. 三级价格歧视的福利效应：Bergemann, Brooks and Morris (2015)\n1.3.1\n\n\n5. 非线性定价与完美价格歧视（Non-linear Pricing and Perfect Price Discrimination）\n1.3.2\n\n\n6. 纵向产品差异化与二级价格歧视：信息租金为何扭曲质量？\n1.4.1–1.4.2\n\n\n7. 霍特林模型（一）：市场覆盖、重叠与边界截断（Observation 1–2）\n1.5.1\n\n\n8. 霍特林模型（二）：统一定价与最优选址（Observation 3–4）\n1.5.1\n\n\n9. 霍特林模型（三）：最优开店数量与产品多样性（Takeaway 1.11–1.12）\n1.5.2–1.5.3\n\n\n10. 两部收费与捆绑销售：二级价格歧视与市场效率\n1.3.2、1.6.1\n\n\n11. 搭售、捆绑销售与批量定价（Tying、Bundling 与 Bulk Pricing）\n1.4.2、1.6.1–1.6.2\n\n\n12. 古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补\n2.1.5\n\n\n13. 古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）\n2.1.6\n\n\n14. 差异化 Bertrand 竞争：为什么对手涨价，我也愿意涨价？\n2.3\n\n\n15. 序贯价格竞争：为什么价格跟随者具有后发优势？\n2.4.3\n\n\n16. 竞争中的个性化定价：为什么价格歧视可能使消费者受益？\n2.5",
+    "crumbs": [
+      "前言"
+    ]
+  },
+  {
+    "objectID": "index.html#参考资料",
+    "href": "index.html#参考资料",
+    "title": "产业组织理论",
+    "section": "参考资料",
+    "text": "参考资料\n\nLyu, Chen. Lecture Notes on Industrial Organization. Peking University HSBC Business School, 2026-11-16.\nBergemann, D., Brooks, B., & Morris, S. (2015). The Limits of Price Discrimination. American Economic Review, 105(3), 921–957.\n\n返回个人网站学习栏目",
+    "crumbs": [
+      "前言"
+    ]
+  },
+  {
+    "objectID": "chapters/01-elasticity.html",
+    "href": "chapters/01-elasticity.html",
+    "title": "1  经济学中的弹性（Elasticity）：直觉、导数与应用",
+    "section": "",
+    "text": "1.1 弹性的定义与经济学直觉\n对应讲义：第 1.1.1 节。\n弹性（Elasticity）衡量一个经济变量对另一个变量变化的相对敏感程度。设 y = f(x)，且 x、y 非零，则点弹性定义为：\n\\[\n\\varepsilon_{y,x}=\\lim_{\\Delta x\\to 0}\\frac{\\Delta y/y}{\\Delta x/x}=\\frac{dy}{dx}\\frac{x}{y}\n\\]\n它回答的问题是：当 x 增加 1% 时，y 大约变化百分之几？\n例如，某商品的需求价格弹性为 -2，意味着其他条件不变时，价格上涨 1%，需求量大约下降 2%。这是局部近似，并非对任意幅度的价格变化都精确成立。\n弹性刻画经济主体调整行为的相对强度。替代品的可获得性、商品在预算中的占比以及调整时间等因素，均可能影响需求价格弹性。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>经济学中的弹性（Elasticity）：直觉、导数与应用</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-elasticity.html#弹性的定义与经济学直觉",
+    "href": "chapters/01-elasticity.html#弹性的定义与经济学直觉",
+    "title": "1  经济学中的弹性（Elasticity）：直觉、导数与应用",
+    "section": "",
+    "text": "商品（假设示例）\n价格上涨\n需求量变化\n近似需求价格弹性\n\n\n\n\n食盐\n1%\n-0.1%\n-0.1\n\n\n普通服装\n1%\n-1%\n-1\n\n\n奢侈品\n1%\n-3%\n-3\n\n\n\n\n\n1.1.1 产业组织理论中的需求价格弹性（Definition 1.1）\n按照 Chen Lyu 的《Lecture Notes on Industrial Organization》第 5 页（讲义印刷页码，PDF 第 4 页），考虑单产品企业面对的需求函数 Q(p)，其中 p 是价格，Q(p) 是该价格下的需求量。在 p &gt; 0、Q(p) &gt; 0 且需求函数可微时，定义价格弹性函数为：\n\\[\n\\boxed{\\epsilon(p)=Q'(p)\\frac{p}{Q(p)}=\\frac{dQ}{dp}\\frac{p}{Q(p)}=\\frac{dQ/Q}{dp/p}=\\frac{d\\log Q(p)}{d\\log p}}\n\\]\n讲义强调以下四点：\n\n符号约定。 需求曲线通常向下倾斜，因此需求价格弹性通常为负数。在不会引起歧义时，经济学家常用其绝对值表示弹性的大小。下文以带符号的 ε(p) 为默认定义。\n弹性是价格的函数。 上述四种表达形式完全等价，并且都依赖于所考察的价格 p。不能在没有给出价格或其他条件的情况下，将一般需求曲线的弹性视为固定常数。\n经济学直觉。 若某价格 p 处的 ε(p) = -2，则在该价格附近，价格上涨（下降）1%，需求量大约下降（上涨）2%。绝对值越大，需求越富有弹性。这里的百分比解释是局部的一阶近似。\n弹性也可表示为数量的函数。 当需求函数存在反函数 P(q) = Q⁻¹(q) 时，价格与需求量一一对应。因此，可以用对应的价格来定义数量 q 处的需求价格弹性：\n\n\\[\n\\epsilon(P(q))=Q'(P(q))\\frac{P(q)}{q}\n\\]\n如果反函数在该点可微且导数非零，由反函数求导法则还可以得到（作为补充推导）：\n\\[\n\\epsilon(P(q))=\\frac{P(q)}{qP'(q)}\n\\]\n注意：这里的 ε(P(q)) 仍然是需求量对价格的弹性，只是改用数量标记需求曲线上的位置，而不是把因变量与自变量互换。逆需求中价格对数量的弹性为上述弹性的倒数（在倒数存在时）。\n\n\n1.1.2 需求弹性的分类\n\n\n\n\n\n\n\n\n需求价格弹性的绝对值\n类型\n含义\n\n\n\n\n0\n完全无弹性（Perfectly inelastic）\n需求量不随价格变化\n\n\n0 至 1 之间\n缺乏弹性（Inelastic）\n需求量的相对变化小于价格\n\n\n1\n单位弹性（Unit elastic）\n两者的相对变化幅度相同\n\n\n大于 1\n富有弹性（Elastic）\n需求量的相对变化大于价格\n\n\n趋向无穷大\n完全弹性（Perfectly elastic）的极限\n需求对价格极为敏感",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>经济学中的弹性（Elasticity）：直觉、导数与应用</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-elasticity.html#弹性与导数的区别",
+    "href": "chapters/01-elasticity.html#弹性与导数的区别",
+    "title": "1  经济学中的弹性（Elasticity）：直觉、导数与应用",
+    "section": "1.2 弹性与导数的区别",
+    "text": "1.2 弹性与导数的区别\n导数衡量绝对变化率：\n\\[\n\\frac{dy}{dx}=\\lim_{\\Delta x\\to0}\\frac{\\Delta y}{\\Delta x}\n\\]\n弹性衡量相对变化率之比：\n\\[\n\\boxed{\\varepsilon_{y,x}=\\frac{dy}{dx}\\cdot\\frac{x}{y}}\n\\]\n\n\n\n\n\n\n\n\n比较维度\n导数\n弹性\n\n\n\n\n衡量对象\n绝对变化率\n相对变化率\n\n\n回答的问题\nx 增加一个单位，y 变化多少单位？\nx 增加 1%，y 变化百分之几？\n\n\n量纲\n通常有量纲\n无量纲\n\n\n是否受计量单位改变影响\n通常受影响\n不受纯比例单位换算影响\n\n\n经济学含义\n边际效应\n相对敏感程度\n\n\n\n弹性是经过相对尺度标准化的导数。\n\n1.2.1 为什么不能仅比较导数？\n考虑两个假设市场：\n\n\n\n指标\n汽车市场\n手机市场\n\n\n\n\n初始价格（元）\n100,000\n5,000\n\n\n初始需求量\n1,000\n10,000\n\n\n价格上涨（元）\n100\n100\n\n\n需求量下降\n10\n10\n\n\n区间变化率\n-0.1\n-0.1\n\n\n以初始值计算的近似弹性\n-10\n-0.05\n\n\n\n汽车价格上涨 0.1%，需求量下降 1%；手机价格上涨 2%，需求量下降 0.1%。两者的绝对变化率相同，但相对敏感程度明显不同。\n\n\n1.2.2 线性需求：斜率恒定不意味着弹性恒定（Example 1.2, Part 1）\n讲义首先考虑一般形式的线性需求函数，其中 a、b 均为正数：\n\\[\nQ(p)=a-bp,\\qquad 0&lt;p&lt;a/b\n\\]\n在上述区间内，需求量为正。需求量对价格的导数恒为 -b，但价格弹性为：\n\\[\n\\epsilon(p)=(-b)\\frac{p}{a-bp}=-\\frac{bp}{a-bp}\n\\]\n弹性的绝对值及其关于价格的导数为（第二式为补充推导）：\n\\[\n|\\epsilon(p)|=\\frac{bp}{a-bp},\\qquad \\frac{d|\\epsilon(p)|}{dp}=\\frac{ab}{(a-bp)^2}&gt;0\n\\]\n因此，随着价格上涨，线性需求变得越来越富有弹性。两端的极限是：\n\\[\n\\lim_{p\\downarrow 0}|\\epsilon(p)|=0,\\qquad \\lim_{p\\uparrow a/b}|\\epsilon(p)|=+\\infty\n\\]\n单位弹性出现在价格截距的一半处：\n\\[\n|\\epsilon(p)|=1\\iff p=\\frac{a}{2b},\\quad Q(p)=\\frac{a}{2}\n\\]\n讲义指出，许多常见的需求函数具有与此类似的弹性特征，但这不是所有需求函数必须满足的性质。下面的恒定弹性需求就是反例。\n例如，取 a = 100、b = 2，则 Q(p) = 100 − 2p：\n\n\n\n价格 P\n需求量 Q\n导数 dQ/dP\n价格弹性\n\n\n\n\n10\n80\n-2\n-0.25\n\n\n20\n60\n-2\n-0.67\n\n\n25\n50\n-2\n-1\n\n\n30\n40\n-2\n-1.5\n\n\n40\n20\n-2\n-4\n\n\n\n经济学直觉：在高价格、低需求量的位置，同样的绝对价格变化占原价格的比例更小，而同样的绝对数量变化占原需求量的比例更大。因此，即便导数不变，弹性仍然会改变。\n\n\n1.2.3 恒定弹性需求（Demand of Constant Elasticity，Example 1.2, Part 2）\n讲义中的第二种需求函数是负指数幂函数：\n\\[\nQ(p)=ap^{-b},\\qquad a&gt;0,\\quad b&gt;0,\\quad p&gt;0\n\\]\n首先求导：\n\\[\nQ'(p)=-abp^{-b-1}\n\\]\n代入弹性定义：\n\\[\n\\epsilon(p)=(-abp^{-b-1})\\frac{p}{ap^{-b}}=-b\n\\]\n于是，弹性的绝对值恒为 b，与价格无关。这就是它被称为恒定弹性需求函数的原因。这里 a 决定需求规模，b 决定需求对价格的相对敏感程度。\n从对数形式也可直接得到这个结论：\n\\[\n\\log Q(p)=\\log a-b\\log p,\\qquad \\frac{d\\log Q(p)}{d\\log p}=-b\n\\]\n两类函数的比较：\n\n\n\n比较维度\n线性需求\n恒定弹性需求\n\n\n\n\n函数形式\nQ(p) = a − bp\nQ(p) = ap⁻ᵇ\n\n\n导数\n恒为 −b\n随价格变化\n\n\n价格弹性\n−bp/(a − bp)\n恒为 −b\n\n\n价格变化时的相对敏感程度\n随价格上升而增大\n保持不变\n\n\n\n线性需求的导数恒定，但弹性不恒定；恒定弹性需求的弹性恒定，但导数不恒定。 这一对照也解释了为什么经济学家经常采用幂函数形式建模：它允许直接使用参数 b 表示需求的价格敏感程度。\n\n\n1.2.4 点弹性与弧弹性\n点弹性适用于某一点附近的微小变化。若研究两个不同价格之间的较大变化，可以采用中点法计算弧弹性（Arc Elasticity）：\n\\[\n\\varepsilon_{\\mathrm{arc}}=\\frac{(Q_2-Q_1)/[(Q_1+Q_2)/2]}{(P_2-P_1)/[(P_1+P_2)/2]}\n\\]\n中点法的优点在于交换起点与终点不会改变计算结果。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>经济学中的弹性（Elasticity）：直觉、导数与应用</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-elasticity.html#弹性的经济学应用",
+    "href": "chapters/01-elasticity.html#弹性的经济学应用",
+    "title": "1  经济学中的弹性（Elasticity）：直觉、导数与应用",
+    "section": "1.3 弹性的经济学应用",
+    "text": "1.3 弹性的经济学应用\n\n1.3.1 企业定价与销售收入\n设企业的销售收入（Total Revenue）为：\n\\[\nTR=P Q(P)\n\\]\n对价格求导：\n\\[\n\\frac{dTR}{dP}=Q+P\\frac{dQ}{dP}=Q(1+\\varepsilon_{Q,P})\n\\]\n假设需求量为正且需求曲线向下倾斜，则局部价格变化的影响如下：\n\n\n\n需求弹性\n提高价格\n降低价格\n\n\n\n\n富有弹性\n收入下降\n收入增加\n\n\n单位弹性\n收入一阶不变\n收入一阶不变\n\n\n缺乏弹性\n收入增加\n收入下降\n\n\n\n收入最大化并不等于利润最大化，后者还必须考虑成本。\n\n\n1.3.2 税收归宿（Tax Incidence）\n在标准竞争市场、初始无税均衡附近，考虑小额单位税，设供给价格弹性为 εs，需求价格弹性为 εd：\n\\[\n\\text{消费者承担比例}=\\frac{\\varepsilon_s}{\\varepsilon_s+|\\varepsilon_d|}\n\\]\n\\[\n\\text{生产者承担比例}=\\frac{|\\varepsilon_d|}{\\varepsilon_s+|\\varepsilon_d|}\n\\]\n相对缺乏弹性的一方通常承担更多税收负担，因为其调整交易数量的能力较弱。法律规定由哪一方缴税，并不直接决定最终的经济税负分配。\n\n\n1.3.3 常见弹性及其用途\n\n\n\n\n\n\n\n\n弹性\n衡量对象\n应用\n\n\n\n\nPrice Elasticity of Demand\n需求量对自身价格\n企业定价、税收归宿\n\n\nPrice Elasticity of Supply\n供给量对自身价格\n生产决策、税收归宿\n\n\nIncome Elasticity\n需求量对收入\n区分正常品与劣等品\n\n\nCross-price Elasticity\n某商品需求量对其他商品价格\n判断替代品与互补品\n\n\nLabor Supply Elasticity\n劳动供给对工资\n劳动经济学与税收政策\n\n\nElasticity of Substitution\n要素投入比例对相对边际替代率的反应\n生产理论与经济增长\n\n\nIntertemporal Elasticity of Substitution\n跨期消费比例对跨期相对价格的反应\n宏观经济学与跨期消费决策",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>经济学中的弹性（Elasticity）：直觉、导数与应用</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-elasticity.html#弹性与对数函数",
+    "href": "chapters/01-elasticity.html#弹性与对数函数",
+    "title": "1  经济学中的弹性（Elasticity）：直觉、导数与应用",
+    "section": "1.4 弹性与对数函数",
+    "text": "1.4 弹性与对数函数\n当 x、y 均为正且函数可微时，根据链式法则：\n\\[\n\\boxed{\\varepsilon_{y,x}=\\frac{d\\ln y}{d\\ln x}=\\frac{dy}{dx}\\frac{x}{y}}\n\\]\n弹性就是对数空间中的导数。\n\n1.4.1 双对数回归模型（Log-Log Model）\n\\[\n\\ln Y=\\alpha+\\beta\\ln X+u\n\\]\n在条件均值的对数模型中，若误差项满足相应的条件均值假设，β 可解释为条件弹性：X 增加 1% 时，预测的几何均值大约变化 β%。这一关系是否具有因果含义，仍取决于识别假设；它也不自动等于原始尺度算术条件均值的弹性。\n对于确定性的幂函数 Y = AX^β，弹性恒等于 β。若 X 精确增加 1%，Y 的精确百分比变化为：\n\\[\n100\\big[(1.01)^\\beta-1\\big]\\%\n\\]\n\n\n1.4.2 Cobb-Douglas 生产函数\n\\[\nY=AK^\\alpha L^\\beta\n\\]\n取对数后：\n\\[\n\\ln Y=\\ln A+\\alpha\\ln K+\\beta\\ln L\n\\]\n其他投入保持不变时：\n\\[\n\\varepsilon_{Y,K}=\\frac{\\partial\\ln Y}{\\partial\\ln K}=\\alpha,\\qquad \\varepsilon_{Y,L}=\\frac{\\partial\\ln Y}{\\partial\\ln L}=\\beta\n\\]\n因此，资本和劳动的指数分别表示资本产出弹性与劳动产出弹性。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>经济学中的弹性（Elasticity）：直觉、导数与应用</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-elasticity.html#总结",
+    "href": "chapters/01-elasticity.html#总结",
+    "title": "1  经济学中的弹性（Elasticity）：直觉、导数与应用",
+    "section": "1.5 总结",
+    "text": "1.5 总结\n\n数学层面：弹性是相对变化率之比，也是正变量对数空间中的导数。\n经济学层面：弹性衡量经济主体对外部变量变化的相对敏感程度。\n应用层面：弹性消除了纯比例计量单位的影响，便于跨市场和变量比较，并广泛应用于定价、税收、生产理论和实证研究。\n\n如果说导数是边际分析（Marginal Analysis）的数学工具，那么弹性就是相对敏感性分析的数学工具。\n课程参考： Chen Lyu, Lecture Notes on Industrial Organization, November 16, 2026, Chapter 1, §1.1.1, p. 5（PDF 第 4 页），Definition 1.1、Remarks about elasticity、Example 1.2。第 1.1 节与第 2.2–2.3 节依据该讲义整理，反函数求导、单调性推导及单位弹性位置为补充推导；其余内容保留自原笔记。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>经济学中的弹性（Elasticity）：直觉、导数与应用</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-lerner-index.html",
+    "href": "chapters/02-lerner-index.html",
+    "title": "2  Lerner’s Formula 与 Lerner’s Index：市场势力的衡量",
+    "section": "",
+    "text": "2.1 Lerner’s Index（勒纳指数）\n对应讲义：第 1.2.1（并延伸至 2.1.6） 节。\n勒纳指数衡量企业价格偏离边际成本的相对程度，是市场势力（Market Power）的一个指标。\n\\[\n\\boxed{L=\\frac{p-MC}{p}}\n\\]\n当价格等于边际成本时，L = 0；当价格相对边际成本越高时，L 越大。在 p &gt; 0 且 0 ≤ MC ≤ p 的条件下，L 介于 0 与 1 之间。\n例如，价格为 200 元、边际成本为 100 元时，L = 0.5。该指数衡量相对于价格的加成（Mark-up），而非企业净利润率，因为固定成本等并未计入。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lerner’s Formula 与 Lerner’s Index：市场势力的衡量</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-lerner-index.html#垄断市场monopoly",
+    "href": "chapters/02-lerner-index.html#垄断市场monopoly",
+    "title": "2  Lerner’s Formula 与 Lerner’s Index：市场势力的衡量",
+    "section": "2.2 垄断市场（Monopoly）",
+    "text": "2.2 垄断市场（Monopoly）\n设逆需求函数为 P(q)，边际成本恒为 c，企业选择产量以最大化利润：\n\\[\n\\max_q\\ \\pi(q)=P(q)q-cq\n\\]\n内部最优解的一阶条件为：\n\\[\n\\underbrace{P'(q)q}_{\\text{Price Effect}}+\\underbrace{P(q)}_{\\text{Quantity Effect}}-\\underbrace{c}_{\\text{Cost Effect}}=0\n\\]\n增加产量会降低所有已售商品的价格（价格效应），同时增加销量收入（数量效应）与生产成本（成本效应）。最优产量使这三种边际效应相互抵消。\n根据需求价格弹性 ε(p) = Q’(p)p/Q(p)，以及反函数求导法则，在可微、向下倾斜的需求曲线上，内部最优价格满足：\n\\[\n\\frac{p^*-c}{p^*}=-P'(q^*)\\frac{q^*}{p^*}=-\\frac{1}{\\epsilon(p^*)}\n\\]\n即 Lerner’s Formula（勒纳公式），又称逆弹性法则（Inverse Elasticity Rule）：\n\\[\n\\boxed{L=\\frac{1}{|\\epsilon(p^*)|}}\n\\]\n需求相对越缺乏弹性，企业能够获得的最优相对价格加成越大。注意弹性是在最优价格处计算的；若 c &gt; 0，内部最优解必有弹性绝对值大于 1。\n\n2.2.1 三级价格歧视中的应用（Third-degree Price Discrimination）\n讲义第 15 页（Example 1.7 和 Takeaway 1.3）将勒纳公式应用于分组定价（Group Pricing）。假设垄断企业可以对不同市场独立定价，且各市场的边际成本均为 c。\n对于每个存在内部最优解的市场 i，分别应用逆弹性法则：\n\\[\n\\boxed{\\frac{p_i-c}{p_i}=\\frac{1}{|\\epsilon_i(p_i)|}}\n\\]\n例：美国与欧洲的图书市场（Example 1.7）。 两个市场的需求均为常弹性需求：\n\\[\nQ_u(p)=p^{-b_u},\\qquad Q_e(p)=p^{-b_e},\\qquad b_e&gt;b_u\n\\]\n其需求弹性分别为 −b_u 与 −b_e。讲义设边际成本 c &gt; 0；以下内部最优定价公式还需要 b_e &gt; b_u &gt; 1（这是由正边际成本下的利润最大化条件得到的补充限制）。\n允许价格歧视时：\n\\[\n\\frac{p_u-c}{p_u}=\\frac{1}{b_u},\\qquad \\frac{p_e-c}{p_e}=\\frac{1}{b_e}\n\\]\n整理得到：\n\\[\np_u=\\frac{b_u}{b_u-1}c,\\qquad p_e=\\frac{b_e}{b_e-1}c\n\\]\n因为欧洲市场需求更富有弹性，所以美国市场的最优价格更高。\n不允许价格歧视时，企业面对总需求：\n\\[\nQ(p)=p^{-b_u}+p^{-b_e}\n\\]\n总需求弹性为两个市场需求弹性的销量加权平均值：\n\\[\n\\epsilon(p)=-b_u\\frac{p^{-b_u}}{p^{-b_u}+p^{-b_e}}-b_e\\frac{p^{-b_e}}{p^{-b_u}+p^{-b_e}}\n\\]\n设最优统一价格为 p_{nd}，则：\n\\[\n\\frac{p_{nd}-c}{p_{nd}}=\\frac{1}{b_u\\frac{p_{nd}^{-b_u}}{p_{nd}^{-b_u}+p_{nd}^{-b_e}}+b_e\\frac{p_{nd}^{-b_e}}{p_{nd}^{-b_u}+p_{nd}^{-b_e}}}\n\\]\n由于总需求弹性的绝对值介于 b_u 和 b_e 之间，而相对价格加成 (p−c)/p 随价格递增，因此：\n\\[\n\\boxed{p_e&lt;p_{nd}&lt;p_u}\n\\]\n一般结论（Takeaway 1.3）： 当需求并非常弹性需求时，不能脱离价格直接比较弹性。应在共同的最优统一价格处进行比较。在讲义所述的适当条件下（尤其是弹性绝对值随价格递增，且相关最优解存在），有：\n\\[\n|\\epsilon_2(p_{nd})|&gt;|\\epsilon_1(p_{nd})|\\quad\\Rightarrow\\quad p_2&lt;p_{nd}&lt;p_1\n\\]\n经济学直觉是：价格歧视使企业能够在需求较缺乏弹性的市场提高价格，在需求较富有弹性的市场降低价格。前者的消费者受到损害，后者的消费者获益，但总体消费者剩余及总社会剩余的变化方向并不确定。\n相关笔记：三级价格歧视的福利效应。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lerner’s Formula 与 Lerner’s Index：市场势力的衡量</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-lerner-index.html#古诺寡头市场cournot-oligopoly",
+    "href": "chapters/02-lerner-index.html#古诺寡头市场cournot-oligopoly",
+    "title": "2  Lerner’s Formula 与 Lerner’s Index：市场势力的衡量",
+    "section": "2.3 古诺寡头市场（Cournot Oligopoly）",
+    "text": "2.3 古诺寡头市场（Cournot Oligopoly）\n假设 N 家企业生产同质产品，同时决定产量。市场总产量为 Q，逆需求为 P(Q)，企业 i 的恒定边际成本为 c_i，市场份额为 s_i。\n\\[\nQ=\\sum_{j=1}^{N}q_j,\\qquad s_i=\\frac{q_i}{Q}\n\\]\n每家企业将其他企业的产量视为给定，选择自身产量：\n\\[\n\\max_{q_i}\\ \\pi_i=P(Q)q_i-c_iq_i\n\\]\n对于正产量的企业，均衡一阶条件为：\n\\[\nP'(Q)q_i+P(Q)-c_i=0\n\\]\n利用市场需求弹性重新整理：\n\\[\n\\boxed{L_i=\\frac{p-c_i}{p}=-P'(Q)\\frac{q_i}{p}=\\frac{s_i}{|\\epsilon(p)|}}\n\\]\n这是寡头版本的 Lerner’s Formula（讲义式 2.9）。\n经济学直觉： 在给定市场需求弹性时，市场份额越大的企业，对市场价格的影响越大，其均衡价格加成也越高；给定市场份额，需求越缺乏弹性，价格加成越高。\n如果所有企业成本相同且处于对称均衡，则每家企业的市场份额为 1/N：\n\\[\n\\boxed{L_i=\\frac{1}{N|\\epsilon(p)|}}\n\\]",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lerner’s Formula 与 Lerner’s Index：市场势力的衡量</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-lerner-index.html#行业价格加成与-hhi",
+    "href": "chapters/02-lerner-index.html#行业价格加成与-hhi",
+    "title": "2  Lerner’s Formula 与 Lerner’s Index：市场势力的衡量",
+    "section": "2.4 行业价格加成与 HHI",
+    "text": "2.4 行业价格加成与 HHI\n根据市场份额计算行业加权平均勒纳指数，并定义加权平均边际成本：\n\\[\n\\bar L=\\sum_{i=1}^{N}s_iL_i,\\qquad \\bar c=\\sum_{i=1}^{N}s_ic_i\n\\]\n代入古诺模型中的企业价格加成，得到讲义式（2.11）：\n\\[\n\\frac{p-\\bar c}{p}=\\frac{\\sum_{i=1}^{N}s_i^2}{|\\epsilon(p)|}\n\\]\n定义赫芬达尔—赫希曼指数（Herfindahl-Hirschman Index, HHI）：\n\\[\nHHI=\\sum_{i=1}^{N}(100s_i)^2\n\\]\n于是：\n\\[\n\\boxed{\\bar L=\\frac{HHI}{10000|\\epsilon(p)|}}\n\\]\n\n\n\n市场结构\nHHI\n\n\n\n\n垄断\n10000\n\n\n对称双寡头\n5000\n\n\nN 家对称企业\n10000/N\n\n\n无限多家对称企业（极限）\n0\n\n\n\n在古诺模型中，给定市场需求弹性，行业集中度越高，行业加权平均价格加成越高。但 HHI 不是市场势力的充分统计量：需求弹性及竞争方式同样重要。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lerner’s Formula 与 Lerner’s Index：市场势力的衡量</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-lerner-index.html#完全竞争与伯特兰竞争",
+    "href": "chapters/02-lerner-index.html#完全竞争与伯特兰竞争",
+    "title": "2  Lerner’s Formula 与 Lerner’s Index：市场势力的衡量",
+    "section": "2.5 完全竞争与伯特兰竞争",
+    "text": "2.5 完全竞争与伯特兰竞争\n完全竞争中，企业是价格接受者（Price Taker）。对具有正产量的内部最优解，利润最大化要求：\n\\[\np=MC_i,\\qquad \\boxed{L_i=0}\n\\]\n单个企业面对的需求曲线是水平的（完全弹性），但整个市场的需求弹性通常不是无限大。\n在标准对称古诺模型中，若市场需求弹性绝对值不趋于零等适当条件成立，随着企业数量趋于无穷：\n\\[\nN\\to\\infty,\\quad s_i\\to0,\\quad L_i\\to0\n\\]\n同质产品、相同恒定边际成本、没有产能约束的标准伯特兰（Bertrand）竞争中，即使只有两家企业，均衡也可以实现 p = c、L = 0。因此，企业数量并非决定市场势力的唯一因素。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lerner’s Formula 与 Lerner’s Index：市场势力的衡量</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-lerner-index.html#统一比较从垄断到完全竞争",
+    "href": "chapters/02-lerner-index.html#统一比较从垄断到完全竞争",
+    "title": "2  Lerner’s Formula 与 Lerner’s Index：市场势力的衡量",
+    "section": "2.6 统一比较：从垄断到完全竞争",
+    "text": "2.6 统一比较：从垄断到完全竞争\n考虑讲义 §2.1.4 的线性逆需求 P(Q) = A − BQ，A &gt; c &gt; 0，B &gt; 0，所有企业的边际成本为 c。\nN 家企业的对称古诺均衡为：\n\\[\nq_i^*=\\frac{A-c}{B(N+1)},\\quad Q^*=\\frac{N(A-c)}{B(N+1)},\\quad p^*=\\frac{A+Nc}{N+1}\n\\]\n由此可进一步推导：\n\\[\n\\boxed{L(N)=\\frac{A-c}{A+Nc}}\n\\]\nN = 1 时对应垄断；N 增大时，价格与勒纳指数下降，产量上升；N 趋于无穷时，价格趋于边际成本，勒纳指数趋于零。\n\n\n\n市场结构\nLerner’s Formula / Index\n\n\n\n\n垄断\nL = 1/abs(ε)\n\n\n古诺寡头\nL_i = s_i/abs(ε)\n\n\n对称古诺寡头\nL_i = 1/[N abs(ε)]\n\n\n古诺行业加权平均\nL̄ = HHI/[10000 abs(ε)]\n\n\n完全竞争\nL_i = 0\n\n\n标准同质产品伯特兰竞争\nL_i = 0\n\n\n\n表中的 abs(ε) 表示均衡价格处的市场需求弹性绝对值。\n核心区别： Lerner’s Index 衡量价格相对边际成本的偏离；Lerner’s Formula 则从企业的利润最大化条件出发，解释这种偏离与需求弹性、市场份额及市场结构之间的关系。\n相关笔记：经济学中的弹性（Elasticity）。\n参考讲义： Chen Lyu, Lecture Notes on Industrial Organization, November 16, 2026，§1.2.1（式 1.6）、§1.3.1（正文第15页，PDF第14页，Example 1.7、Takeaway 1.3）、§2.1.4、§2.1.6（式 2.9–2.11）、§2.2。完全竞争的一阶条件、一般可微需求下的推导、常弹性需求的显式最优价格与内部解条件及 L(N) 为基于讲义模型的补充整理。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lerner’s Formula 与 Lerner’s Index：市场势力的衡量</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-monopoly-welfare-dwl.html",
+    "href": "chapters/03-monopoly-welfare-dwl.html",
+    "title": "3  垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）",
+    "section": "",
+    "text": "3.1 社会最优（Social Optimum）\n对应讲义：第 1.2.2 节。\n考虑单产品垄断市场，逆需求函数为 P(q)，边际成本恒为 c。逆需求曲线反映消费者按从高到低排列的支付意愿（Willingness to Pay, WTP）。\n社会计划者（Social Planner）的目标不是最大化企业利润，而是最大化总社会剩余（Social Surplus）：\n\\[\nSS=CS+\\pi\n\\]\n其中 CS 为消费者剩余，π 为企业利润。在统一价格 p、产量 q 下：\n\\[\nCS=\\int_0^q P(x)\\,dx-pq,\\qquad \\pi=pq-cq\n\\]\n因此，支付给企业的价款在计算总社会剩余时相互抵消：\n\\[\nSS(q)=\\int_0^q P(x)\\,dx-cq\n\\]\n社会计划者的最优化问题（讲义式 1.7）为：\n\\[\n\\max_{q\\geq 0}\\left\\{\\int_0^q P(x)\\,dx-cq\\right\\}\n\\]\n当存在内部最优解时，一阶条件为：\n\\[\n\\boxed{P(q^{so})=c}\n\\]\n即边际消费者的支付意愿等于边际生产成本。只要额外一单位商品的价值高于其生产成本，增加产量就能提高社会福利。\n在讲义的模型假设下，完全竞争市场同样满足 p = MC = c，因此完全竞争的均衡产量与社会最优产量一致。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-monopoly-welfare-dwl.html#垄断与社会计划者的决策差异",
+    "href": "chapters/03-monopoly-welfare-dwl.html#垄断与社会计划者的决策差异",
+    "title": "3  垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）",
+    "section": "3.2 垄断与社会计划者的决策差异",
+    "text": "3.2 垄断与社会计划者的决策差异\n垄断企业最大化自身利润：\n\\[\n\\max_q\\ \\pi(q)=P(q)q-cq\n\\]\n其内部最优解的一阶条件为：\n\\[\n\\underbrace{P'(q^m)q^m}_{\\text{Price Effect}}+\\underbrace{P(q^m)}_{\\text{Quantity Effect}}-\\underbrace{c}_{\\text{Cost Effect}}=0\n\\]\n对比社会计划者的一阶条件：\n\\[\nP(q^{so})-c=0\n\\]\n两者的核心区别是 Price Effect（价格效应）。\n\n\n\n\n\n\n\n\n边际效应\n垄断企业\n社会计划者\n\n\n\n\n价格效应\n降价使已有销量的收入减少\n只是企业向消费者转移剩余，不改变总社会剩余\n\n\n数量效应\n多销售一单位商品获得收入\n多生产一单位商品创造消费价值\n\n\n成本效应\n多生产一单位商品需要支付边际成本\n多生产一单位商品消耗社会资源\n\n\n\n垄断企业为了多销售商品，必须降低统一售价，因此会损失原有销量上的部分收入。但从社会计划者的角度看，这部分收入损失恰好转化为消费者获得的剩余，不构成社会净损失。\n讲义将其解释为：垄断企业没有内部化降价给消费者带来的正向影响（Positive Externality），而社会计划者将这一影响纳入了福利分析。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-monopoly-welfare-dwl.html#为什么垄断导致高价格低产量",
+    "href": "chapters/03-monopoly-welfare-dwl.html#为什么垄断导致高价格低产量",
+    "title": "3  垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）",
+    "section": "3.3 为什么垄断导致高价格、低产量？",
+    "text": "3.3 为什么垄断导致高价格、低产量？\n对于向下倾斜的逆需求曲线，在正产量的内部垄断最优解处：\n\\[\nP(q^m)-c=-P'(q^m)q^m&gt;0\n\\]\n而社会最优满足 P(q^{so}) = c。由于 P(q) 严格递减，因此：\n\\[\n\\boxed{q^m&lt;q^{so},\\qquad p^m&gt;p^{so}=c}\n\\]\nTakeaway 1.2： 与社会最优（或完全竞争结果）相比，垄断企业通常选择过低的产量与过高的价格，因为它没有充分考虑自身决策对消费者福利的影响。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-monopoly-welfare-dwl.html#无谓损失deadweight-loss-dwl",
+    "href": "chapters/03-monopoly-welfare-dwl.html#无谓损失deadweight-loss-dwl",
+    "title": "3  垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）",
+    "section": "3.4 无谓损失（Deadweight Loss, DWL）",
+    "text": "3.4 无谓损失（Deadweight Loss, DWL）\n无谓损失指实际市场结果相对于社会最优结果所损失的总社会剩余：\n\\[\n\\boxed{DWL=SS^{so}-SS^m}\n\\]\n在本模型中，可以写成以下积分（根据讲义福利目标补充推导）：\n\\[\nDWL=\\int_{q^m}^{q^{so}}[P(x)-c]\\,dx\n\\]\n在垄断产量与社会最优产量之间，消费者的支付意愿高于边际生产成本，本来存在能够创造正社会剩余的交易，却因垄断限制产量而没有发生。\n\n3.4.1 如何阅读讲义中的福利图？\n讲义第 11–12 页的图以数量为横轴、价格为纵轴，包括需求曲线、边际收益曲线 MR 与水平的边际成本曲线 MC。\n\\[\nMR(q)=\\frac{d[P(q)q]}{dq}=P(q)+qP'(q)\n\\]\n\n垄断产量：MR 与 MC 的交点对应的数量 q^m；向上找到需求曲线得到垄断价格 p^m。\n社会最优产量：需求曲线与 MC 的交点对应的数量 q^{so}。\n消费者剩余：需求曲线下方、垄断价格上方、0 到 q^m 的面积。\n垄断利润：垄断价格与边际成本之间、0 到 q^m 的矩形（本例没有固定成本）。\n无谓损失：需求曲线与边际成本之间、q^m 到 q^{so} 的区域。在线性需求图中为三角形。\n\n应注意，消费者剩余减少并不全部是无谓损失：其中一部分转化为企业利润；只有未实现的互利交易所对应的社会剩余才是本模型中的 DWL。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-monopoly-welfare-dwl.html#讲义例题example-1.5",
+    "href": "chapters/03-monopoly-welfare-dwl.html#讲义例题example-1.5",
+    "title": "3  垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）",
+    "section": "3.5 讲义例题（Example 1.5）",
+    "text": "3.5 讲义例题（Example 1.5）\n设逆需求函数为：\n\\[\nP(q)=5-q,\\qquad c=1\n\\]\n\n3.5.1 垄断均衡\n企业最大化利润：\n\\[\n\\max_{q\\geq0}(5-q-1)q=\\max_{q\\geq0}(4q-q^2)\n\\]\n一阶条件为 4 − 2q = 0，得到：\n\\[\nq^m=2,\\qquad p^m=5-2=3\n\\]\n企业利润及消费者剩余：\n\\[\n\\pi^m=(3-1)\\times2=4\n\\]\n\\[\nCS^m=\\int_0^2(5-q-3)\\,dq=2\n\\]\n因此，总社会剩余为：\n\\[\nSS^m=CS^m+\\pi^m=2+4=6\n\\]\n\n\n3.5.2 社会最优\n社会计划者的目标为：\n\\[\n\\max_{q\\geq0}\\left\\{\\int_0^q(5-x)\\,dx-q\\right\\}\n\\]\n根据一阶条件：\n\\[\n5-q^{so}=1\\quad\\Rightarrow\\quad q^{so}=4,\\qquad p^{so}=1\n\\]\n社会最优剩余为：\n\\[\nSS^{so}=\\int_0^4(5-x)\\,dx-4=8\n\\]\n因此：\n\\[\n\\boxed{DWL=8-6=2}\n\\]\n也可以通过讲义图中的三角形面积计算：\n\\[\nDWL=\\frac12(4-2)(3-1)=2\n\\]\n\n\n\n指标\n垄断\n社会最优（完全竞争）\n\n\n\n\n产量\n2\n4\n\n\n价格\n3\n1\n\n\n消费者剩余\n2\n8\n\n\n企业利润\n4\n0\n\n\n总社会剩余\n6\n8\n\n\n无谓损失\n2\n0\n\n\n\n表中社会最优的消费者剩余和企业利润按边际成本定价、无固定成本的条件补充计算。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-monopoly-welfare-dwl.html#总结",
+    "href": "chapters/03-monopoly-welfare-dwl.html#总结",
+    "title": "3  垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）",
+    "section": "3.6 总结",
+    "text": "3.6 总结\n垄断企业选择 MR = MC，而社会计划者选择 P = MC。两者差异来自企业的价格效应：企业降价时需要承担既有销量上的收入损失，却不会把消费者获得的剩余纳入利润目标。\n因此，垄断的福利问题并不仅仅在于利润从消费者向企业转移，而在于产量受到限制，部分能够创造社会剩余的交易未能发生。\n相关笔记：Lerner’s Formula 与 Lerner’s Index：市场势力的衡量。\n参考讲义： Chen Lyu, Lecture Notes on Industrial Organization, November 16, 2026，§1.2.2，正文第 10–12 页（PDF 第 9–11 页），式（1.7）、Takeaway 1.2、Example 1.5。积分形式的 DWL、例题的三角形面积与对照表部分数值为根据讲义模型所作的补充推导。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-third-degree-price-discrimination-welfare.html",
+    "href": "chapters/04-third-degree-price-discrimination-welfare.html",
+    "title": "4  三级价格歧视的福利效应：Bergemann, Brooks and Morris (2015)",
+    "section": "",
+    "text": "4.1 研究问题\n对应讲义：第 1.3.1 节。\n三级价格歧视（Third-degree Price Discrimination），又称 Group Pricing，允许垄断企业按照消费者的可观察特征划分市场，并对不同群体制定不同价格。\n与统一定价（Uniform Pricing）相比，企业利润一定不会下降，但消费者剩余和总社会剩余会如何变化？\nBergemann, Brooks and Morris (2015, AER) 研究了在给定总体消费者估值分布、允许不同市场分组且企业在各组内最优定价的情况下，可以实现哪些福利组合。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>三级价格歧视的福利效应：Bergemann, Brooks and Morris (2015)</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-third-degree-price-discrimination-welfare.html#福利可行域feasible-surplus-set",
+    "href": "chapters/04-third-degree-price-discrimination-welfare.html#福利可行域feasible-surplus-set",
+    "title": "4  三级价格歧视的福利效应：Bergemann, Brooks and Morris (2015)",
+    "section": "4.2 福利可行域（Feasible Surplus Set）",
+    "text": "4.2 福利可行域（Feasible Surplus Set）\n记 π 为价格歧视下的企业利润，CS 为消费者剩余，π^U 为最优统一定价下的企业利润，W* 为社会最优所能实现的最大总剩余。\n在论文所讨论的模型中，通过适当划分消费者群体，可实现的 (CS, π) 组合恰好满足：\n\\[\n\\boxed{\\pi\\geq\\pi^U,\\qquad CS\\geq0,\\qquad CS+\\pi\\leq W^*}\n\\]\n三个条件分别具有如下经济学含义：\n\n企业利润下限： 企业可以在每个细分市场沿用原先的统一价格，因此允许分组定价后，最优利润至少等于统一定价利润。\n消费者剩余下限： 消费者可以选择不购买，因此其剩余不会为负。\n总福利上限： 无论如何划分市场，实际创造的总社会剩余都不能超过有效交易所能实现的最大社会剩余。\n\n上述三个条件不仅是必要条件，也是该模型下的充分条件。也就是说，满足它们的任意福利组合，都存在相应的市场分组方式可以实现（不意味着任意给定的分组都能实现所有组合）。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>三级价格歧视的福利效应：Bergemann, Brooks and Morris (2015)</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-third-degree-price-discrimination-welfare.html#如何理解讲义第17页的三角形",
+    "href": "chapters/04-third-degree-price-discrimination-welfare.html#如何理解讲义第17页的三角形",
+    "title": "4  三级价格歧视的福利效应：Bergemann, Brooks and Morris (2015)",
+    "section": "4.3 如何理解讲义第17页的三角形？",
+    "text": "4.3 如何理解讲义第17页的三角形？\n图中横轴为消费者剩余 CS，纵轴为生产者剩余（垄断利润）π。阴影三角形是所有可实现的福利组合。\n\n\n\n图中点\n消费者剩余\n企业利润\n经济学含义\n\n\n\n\nA\nCS^U\nπ^U\n最优统一定价的福利结果\n\n\nB\n0\nW*\n实现社会最优，企业获取全部剩余\n\n\nC\nW* − π^U\nπ^U\n实现社会最优，消费者获得最大可能剩余\n\n\nD\n0\nπ^U\n消费者剩余为零，企业仅获得统一定价利润\n\n\n\n其中 CS^U 是统一定价下的消费者剩余。\n\n纵边 BD：消费者剩余为零。\n横边 DC：企业利润保持在统一定价利润水平。\n斜边 BC：总社会剩余达到最大值，所有有效交易均得到实现。\n三角形内部：存在无谓损失（Deadweight Loss）。\n\n根据福利恒等式，可以进一步写出：\n\\[\nDWL=W^*-(CS+\\pi)\n\\]\n因此，斜边 BC 对应 DWL = 0；离开该斜边向三角形内部移动，总剩余下降。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>三级价格歧视的福利效应：Bergemann, Brooks and Morris (2015)</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-third-degree-price-discrimination-welfare.html#为什么价格歧视可能提高或降低福利",
+    "href": "chapters/04-third-degree-price-discrimination-welfare.html#为什么价格歧视可能提高或降低福利",
+    "title": "4  三级价格歧视的福利效应：Bergemann, Brooks and Morris (2015)",
+    "section": "4.4 为什么价格歧视可能提高或降低福利？",
+    "text": "4.4 为什么价格歧视可能提高或降低福利？\n\n4.4.1 消费者剩余\n分组定价可能使一部分消费者支付更低价格，另一部分消费者支付更高价格；企业也可能获得更多消费者原本享有的剩余。\n因此，虽然企业总利润不会下降，消费者总剩余相对于统一定价却可能增加、减少或保持不变。\n\n\n4.4.2 总社会剩余\n总社会剩余由消费价值与生产成本之差决定。价格变动本身仅在企业与消费者之间转移剩余；真正改变总福利的是交易范围的变化。\n\n如果分组定价让原先被统一高价排除的低估值消费者进入市场，且新增交易的支付意愿高于生产成本，总福利可能提高。\n如果企业在某个细分市场提高价格，排除了原先能够创造正社会剩余的交易，总福利可能下降。\n\n从福利变化的恒等式也可以看出：\n\\[\n\\Delta W=\\Delta CS+\\Delta\\pi\n\\]\n即使企业利润增加，如果消费者剩余下降的幅度超过利润增加的幅度，总福利仍会下降。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>三级价格歧视的福利效应：Bergemann, Brooks and Morris (2015)</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-third-degree-price-discrimination-welfare.html#核心结论takeaway-1.4",
+    "href": "chapters/04-third-degree-price-discrimination-welfare.html#核心结论takeaway-1.4",
+    "title": "4  三级价格歧视的福利效应：Bergemann, Brooks and Morris (2015)",
+    "section": "4.5 核心结论（Takeaway 1.4）",
+    "text": "4.5 核心结论（Takeaway 1.4）\n\n\n\n指标\n相对于最优统一定价\n\n\n\n\n企业利润（Producer Surplus）\n弱增加\n\n\n消费者剩余（Consumer Surplus）\n可能增加、减少或不变\n\n\n总社会剩余（Social Surplus）\n可能增加、减少或不变\n\n\n\n三级价格歧视的福利效应没有确定方向，关键在于消费者如何被划分以及分组定价如何改变交易范围。 企业获利更多，并不意味着社会福利必然改善。\n相关笔记：垄断的社会最优与无谓损失。\n参考资料：\n\nChen Lyu, Lecture Notes on Industrial Organization, November 16, 2026，第 1.3.1 节，正文第17页（PDF第16页），Takeaway 1.4。福利图边界及福利变化恒等式为依据讲义结论所作的补充解释。\nBergemann, D., Brooks, B., and Morris, S. (2015). “The Limits of Price Discrimination.” American Economic Review, 105(3), 921–957.",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>三级价格歧视的福利效应：Bergemann, Brooks and Morris (2015)</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-nonlinear-pricing-perfect-discrimination.html",
+    "href": "chapters/05-nonlinear-pricing-perfect-discrimination.html",
+    "title": "5  非线性定价与完美价格歧视（Non-linear Pricing and Perfect Price Discrimination）",
+    "section": "",
+    "text": "5.1 基本概念\n对应讲义：第 1.3.2 节。\n一级价格歧视（First-degree Price Discrimination），又称完美价格歧视（Perfect Price Discrimination），是指企业按照每位消费者对每一单位商品的最高支付意愿收费。\n非线性定价（Non-linear Pricing）则是指总支付金额 TP(q) 不是购买数量 q 的线性函数。例如数量折扣和两部收费制（Two-part Tariff）。\n两者并非完全等价：一级价格歧视强调对支付意愿的识别与剩余提取；非线性定价强调总支付函数的形式。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>非线性定价与完美价格歧视（Non-linear Pricing and Perfect Price Discrimination）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-nonlinear-pricing-perfect-discrimination.html#example-1.9从线性定价到完美价格歧视",
+    "href": "chapters/05-nonlinear-pricing-perfect-discrimination.html#example-1.9从线性定价到完美价格歧视",
+    "title": "5  非线性定价与完美价格歧视（Non-linear Pricing and Perfect Price Discrimination）",
+    "section": "5.2 Example 1.9：从线性定价到完美价格歧视",
+    "text": "5.2 Example 1.9：从线性定价到完美价格歧视\n假设消费者的效用函数和企业的恒定边际成本分别为：\n\\[\nu(q)=\\sqrt q,\\qquad c&gt;0\n\\]\n消费者的边际支付意愿为：\n\\[\nMU(q)=u'(q)=\\frac{1}{2\\sqrt q}\n\\]\n\n5.2.1 线性定价\n在统一单位价格 p 下，消费者最大化净效用：\n\\[\n\\max_{q\\geq0}\\{\\sqrt q-pq\\}\n\\]\n由一阶条件得到需求函数：\n\\[\nq(p)=\\frac{1}{4p^2}\n\\]\n企业选择价格以最大化利润：\n\\[\n\\max_{p&gt;0}\\frac{p-c}{4p^2}\n\\]\n最优价格和产量为：\n\\[\np^m=2c,\\qquad q^m=\\frac{1}{16c^2}\n\\]\n社会计划者则最大化消费价值减去生产成本：\n\\[\n\\max_{q\\geq0}\\{\\sqrt q-cq\\}\n\\]\n社会最优满足边际支付意愿等于边际成本：\n\\[\n\\frac{1}{2\\sqrt{q^{so}}}=c\\quad\\Rightarrow\\quad q^{so}=\\frac{1}{4c^2}\n\\]\n因此，线性定价下的垄断产量只有社会最优产量的四分之一。\n\n\n5.2.2 最优非线性定价\n讲义提出边际价格函数：\n\\[\nTP'(q)=\\max\\left\\{\\frac{1}{2\\sqrt q},c\\right\\}\n\\]\n在社会最优产量以内，边际价格等于边际支付意愿；超过社会最优产量后，边际价格等于边际成本，高于消费者的边际支付意愿。\n令 TP(0) = 0，则在社会最优产量以内：\n\\[\nTP(q)=\\int_0^q u'(x)\\,dx=\\sqrt q\n\\]\n企业按照消费者每一单位商品的边际支付意愿收费，因而获取全部消费者剩余。\n在消费者无差异时选择社会最优产量的假设下：\n\\[\nq=q^{so},\\qquad CS=0,\\qquad \\pi=W^*=\\frac{1}{4c},\\qquad DWL=0\n\\]\n严格来说，消费者在 0 到社会最优产量之间的净效用均为零，因此这一结果需要适当的无差异选择规则。也可以略微降低总收费以诱导消费者选择社会最优产量，并使企业利润任意接近最大社会剩余。\n结论： 在这个同质消费者模型中，讲义的最优非线性定价正是逐单位提取支付意愿的完美价格歧视。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>非线性定价与完美价格歧视（Non-linear Pricing and Perfect Price Discrimination）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-nonlinear-pricing-perfect-discrimination.html#example-1.10两部收费制",
+    "href": "chapters/05-nonlinear-pricing-perfect-discrimination.html#example-1.10两部收费制",
+    "title": "5  非线性定价与完美价格歧视（Non-linear Pricing and Perfect Price Discrimination）",
+    "section": "5.3 Example 1.10：两部收费制",
+    "text": "5.3 Example 1.10：两部收费制\n两部收费制的总支付函数为：\n\\[\nTP(q)=\\begin{cases}0,&q=0,\\\\ M+pq,&q&gt;0.\\end{cases}\n\\]\n其中 M 为固定会员费，p 为单位价格。\n企业可以将两个目标分离：\n\n令 p = c，使消费者购买社会最优数量，从而最大化总社会剩余。\n令 M 等于扣除会员费前的消费者剩余，从而获取全部剩余。\n\n在本例中：\n\\[\nM=\\sqrt{q^{so}}-cq^{so}=\\frac{1}{4c}\n\\]\n因此，最优两部收费制为：\n\\[\n\\boxed{(M,p)=\\left(\\frac{1}{4c},c\\right)}\n\\]\n消费者在接受与拒绝交易之间无差异。假定其接受交易，企业即可实现与完美价格歧视相同的效率和剩余分配结果。固定费也可以略微降低以保证参与。\n\n\n\n指标\n线性定价\n最优非线性定价\n最优两部收费制\n\n\n\n\n单位或边际价格\n2c\n随数量变化\nc（另收会员费）\n\n\n产量\n1/(16c²)\n1/(4c²)\n1/(4c²)\n\n\n企业利润\n1/(16c)\n1/(4c)\n1/(4c)\n\n\n消费者剩余\n1/(8c)\n0\n0\n\n\n总社会剩余\n3/(16c)\n1/(4c)\n1/(4c)\n\n\n无谓损失\n1/(16c)\n0\n0\n\n\n\n表中福利数值由讲义模型补充推导。两部收费制虽然没有逐单位按照支付意愿收费，但在同质消费者模型中可以复制完美价格歧视的福利结果。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>非线性定价与完美价格歧视（Non-linear Pricing and Perfect Price Discrimination）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-nonlinear-pricing-perfect-discrimination.html#为什么一般的非线性定价属于二级价格歧视",
+    "href": "chapters/05-nonlinear-pricing-perfect-discrimination.html#为什么一般的非线性定价属于二级价格歧视",
+    "title": "5  非线性定价与完美价格歧视（Non-linear Pricing and Perfect Price Discrimination）",
+    "section": "5.4 为什么一般的非线性定价属于二级价格歧视？",
+    "text": "5.4 为什么一般的非线性定价属于二级价格歧视？\n当消费者具有异质性（Heterogeneity）时，企业可能无法直接识别不同消费者的类型。\n例如，假设高类型与低类型消费者的效用分别为：\n\\[\nu_H(q)=2\\sqrt q,\\qquad u_L(q)=\\sqrt q\n\\]\n对应的边际支付意愿分别为：\n\\[\nMU_H(q)=\\frac{1}{\\sqrt q},\\qquad MU_L(q)=\\frac{1}{2\\sqrt q}\n\\]\n如果企业能够准确识别消费者类型及其需求，就可以为两类消费者分别设计支付函数，提取全部剩余。\n如果企业无法识别消费者类型，只能提供共同的价格—数量菜单，那么在相同数量处，边际价格不可能同时等于两类消费者不同的边际支付意愿。更重要的是，针对低类型设计的交易方案也可能吸引高类型消费者。\n例如，如果低类型消费者获得数量 q_L &gt; 0 且支付其全部消费价值，高类型消费者选择这一方案仍可获得正剩余：\n\\[\nu_H(q_L)-u_L(q_L)=\\sqrt{q_L}&gt;0\n\\]\n所以，为了让高类型消费者选择企业为其设计的方案，企业通常必须给予其一定的信息租金（Information Rent），也可能扭曲低类型消费者的购买数量。\n这就是二级价格歧视中的筛选（Screening）与自我选择（Self-selection）问题。上述两类型例子及信息租金解释是对讲义 §1.3.2 与 §1.4.2 的补充说明。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>非线性定价与完美价格歧视（Non-linear Pricing and Perfect Price Discrimination）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-nonlinear-pricing-perfect-discrimination.html#总结",
+    "href": "chapters/05-nonlinear-pricing-perfect-discrimination.html#总结",
+    "title": "5  非线性定价与完美价格歧视（Non-linear Pricing and Perfect Price Discrimination）",
+    "section": "5.5 总结",
+    "text": "5.5 总结\n\n\n\n比较维度\n一级价格歧视\n一般的二级价格歧视（非线性定价）\n\n\n\n\n消费者信息\n能准确识别支付意愿\n不必直接识别消费者类型\n\n\n定价机制\n按最高支付意愿提取剩余\n设计数量、价格或收费菜单\n\n\n消费者剩余\n零\n可能为正\n\n\n社会效率\n社会最优\n不一定实现社会最优\n\n\n\nTakeaway 1.5： 当消费者同质且需求已知时，两部收费制等非线性定价方式可以最大化总社会剩余，并允许企业获取全部剩余。\n非线性定价是一种定价工具；完美价格歧视是一种理想的剩余提取方式。在讲义的同质消费者模型中，两者可以实现相同结果；在异质性消费者和信息不对称的情况下，两者一般并不等价。\n相关笔记：垄断的社会最优与无谓损失、三级价格歧视的福利效应。\n参考讲义： Chen Lyu, Lecture Notes on Industrial Organization, November 16, 2026，§1.3.2，Example 1.9、Example 1.10、Takeaway 1.5（正文第17–19页，PDF第16–18页）；§1.4.1–1.4.2。福利计算、无差异选择规则及异质消费者比较为基于讲义模型的补充推导。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>非线性定价与完美价格歧视（Non-linear Pricing and Perfect Price Discrimination）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-vertical-differentiation-screening.html",
+    "href": "chapters/06-vertical-differentiation-screening.html",
+    "title": "6  纵向产品差异化与二级价格歧视：信息租金为何扭曲质量？",
+    "section": "",
+    "text": "6.1 两类消费者与四个约束\n对应讲义：第 1.4.1–1.4.2 节。\n同一架飞机上，假如头等舱与经济舱同价，人人都想坐头等舱。但乘客愿意为升级多付多少钱，却因人而异。航空公司如果改善经济舱，固然可以多收一点票价，也可能让原本愿意买头等舱的乘客觉得升级不值。设计经济舱时，企业还要考虑头等舱能卖多少钱。\n这就是纵向差异化（vertical differentiation）。给定相同价格，消费者对质量的排序一致。横向差异化（horizontal differentiation）则允许排序不同，例如同价的红色和蓝色 T 恤，各有人偏爱。\n企业看不到个人类型，只知道高类型占比为 \\(\\alpha\\in(0,1)\\)，且 \\(\\theta_H&gt;\\theta_L&gt;0\\)。每人至多购买一件产品，不买的效用为零。两档产品都向所有人开放，下标只代表企业希望谁来买。\n质量为 \\(q\\ge 0\\)、价格为 \\(p\\) 时，消费者净效用为 \\(\\theta u(q)-p\\)，企业生产成本为 \\(cq\\)。设 \\(u(0)=0\\)，边际效用严格递减，从正无穷趋向零。以下讨论 \\(c&gt;0\\) 的情形，推出一个新档次没有额外固定成本。\n企业同时选择两档质量和价格，使人均利润最大。\n\\[\n\\max_{q_L,q_H\\ge 0,\\,p_L,p_H}\\ \\alpha(p_H-cq_H)+(1-\\alpha)(p_L-cq_L)\n\\]\n记 \\(U_i(j)=\\theta_i u(q_j)-p_j\\)，即类型 \\(i\\) 购买档次 \\(j\\) 的净效用。每位消费者都要做两个比较。\n讲义采用弱不等式，消费者无差异时可以选择企业为其设计的方案。方案 \\((0,0)\\) 表示不交易。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>纵向产品差异化与二级价格歧视：信息租金为何扭曲质量？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-vertical-differentiation-screening.html#两类消费者与四个约束",
+    "href": "chapters/06-vertical-differentiation-screening.html#两类消费者与四个约束",
+    "title": "6  纵向产品差异化与二级价格歧视：信息租金为何扭曲质量？",
+    "section": "",
+    "text": "约束\n数学表达式\n比较对象\n\n\n\n\n低类型参与约束\n\\(IR_L:\\ U_L(L)\\ge 0\\)\n买低档与不买\n\n\n高类型参与约束\n\\(IR_H:\\ U_H(H)\\ge 0\\)\n买高档与不买\n\n\n低类型激励相容约束\n\\(IC_L:\\ U_L(L)\\ge U_L(H)\\)\n买低档与买高档\n\n\n高类型激励相容约束\n\\(IC_H:\\ U_H(H)\\ge U_H(L)\\)\n买高档与买低档",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>纵向产品差异化与二级价格歧视：信息租金为何扭曲质量？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-vertical-differentiation-screening.html#从四个约束到两个价格takeaway-1.6",
+    "href": "chapters/06-vertical-differentiation-screening.html#从四个约束到两个价格takeaway-1.6",
+    "title": "6  纵向产品差异化与二级价格歧视：信息租金为何扭曲质量？",
+    "section": "6.2 从四个约束到两个价格（Takeaway 1.6）",
+    "text": "6.2 从四个约束到两个价格（Takeaway 1.6）\n先固定质量，考察企业最多可以收多少钱。一个约束取等号称为紧约束（binding），严格满足则称为松弛约束（slack）。\n第一步，删去重复的高类型参与约束。 高类型随时可以买低档，而且他对同一件产品的估值至少与低类型一样高。因此\n\\[\nU_H(H)\\overset{IC_H}{\\ge}U_H(L)\\ge U_L(L)\\overset{IR_L}{\\ge}0.\n\\]\n这说明 \\(IR_H\\) 自动满足。自动满足也可能恰好取等号。\n第二步，两档同时提价，直到低类型刚好愿意参与。 若 \\(U_L(L)&gt;0\\)，两档同时涨价同一数额，两档之间的效用差都不变。只要涨幅不超过低类型的剩余，所有约束仍成立，利润却增加了。故最优时\n\\[\nU_L(L)=0,\\qquad \\boxed{p_L=\\theta_Lu(q_L)}.\n\\]\n第三步，单独提高高档价格，直到高类型对两档无差异。 若高类型严格偏好高档，小幅提高 \\(p_H\\) 仍能留住他。高档变贵也使低类型更不愿升级。于是\n\\[\np_H-p_L=\\theta_H[u(q_H)-u(q_L)].\n\\]\n代入低档价格，得到\n\\[\n\\boxed{p_H=\\theta_Hu(q_H)-(\\theta_H-\\theta_L)u(q_L)}.\n\\]\n高类型买低档就能得到的剩余，决定了企业至少要给他留下多少。最优时这笔信息租金为\n\\[\nR=U_H(H)=U_H(L)=(\\theta_H-\\theta_L)u(q_L).\n\\]\n只要 \\(q_L&gt;0\\)，租金就为正。改善低档会增加租金。若想维持原来的高档价格，企业就得同时提高高档质量。\n第四步，检查低类型是否愿意升级。 把第三步得到的价差代入，可直接算出低类型选择低档的效用优势。\n\\[\n\\begin{aligned}U_L(L)-U_L(H)&=p_H-p_L-\\theta_L[u(q_H)-u(q_L)]\\\\&=(\\theta_H-\\theta_L)[u(q_H)-u(q_L)].\\end{aligned}\n\\]\n所以在 \\(IC_H\\) 取等号后，\\(IC_L\\) 等价于 \\(q_H\\ge q_L\\)。当高档质量严格更高时，升级的价格恰好等于高类型的升级意愿，超过了低类型愿付的金额。\n\n6.2.1 既然低类型严格偏好低档，为什么不能再提价？\n取 \\(u(q)=\\sqrt q\\)、\\(\\theta_L=4\\)、\\(\\theta_H=6\\)、\\(c=1\\)、\\(\\alpha=1/2\\)。先看两个方案 \\((q_L,p_L)=(1,4)\\) 和 \\((q_H,p_H)=(9,16)\\)，后面再验证它们最优。\n\n\n\n消费者与价格\n买低档\n买高档\n不买\n\n\n\n\n低类型，原价\n0\n−4\n0\n\n\n低类型，低档涨价 1 元\n−1\n−4\n0\n\n\n高类型，原价\n2\n2\n0\n\n\n\n涨价后，低类型仍认为低档比高档好，但不买能得到更高效用。限制低档提价的是退出市场的选择，限制高档提价的是降档购买的选择。 判断某个约束是否必须取等号，要检查提价后其余约束能否同时满足。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>纵向产品差异化与二级价格歧视：信息租金为何扭曲质量？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-vertical-differentiation-screening.html#质量为什么会向下扭曲takeaway-1.7",
+    "href": "chapters/06-vertical-differentiation-screening.html#质量为什么会向下扭曲takeaway-1.7",
+    "title": "6  纵向产品差异化与二级价格歧视：信息租金为何扭曲质量？",
+    "section": "6.3 质量为什么会向下扭曲（Takeaway 1.7）",
+    "text": "6.3 质量为什么会向下扭曲（Takeaway 1.7）\n将两个价格代回利润，先保留租金这一项，就能看清企业的权衡。\n\\[\n\\begin{aligned}\\Pi={}&\\alpha[\\theta_Hu(q_H)-cq_H]\\\\&+(1-\\alpha)[\\theta_Lu(q_L)-cq_L]\\\\&-\\alpha(\\theta_H-\\theta_L)u(q_L).\\end{aligned}\n\\]\n前两行是社会总剩余，最后一行扣去高类型获得的人均信息租金。合并所有含 \\(u(q_L)\\) 的项，提取低类型占比 \\(1-\\alpha\\)，定义\n\\[\n\\tilde\\theta_L=\\theta_L-\\frac{\\alpha}{1-\\alpha}(\\theta_H-\\theta_L).\n\\]\n于是讲义式（1.19）变成式（1.20）。\n\\[\n\\begin{aligned}\\Pi={}&\\alpha[\\theta_Hu(q_H)-cq_H]\\\\&+(1-\\alpha)[\\tilde\\theta_Lu(q_L)-cq_L].\\end{aligned}\n\\]\n比值 \\(\\alpha/(1-\\alpha)\\) 表示每位低类型对应多少位高类型。改善低档带来的收入来自低类型，增加的租金却要留给每一位高类型。\n\n6.3.1 社会最优与企业最优\n把消费者剩余与利润相加，价格抵消。社会规划者为每一类最大化 \\(\\theta_i u(q)-cq\\)，所以有效率的质量满足\n\\[\n\\theta_i u'(q_i^{FB})=c.\n\\]\n先暂时放松 \\(q_H\\ge q_L\\)，分别求两档的最优质量。\n\n高档没有扭曲（no distortion at the top）。 信息租金与高档质量无关，所以企业能收取改善高档带来的全部新增价值。企业的一阶条件与社会最优一致，\\(\\theta_Hu'(q_H^*)=c\\)，故 \\(q_H^*=q_H^{FB}\\)。\n低档质量向下扭曲。 若 \\(\\tilde\\theta_L&gt;0\\)，企业选择 \\(\\tilde\\theta_Lu'(q_L^*)=c\\)。由于 \\(\\tilde\\theta_L&lt;\\theta_L\\)，必须有 \\(u'(q_L^*)&gt;u'(q_L^{FB})\\)。边际效用递减，故 \\(0&lt;q_L^*&lt;q_L^{FB}\\)。\n低端市场被排除。 若 \\(\\tilde\\theta_L\\le 0\\)，提高低档质量只会降低利润，最优方案为 \\((q_L^*,p_L^*)=(0,0)\\)。整理后可得临界条件\n\n\\[\n\\tilde\\theta_L\\le 0\\iff (1-\\alpha)\\theta_L\\le\\alpha(\\theta_H-\\theta_L)\\iff\\alpha\\ge\\frac{\\theta_L}{\\theta_H}.\n\\]\n此时高类型也没有信息租金。两种情形下都有 \\(q_L^*\\le q_L^{FB}&lt;q_H^{FB}=q_H^*\\)，因此放松约束后求出的解满足原约束，也是原问题的最优解。\n\n\n6.3.2 回到数值例子\n因为 \\(u'(q)=1/(2\\sqrt q)\\)，社会最优质量为 \\(q_i^{FB}=(\\theta_i/2)^2\\)。企业面对的低类型系数为 \\(\\tilde\\theta_L=4-1\\times(6-4)=2\\)，所以低档质量从 4 降到 1，高档仍为 9。代回定价公式，得到前面的价格 4 和 16。\n如果企业坚持提供有效率的低档质量，同时仍需让两类人自行选择，结果会怎样？\n\n\n\n指标\n两档质量均有效率\n企业最优菜单\n\n\n\n\n低档质量\n4\n1\n\n\n低档价格\n8\n4\n\n\n高档价格（质量均为 9）\n14\n16\n\n\n每位高类型的信息租金\n4\n2\n\n\n人均利润\n4.5\n5\n\n\n人均社会总剩余\n6.5\n6\n\n\n\n降低低档质量后，每位低类型贡献的利润从 4 降到 3，每位高类型贡献的利润从 5 升到 7。两类人数相等，所以人均利润增加 0.5。与此同时，人均消费者剩余减少 1，人均社会总剩余减少 0.5。\n信息租金本身只是剩余的转移。 真正的福利损失来自低档质量被压低。把低档质量从 1 提升到 4，每位低类型的消费价值会增加 4，生产成本只增加 3。这笔本可实现的净收益因筛选而消失。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>纵向产品差异化与二级价格歧视：信息租金为何扭曲质量？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-vertical-differentiation-screening.html#从质量菜单到非线性定价",
+    "href": "chapters/06-vertical-differentiation-screening.html#从质量菜单到非线性定价",
+    "title": "6  纵向产品差异化与二级价格歧视：信息租金为何扭曲质量？",
+    "section": "6.4 从质量菜单到非线性定价",
+    "text": "6.4 从质量菜单到非线性定价\n第 1.4.2 节把 \\(q\\) 从质量改为购买数量，把 \\(p\\) 理解为总价。同样的筛选逻辑就能解释非线性定价中的数量折扣。\n例如一件 10 元，两件共 15 元。第二件只需多付 5 元，第二件支付意愿高的消费者更愿意选大包装。企业无需直接识别消费者类型，就能通过他们选择的套餐实行二级价格歧视。三级价格歧视则要求企业能直接区分群体并分别定价。\n这种数量菜单依赖于转售或合购受到限制。如果两名各需一件的消费者可以无成本拼单，他们只需各付 7.5 元，小包装就很难继续卖到 10 元。\n课程出处为 IO Notes 第 1.4 节，印刷页码 19–23，重点为式（1.8）至（1.20）及 Takeaway 1.6、1.7。数值例子为补充推演。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>纵向产品差异化与二级价格歧视：信息租金为何扭曲质量？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-hotelling-coverage.html",
+    "href": "chapters/07-hotelling-coverage.html",
+    "title": "7  霍特林模型（一）：市场覆盖、重叠与边界截断（Observation 1–2）",
+    "section": "",
+    "text": "7.1 先分清覆盖范围和实际销量\n对应讲义：第 1.5.1 节。\n同一家企业在海滩上开两家冰淇淋店。如果把两家店向外移一点，同时提高两家的售价，有没有可能一位顾客都不失去？讲义第 1.5.1 节用这个问题解释了垄断企业为什么会主动拉开产品差异。\n长度为 1 的海滩上均匀分布着总量为 \\(M\\) 的消费者。垄断企业已决定开 \\(n\\) 家店，每店固定成本为 \\(F\\)，冰淇淋边际成本为零。这里固定店数，只选择各店位置 \\(z_i\\) 和价格 \\(p_i\\)。\n位于 \\(x\\) 的消费者最多买一份，购买价值为 \\(v\\)，单位距离的交通成本为 \\(t&gt;0\\)。在店 \\(i\\) 购买的净效用为\n\\[\nU_i(x)=v-p_i-t|x-z_i|.\n\\]\n消费者可以不买，获得零效用。要让他愿意来这家店，距离至多为 \\(r_i=(v-p_i)/t\\)。因此该店的覆盖区间为\n\\[\nC_i=[z_i-r_i,z_i+r_i]\\cap[0,1].\n\\]\n覆盖范围描述谁愿意买，销量取决于谁最终选择这家店。 如果两家店都给某人带来正效用，他只会选净效用更高的一家。个别无差异点不影响连续分布下的销量。\n海滩也可以表示奶茶甜度。位置是配方，距离是实际甜度与理想甜度的差距，\\(t\\) 越大，消费者越挑剔。这就是水平差异化。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>霍特林模型（一）：市场覆盖、重叠与边界截断（Observation 1–2）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-hotelling-coverage.html#observation-i-两家店的覆盖区间为何不应重叠",
+    "href": "chapters/07-hotelling-coverage.html#observation-i-两家店的覆盖区间为何不应重叠",
+    "title": "7  霍特林模型（一）：市场覆盖、重叠与边界截断（Observation 1–2）",
+    "section": "7.2 Observation (i)　两家店的覆盖区间为何不应重叠？",
+    "text": "7.2 Observation (i)　两家店的覆盖区间为何不应重叠？\n设 \\(v=10,\\ t=20,\\ M=100\\)。两家店最初分别位于 0.30 和 0.70，都卖 4 元。每店的覆盖半径为 0.30，区间在 \\([0.4,0.6]\\) 重叠，但两店同价，顾客在 0.5 处分流。\n\n\n\n两店覆盖区间从重叠到相接，原先的分界点仍为 0.5\n\n\n横轴是消费者位置，折线高度是购买净效用。橙色虚线表示调整前，绿色实线表示调整后。浅橙色区域内，两家店原本都能提供正净效用。\n把左店向左移 0.05，右店向右移 0.05，同时各提价 \\(20\\times 0.05=1\\) 元。每店的半径恰好缩小 0.05。\n\n\n\n指标\n调整前\n调整后\n\n\n\n\n左店覆盖\n[0, 0.6]\n[0, 0.5]\n\n\n右店覆盖\n[0.4, 1]\n[0.5, 1]\n\n\n左店、右店实际销量\n50、50\n50、50\n\n\n两店总收入\n400 元\n500 元\n\n\n\n为什么中间的消费者没有流失？ 原来位于 0.5 的消费者，去任一家店都有 \\(10-4-20\\times0.2=2\\) 元剩余。调整后，他多走 0.05，交通成本增加 1 元，售价也提高 1 元，剩余恰好降到零。两侧顾客仍有店可选，最外侧的覆盖边界也没有改变。\n这正是讲义图中的操作。固定两家店各自的外侧边界，让内侧边界退到原来的顾客分界点。区间变短，店址移到各自新区间的中点，价格随之提高。原来的销量得以保留，固定成本也不变。\nTakeaway 1.8　当两款产品争取同一批潜在顾客时，垄断企业可能通过扩大产品差异来提价。两店可以在一个端点相接，最优时不会有一整段重叠。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>霍特林模型（一）：市场覆盖、重叠与边界截断（Observation 1–2）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-hotelling-coverage.html#observation-ii-海滩两端的消费者为什么没有正剩余",
+    "href": "chapters/07-hotelling-coverage.html#observation-ii-海滩两端的消费者为什么没有正剩余",
+    "title": "7  霍特林模型（一）：市场覆盖、重叠与边界截断（Observation 1–2）",
+    "section": "7.3 Observation (ii)　海滩两端的消费者为什么没有正剩余？",
+    "text": "7.3 Observation (ii)　海滩两端的消费者为什么没有正剩余？\n假设左端消费者有正剩余，即 \\(U(0)=v-p-tz&gt;0\\)。这意味着 \\(r&gt;z\\)，理论覆盖区间的一部分落到了海滩左侧。企业可以把店向右移，同时提高价格，保持右边界不动。\n沿用上面的 \\(v=10,\\ t=20\\)，单看一家靠近左端的店。假定其他店都在这段覆盖区间之外。\n\n\n\n指标\n调整前\n调整后\n\n\n\n\n店址\n0.15\n0.20\n\n\n价格\n5 元\n6 元\n\n\n覆盖半径\n0.25\n0.20\n\n\n理论覆盖区间\n[−0.10, 0.40]\n[0, 0.40]\n\n\n海滩内实际覆盖\n[0, 0.40]\n[0, 0.40]\n\n\n左端消费者净效用\n2 元\n0 元\n\n\n\n为什么只移动 0.05 就能消除 0.10 的截断？向右移动 \\(\\delta\\)，同时提价 \\(t\\delta\\)，半径就缩短 \\(\\delta\\)。于是\n\\[\n\\begin{aligned}z'+r'&=(z+\\delta)+(r-\\delta)=z+r,\\\\z'-r'&=(z+\\delta)-(r-\\delta)=z-r+2\\delta.\\end{aligned}\n\\]\n令 \\(\\delta=(r-z)/2\\)，左边界恰好回到 0。企业不损失销量却能提价，因此原方案不可能最优。右端的推理完全对称。\nTakeaway 1.9　偏好最极端的消费者最终获得零剩余。这里有两种可能。他恰好位于覆盖边界，买与不买无差异，或者他根本没有被覆盖，选择不买。零剩余并不意味着市场已经完全覆盖。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>霍特林模型（一）：市场覆盖、重叠与边界截断（Observation 1–2）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-hotelling-coverage.html#两条观察合起来能推出什么",
+    "href": "chapters/07-hotelling-coverage.html#两条观察合起来能推出什么",
+    "title": "7  霍特林模型（一）：市场覆盖、重叠与边界截断（Observation 1–2）",
+    "section": "7.4 两条观察合起来能推出什么？",
+    "text": "7.4 两条观察合起来能推出什么？\n没有重叠，每个覆盖区间内的消费者几乎都由本店服务。没有边界截断，实际覆盖长度就等于完整直径。再利用均匀分布，得到每店销量\n\\[\nq_i=M\\cdot 2r_i=\\frac{2M}{t}(v-p_i).\n\\]\n下一篇用这个式子推导为什么各店同价，以及最优价格和位置如何确定。\n依据《IO Notes》第 1.5.1 节，印刷页码 23–25。图和数值为补充示例。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>霍特林模型（一）：市场覆盖、重叠与边界截断（Observation 1–2）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-hotelling-pricing-location.html",
+    "href": "chapters/08-hotelling-pricing-location.html",
+    "title": "8  霍特林模型（二）：统一定价与最优选址（Observation 3–4）",
+    "section": "",
+    "text": "8.1 Observation (iii)　为什么所有店同价、销量相同？\n对应讲义：第 1.5.1 节。\n一家垄断企业多开一家冰淇淋店，什么时候能多卖冰淇淋，什么时候只能让每份卖得更贵？讲义第 1.5.1 节先证明所有门店应当同价，再求出两种情形的分界点。\n沿用上一篇的海滩模型。消费者总量 \\(M\\) 均匀分布在单位线段上，购买价值为 \\(v\\)，单位距离成本为 \\(t&gt;0\\)。固定商店数量 \\(n\\)，每店固定成本 \\(F\\) 不影响定价与选址，以下利润均暂不扣除固定成本。\n由覆盖区间不重叠、也不被端点截断，每店的销量和营业利润为\n\\[\nq_i=\\frac{2M}{t}(v-p_i),\\qquad \\pi(p_i)=\\frac{2M}{t}p_i(v-p_i).\n\\]\n假如各店价格不等，把它们都改成均价 \\(\\bar p=\\frac1n\\sum_i p_i\\)。这样做有两个问题需要回答。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>霍特林模型（二）：统一定价与最优选址（Observation 3–4）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-hotelling-pricing-location.html#observation-iii-为什么所有店同价销量相同",
+    "href": "chapters/08-hotelling-pricing-location.html#observation-iii-为什么所有店同价销量相同",
+    "title": "8  霍特林模型（二）：统一定价与最优选址（Observation 3–4）",
+    "section": "",
+    "text": "8.1.1 统一定价后，海滩还放得下所有门店吗？\n所有覆盖区间的总长度保持不变。\n\\[\n\\sum_{i=1}^n\\frac{2(v-p_i)}{t}=\\frac{2n(v-\\bar p)}{t}\\le 1.\n\\]\n所以可以把这些等长区间依次摆进海滩，让各店位于各自区间中心。这里允许重新选址。如果只改价格，原有位置未必能避免重叠。由于消费者均匀分布，总覆盖长度不变也意味着总销量不变。\n\n\n8.1.2 总销量不变，为什么利润反而上升？\n单店利润满足 \\(\\pi''(p)=-4M/t&lt;0\\)。由严格凹性和 Jensen 不等式，均价对应的利润至少等于各店利润的平均值。把差额展开，还可以直接看到利润增加了多少。\n\\[\n\\begin{aligned}n\\pi(\\bar p)-\\sum_i\\pi(p_i)&=\\frac{2M}{t}\\left(\\sum_i p_i^2-n\\bar p^2\\right)\\\\&=\\frac{2M}{t}\\sum_i(p_i-\\bar p)^2\\ge 0.\\end{aligned}\n\\]\n只有所有价格原本就相同，右边才等于零。因此最优时必须同价。再代回销量公式，每家店的销量也相同。\n取 \\(v=10,\\ t=20,\\ M=100\\)。两家店的覆盖区间分别安排为 [0, 0.6] 和 [0.6, 1]，统一定价后各覆盖一半。\n\n\n\n定价方案\nA 店销量\nB 店销量\n总销量\n总利润（未扣固定成本）\n\n\n\n\nA 店 4 元，B 店 6 元\n60\n40\n100\n480 元\n\n\n两店均为 5 元\n50\n50\n100\n500 元\n\n\n\n原来虽然两店报价的算术平均数是 5 元，但低价店卖得更多，实际每份平均只卖到 4.8 元。统一定价后，每份都卖到 5 元。均匀分布是这里的关键假设。若人口密度随地点变化，等长的区间可能拥有不同的顾客数量。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>霍特林模型（二）：统一定价与最优选址（Observation 3–4）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-hotelling-pricing-location.html#observation-iv-如何求共同的最优价格",
+    "href": "chapters/08-hotelling-pricing-location.html#observation-iv-如何求共同的最优价格",
+    "title": "8  霍特林模型（二）：统一定价与最优选址（Observation 3–4）",
+    "section": "8.2 Observation (iv)　如何求共同的最优价格？",
+    "text": "8.2 Observation (iv)　如何求共同的最优价格？\n统一价格为 \\(p\\) 时，每家店希望覆盖的长度是 \\(2(v-p)/t\\)。要让所有区间都不重叠、不截断，必须有\n\\[\n\\frac{2n(v-p)}{t}\\le 1\\quad\\Longleftrightarrow\\quad p\\ge v-\\frac{t}{2n}.\n\\]\n看起来奇怪的是，海滩的长度竟然给价格设了下限。原因在于降价会扩大每家店的覆盖范围。价格太低，所有完整区间就放不下。企业当然可以报更低的价，但上一篇已证明这种布局还有提价空间。\n企业现在只需解一个单变量问题。\n\\[\n\\max_{p\\ge v-t/(2n)}\\ \\Pi(p)=\\frac{2nM}{t}p(v-p).\n\\]\n暂时忽略下限，一阶条件为 \\(\\Pi'(p)=2nM(v-2p)/t=0\\)，得到 \\(p=v/2\\)。利润在这个点左侧递增、右侧递减。若这个点可行就选它，否则选可行区间最左端。\n\\[\n\\boxed{p^*=\\max\\left\\{\\frac v2,\\ v-\\frac{t}{2n}\\right\\}}.\n\\]",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>霍特林模型（二）：统一定价与最优选址（Observation 3–4）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-hotelling-pricing-location.html#分界点为什么是-n-tv",
+    "href": "chapters/08-hotelling-pricing-location.html#分界点为什么是-n-tv",
+    "title": "8  霍特林模型（二）：统一定价与最优选址（Observation 3–4）",
+    "section": "8.3 分界点为什么是 n = t/v？",
+    "text": "8.3 分界点为什么是 n = t/v？\n只要问一句，在每家店都想收 \\(v/2\\) 时，海滩放得下这些覆盖区间吗？此时每店覆盖 \\(v/t\\)，合计 \\(nv/t\\)。\n\n\n\n店数条件\n共同价格\n总覆盖比例\n最优选址\n\n\n\n\n\\(n&lt;t/v\\)\n\\(v/2\\)\n\\(nv/t&lt;1\\)\n区间不重叠、不截断即可\n\n\n\\(n\\ge t/v\\)\n\\(v-t/(2n)\\)\n1\n等分海滩，各店居中\n\n\n\n店少时，即使留有空白，企业也不愿继续降价。扩大销量带来的收益不足以抵消原有顾客少付的钱。空白可以出现在两店之间，也可以留在海滩两端。\n店多时，最优价格使所有区间恰好铺满海滩。每段长度是 \\(1/n\\)，第 \\(i\\) 段两端为 \\((i-1)/n\\) 与 \\(i/n\\)。取中点就得到\n\\[\nz_i^*=\\frac{2i-1}{2n},\\qquad i=1,\\ldots,n.\n\\]\n例如四家店依次位于 \\(1/8,3/8,5/8,7/8\\)。在临界点 \\(n=t/v\\) 上，两条价格公式相等，市场恰好完全覆盖。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>霍特林模型（二）：统一定价与最优选址（Observation 3–4）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-hotelling-pricing-location.html#为什么多开一家店价格反而可能上涨",
+    "href": "chapters/08-hotelling-pricing-location.html#为什么多开一家店价格反而可能上涨",
+    "title": "8  霍特林模型（二）：统一定价与最优选址（Observation 3–4）",
+    "section": "8.4 为什么多开一家店，价格反而可能上涨？",
+    "text": "8.4 为什么多开一家店，价格反而可能上涨？\n改取 \\(v=10,\\ t=40\\)，临界店数是 4。下图每行都是同一条海滩，圆点代表店址，绿色表示已覆盖区间，灰色表示无人服务的地段。\n\n\n\n三家店时有空隙，四家店恰好覆盖，五家店提价后仍覆盖整个市场\n\n\n三家店时只展示一种可行选址。四家店和五家店时，店址分别位于四等分和五等分区间的中心。\n\n从三家到四家，价格保持 5 元，覆盖率从 75% 增至 100%。多开店增加了销量。\n从四家到五家，销量不变，最远顾客的距离从 \\(1/8\\) 降至 \\(1/10\\)。他节省了 \\(40(1/8-1/10)=1\\) 元交通成本，企业恰好可以把价格从 5 元提高到 6 元。\n\n完全覆盖时，每段最远顾客的参与约束刚好取等号，即 \\(v-p^*-t/(2n)=0\\)。这也解释了为什么同一家企业增加网点可以提价。若各店属于相互竞争的企业，就不能直接套用这个结论。\nTakeaway 1.10　给定店数，消费者支付意愿越高，或对距离和产品差异越不敏感，市场就越容易完全覆盖。至于多开一家店是否值得，还要把新增营业利润与开店成本 \\(F\\) 比较。\n下一篇：霍特林模型（三）· 最优开店数量与产品多样性\n依据《IO Notes》第 1.5.1 节，印刷页码 25–26。图、数值与利润差额推导为补充说明。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>霍特林模型（二）：统一定价与最优选址（Observation 3–4）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-hotelling-optimal-variety.html",
+    "href": "chapters/09-hotelling-optimal-variety.html",
+    "title": "9  霍特林模型（三）：最优开店数量与产品多样性（Takeaway 1.11–1.12）",
+    "section": "",
+    "text": "9.1 企业为什么愿意开下一家店？\n对应讲义：第 1.5.2–1.5.3 节。\n上一篇里，海滩上有四家店时，所有人都能买到冰淇淋。若再开一家店，价格就能从 5 元涨到 6 元。假设有 100 位顾客，开店成本为 80 元，企业多赚 20 元。顾客明明离商店更近了，为什么社会反而损失了 30 元？\n讲义第 1.5.2 节问企业愿意开几家店，第 1.5.3 节问社会希望它开几家。店数 \\(n\\) 也代表产品种类数，每多一种产品，就有一部分消费者能找到更符合自己偏好的选择。\n沿用海滩模型。总量为 \\(M\\) 的消费者均匀分布在单位线段上，每人至多购买一份，购买价值为 \\(v\\)，单位距离成本为 \\(t\\)。同一家垄断企业经营所有门店，生产边际成本为零，每家店的固定成本为 \\(F&gt;0\\)。\n由 Observation (iv)，市场恰好完全覆盖的临界店数为 \\(n_0=t/v\\)。用最优价格乘以总销量，得到扣除开店成本前的营业利润 \\(\\pi(n)\\)。\n覆盖前靠多卖，覆盖后靠提价。 前一阶段，每家新店都能以相同价格吸引同样多的新顾客。后一阶段，总销量固定，增加店数只能通过缩短最远顾客的距离来提价。店越密，下一家店带来的提价空间越小。\n讲义先把店数当成连续变量。企业最大化净利润 \\(\\Pi(n)=\\pi(n)-nF\\)，因此要把下面的边际收益与 \\(F\\) 比较。\n\\[\n\\pi'(n)=\\begin{cases}\\dfrac{Mv^2}{2t},&n&lt;n_0,\\\\[4pt]\\dfrac{tM}{2n^2},&n\\ge n_0.\\end{cases}\n\\]\n记 \\(A=Mv^2/(2t)\\)，它是未完全覆盖时多开一家店的营业收益，也是企业能获得的最高边际收益。\n\\[\n\\boxed{n^*=\\sqrt{\\frac{tM}{2F}}}.\n\\]\nTakeaway 1.11　市场规模 \\(M\\) 越大，企业越有动力增加品种。消费者越挑剔，\\(t\\) 越高，增加品种可以节省更多不匹配成本。但每种产品能吸引的人也更少，因此要先检查企业是否进入。若 \\(t&gt;Mv^2/(2F)\\)，企业干脆退出市场。只看根号公式会漏掉这个转折。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>霍特林模型（三）：最优开店数量与产品多样性（Takeaway 1.11–1.12）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-hotelling-optimal-variety.html#企业为什么愿意开下一家店",
+    "href": "chapters/09-hotelling-optimal-variety.html#企业为什么愿意开下一家店",
+    "title": "9  霍特林模型（三）：最优开店数量与产品多样性（Takeaway 1.11–1.12）",
+    "section": "",
+    "text": "市场状态\n价格\n总销量\n营业利润\n\n\n\n\n未完全覆盖，\\(n&lt;n_0\\)\n\\(v/2\\)\n\\(Mnv/t\\)\n\\(Mv^2n/(2t)\\)\n\n\n完全覆盖，\\(n\\ge n_0\\)\n\\(v-t/(2n)\\)\n\\(M\\)\n\\(vM-tM/(2n)\\)\n\n\n\n\n\n\n\n\n若 \\(F&gt;A\\)，连最高边际收益都不足以支付成本，企业不开店。\n若 \\(F&lt;A\\)，企业会越过完全覆盖点，直到 \\(tM/(2n^2)=F\\)。解得\n\n\n\n若 \\(F=A\\)，从不开店到恰好覆盖之间的净利润都是零，企业无差异。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>霍特林模型（三）：最优开店数量与产品多样性（Takeaway 1.11–1.12）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-hotelling-optimal-variety.html#消费者剩余为什么先增后减",
+    "href": "chapters/09-hotelling-optimal-variety.html#消费者剩余为什么先增后减",
+    "title": "9  霍特林模型（三）：最优开店数量与产品多样性（Takeaway 1.11–1.12）",
+    "section": "9.2 消费者剩余为什么先增后减？",
+    "text": "9.2 消费者剩余为什么先增后减？\n第一篇的净效用图中，每家店上方的三角形底长为 \\(2(v-p)/t\\)，高为 \\(v-p\\)。三角形面积乘以人口密度 \\(M\\)，就是该店顾客的剩余总和。\n\\[\nCS_i=\\frac12\\cdot\\frac{2(v-p)}{t}\\cdot(v-p)M=\\frac{M(v-p)^2}{t}.\n\\]\n乘以店数 \\(n\\)，再代入两种最优价格，得到\n\\[\nCS(n)=\\begin{cases}\\dfrac{Mv^2}{4t}n,&n&lt;n_0,\\\\[4pt]\\dfrac{tM}{4n},&n\\ge n_0.\\end{cases}\n\\]\n未完全覆盖时，原来的价格不变，新顾客获得正剩余。完全覆盖后，消费者总剩余却随店数下降。原因在于价格由最远的顾客决定，整体福利取决于平均距离。\n每店位于长度为 \\(1/n\\) 的区间中央，最远距离为 \\(1/(2n)\\)，平均距离只有 \\(1/(4n)\\)。最远顾客节省的交通成本，企业可以全部转化为提价。平均每人节省的交通成本却只有涨价金额的一半。\n\n9.2.1 第五家店究竟创造了多少价值？\n取 \\(v=10,\\ t=40,\\ M=100,\\ F=80\\)，此时 \\(n_0=4\\)。\n\n\n\n指标\n4 家店\n5 家店\n变化\n\n\n\n\n价格\n5\n6\n+1\n\n\n人均交通成本\n2.5\n2\n−0.5\n\n\n消费者总剩余\n250\n200\n−50\n\n\n营业利润\n500\n600\n+100\n\n\n开店总成本\n320\n400\n+80\n\n\n企业净利润\n180\n200\n+20\n\n\n社会净福利\n430\n400\n−30\n\n\n\n企业多收的 100 元中，50 元来自交通成本节约，另 50 元来自消费者剩余的转移。社会只节省了 50 元的出行成本，却付出了 80 元的开店成本。因此企业愿意开第五家店，社会希望停在第四家。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>霍特林模型（三）：最优开店数量与产品多样性（Takeaway 1.11–1.12）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-hotelling-optimal-variety.html#社会规划者希望开几家店",
+    "href": "chapters/09-hotelling-optimal-variety.html#社会规划者希望开几家店",
+    "title": "9  霍特林模型（三）：最优开店数量与产品多样性（Takeaway 1.11–1.12）",
+    "section": "9.3 社会规划者希望开几家店？",
+    "text": "9.3 社会规划者希望开几家店？\n讲义对规划者的权限有限定。规划者只能决定店数，定价和选址仍由垄断企业决定。 因此比较的是同一套垄断定价规则下的两种店数选择。\n讲义用 \\(SS(n)\\) 表示尚未扣除开店成本的社会总剩余。把消费者剩余与营业利润相加，再扣一次固定成本，就得到社会净福利 \\(W(n)\\)。\n\\[\nSS(n)=\\pi(n)+CS(n)=\\begin{cases}\\dfrac{3Mv^2}{4t}n,&n&lt;n_0,\\\\[4pt]vM-\\dfrac{tM}{4n},&n\\ge n_0.\\end{cases}\n\\]\n\\[\nW(n)=SS(n)-nF.\n\\]\n对 \\(SS(n)\\) 分段求导，就能读懂讲义第 28 页的图。\n\n\n\n增加店数的收益\n未完全覆盖\n完全覆盖后\n\n\n\n\n企业边际收益 \\(\\pi'(n)\\)\n\\(Mv^2/(2t)\\)\n\\(tM/(2n^2)\\)\n\n\n社会边际收益 \\(SS'(n)\\)\n\\(3Mv^2/(4t)\\)\n\\(tM/(4n^2)\\)\n\n\n社会收益相对于企业收益\n1.5 倍\n0.5 倍\n\n\n\n\n\n\n四家店前社会边际收益高于企业，四家店后企业边际收益是社会的两倍\n\n\n沿用前例，横轴为连续近似下的店数。灰色虚线表示每家店成本 80 元。橙线的两个空心点表示社会边际收益在第 4 家店处的左、右极限。\n在完全覆盖点左侧，多开店让新顾客受益，社会边际收益为 187.5 元。刚越过该点，新增销量消失，社会边际收益降至 62.5 元。成本 80 元介于两者之间，所以社会净福利在第 4 家店处达到最大。企业的边际收益却仍为 125 元，直到第 5 家才降到 80 元。\n这里不能机械地令社会边际收益等于固定成本。 社会总剩余在完全覆盖点连续，但有折角。只要左侧值得继续、右侧不值得继续，折角本身就是最优解。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>霍特林模型（三）：最优开店数量与产品多样性（Takeaway 1.11–1.12）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-hotelling-optimal-variety.html#产品种类究竟太少还是太多",
+    "href": "chapters/09-hotelling-optimal-variety.html#产品种类究竟太少还是太多",
+    "title": "9  霍特林模型（三）：最优开店数量与产品多样性（Takeaway 1.11–1.12）",
+    "section": "9.4 产品种类究竟太少还是太多？",
+    "text": "9.4 产品种类究竟太少还是太多？\n沿用 \\(A=Mv^2/(2t)\\)。在完全覆盖点，社会边际收益从 \\(3A/2\\) 跳到 \\(A/2\\)。由此可以按开店成本分成四种情形。\n\n\n\n\n\n\n\n\n\n每店成本\n企业选择 \\(n^*\\)\n社会选择 \\(n^{SP}\\)\n结果\n\n\n\n\n\\(F&gt;3A/2\\)\n0\n0\n均不进入\n\n\n\\(A&lt;F&lt;3A/2\\)\n0\n\\(t/v\\)\n企业放弃了有社会价值的市场\n\n\n\\(A/2\\le F&lt;A\\)\n\\(\\sqrt{tM/(2F)}\\)\n\\(t/v\\)\n社会希望刚好覆盖，企业继续开店\n\n\n\\(0&lt;F&lt;A/2\\)\n\\(\\sqrt{tM/(2F)}\\)\n\\(\\sqrt{tM/(4F)}\\)\n双方都越过覆盖点，企业开得更多\n\n\n\n表中省略两个无差异边界。\\(F=A\\) 时企业在 0 到 \\(n_0\\) 之间无差异，社会选择 \\(n_0\\)。\\(F=3A/2\\) 时企业不进入，社会在 0 到 \\(n_0\\) 之间无差异。\n只有最后一行的两个最优解都严格处在完全覆盖点右侧。此时 \\(n^*/n^{SP}=\\sqrt{2}\\)，企业提供的品种约多 41.4%。实际店数必须取整数，应分别比较连续解两侧整数和不进入方案的净收益。取整后两者可能选择相同的店数。\nTakeaway 1.12　垄断企业可能不愿进入一个值得服务的市场，也可能在进入后提供过多品种。覆盖前，新增顾客得到的剩余没有全部进入企业利润。覆盖后，企业提高价格得到的部分利润来自原有消费者，社会并未因此获得新的资源。\n依据《IO Notes》第 1.5.2–1.5.3 节，印刷页码 26–28。图表和数值案例为补充推演。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>霍特林模型（三）：最优开店数量与产品多样性（Takeaway 1.11–1.12）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-two-part-tariff-and-bundling.html",
+    "href": "chapters/10-two-part-tariff-and-bundling.html",
+    "title": "10  两部收费与捆绑销售：二级价格歧视与市场效率",
+    "section": "",
+    "text": "10.1 两部收费（Two-Part Tariff）\n对应讲义：第 1.3.2、1.6.1 节。\n两部收费（Two-Part Tariff）和捆绑销售（Bundling）都是垄断企业常用的非线性定价工具，也常用于二级价格歧视：企业通过收费结构或商品组合引导消费者自我选择，而不必直接观察其类型。不过，并非所有采用这两种工具的情形都构成价格歧视。\n为什么两部收费可以实现社会最优，而捆绑销售可能产生无谓损失（Deadweight Loss, DWL）？关键在于定价是否扭曲了消费数量、市场参与或商品配置，而不是价格歧视的类别本身。\n两部收费将总支出拆分为固定费 F（例如会员费）和单位使用费 p：\n\\[\nF+pq.\n\\]",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>两部收费与捆绑销售：二级价格歧视与市场效率</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-two-part-tariff-and-bundling.html#两部收费two-part-tariff",
+    "href": "chapters/10-two-part-tariff-and-bundling.html#两部收费two-part-tariff",
+    "title": "10  两部收费与捆绑销售：二级价格歧视与市场效率",
+    "section": "",
+    "text": "10.1.1 同质消费者：实现社会最优\n假设消费者具有相同的需求曲线，边际成本恒为 \\(c=MC\\)，不存在额外参与成本。记逆需求为 \\(P(q)\\)，消费者的最优购买量由 \\(P(q)=p\\) 决定。\n社会最优数量 \\(q^*\\) 满足 \\(P(q^*)=c\\)。企业可以设定\n\\[\np=c,\\qquad F=CS(c),\n\\]\n其中 \\(CS(c)\\) 是按边际成本定价时、扣除固定费之前的消费者剩余：\n\\[\nCS(c)=\\int_0^{q^*}[P(x)-c]\\,dx.\n\\]\n在准线性效用、消费者无差异时仍选择参与的标准模型下，所有消费者购买社会最优数量，DWL 为零；企业通过固定费获得全部剩余，消费者净剩余为零。\n经济学直觉：固定费负责提取剩余，单位价格负责引导消费数量。 固定费不改变已参与消费者的边际购买决策，因此企业能够同时实现利润最大化与配置效率。\n\n\n10.1.2 异质消费者：为什么可能产生无谓损失？\n假设存在低需求类型 L 和高需求类型 H，企业只能提供一套共同的两部收费方案，且高需求者在相关价格下具有更大的消费量和剩余。\n\n参与扭曲（Participation Distortion）： 固定费过高可能使低需求者退出，原本能够创造正社会剩余的交易不再发生。\n数量扭曲（Quantity Distortion）： 若企业希望同时服务两类消费者，固定费受到低需求者参与约束的限制。企业可能提高单位价格，从消费量更大的高需求者身上取得更多利润。若 \\(p&gt;c\\)，消费者的购买量可能低于社会最优数量。\n\n设两类消费者人数为 \\(n_L,n_H\\)，购买量为 \\(q_L(p),q_H(p)\\)。如果两类都参与且低类型参与约束绑定，则 \\(F=CS_L(p)\\)，利润为\n\\[\n\\Pi(p)=(n_L+n_H)CS_L(p)+(p-c)[n_Lq_L(p)+n_Hq_H(p)].\n\\]\n在需求可微的标准模型中，利用 \\(CS_L'(p)=-q_L(p)\\)，可得\n\\[\n\\left.\\frac{d\\Pi}{dp}\\right|_{p=c}=n_H[q_H(c)-q_L(c)].\n\\]\n若 \\(q_H(c)&gt;q_L(c)\\)，在边际成本处小幅提高单位价格能够增加利润。这个局部结果解释了数量扭曲的动机；它并不意味着所有异质消费者市场的全局最优方案都必须满足 \\(p&gt;c\\)，企业也可能选择排除某类消费者。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>两部收费与捆绑销售：二级价格歧视与市场效率</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-two-part-tariff-and-bundling.html#捆绑销售bundling",
+    "href": "chapters/10-two-part-tariff-and-bundling.html#捆绑销售bundling",
+    "title": "10  两部收费与捆绑销售：二级价格歧视与市场效率",
+    "section": "10.2 捆绑销售（Bundling）",
+    "text": "10.2 捆绑销售（Bundling）\n捆绑销售是将两种或多种商品以组合价格出售，例如软件套装。纯捆绑（Pure Bundling）只出售组合；混合捆绑（Mixed Bundling）同时提供组合和单品。以下讨论纯捆绑。\n假设消费者对两件商品的估值分别为 \\(v_1,v_2\\)，估值可加，单位成本为 \\(c_1,c_2\\)，成本亦可加。每种商品至多消费一件。\n社会最优要求逐件判断是否交易：\n\\[\nv_i\\ge c_i.\n\\]\n而纯捆绑只允许购买全部商品或不购买，消费者的购买条件为\n\\[\nv_1+v_2\\ge P_B,\n\\]\n其中 \\(P_B\\) 为捆绑价格。这两个判断规则不一定一致。\n\n10.2.1 无谓损失的两种来源\n过度配置。 消费者对商品 1 的估值很高，对商品 2 的估值却低于其成本，即 \\(v_2&lt;c_2\\)。如果消费者购买组合，他也获得了社会上本不应配置给他的商品 2，由此损失 \\(c_2-v_2\\)。若额外提供商品 2 的边际成本为零且估值非负，则这一来源的损失不存在。\n消费不足。 消费者对商品 1 的估值高于成本，即 \\(v_1&gt;c_1\\)，但 \\(v_2=0\\) 且 \\(P_B&gt;v_1\\)。他无法单独购买商品 1，只能放弃交易，损失原本可以实现的社会剩余 \\(v_1-c_1\\)。\n\n\n10.2.2 捆绑销售也可以提高效率\n单独垄断定价也可能排除估值高于成本却低于价格的消费者。因此，捆绑销售不一定降低社会福利。\n当不同消费者对两种商品的估值呈负相关时，组合估值的分散程度可能较低。其统计直觉是\n\\[\n\\operatorname{Var}(v_1+v_2)=\\operatorname{Var}(v_1)+\\operatorname{Var}(v_2)+2\\operatorname{Cov}(v_1,v_2).\n\\]\n在单品估值分布给定时，负协方差降低组合估值的方差，使企业有机会通过统一捆绑价格覆盖更多消费者、减少原有垄断定价造成的无谓损失。但负相关本身并不能保证福利提高。\n一个极端例子：所有消费者的组合估值均为 \\(V=v_1+v_2\\)，且每个人对每件商品的估值均不低于相应成本。企业设 \\(P_B=V\\)，在无差异时消费者购买的假设下，所有有效率的交易都可以实现，DWL 为零，企业获得全部剩余。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>两部收费与捆绑销售：二级价格歧视与市场效率</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-two-part-tariff-and-bundling.html#两种定价方式的比较",
+    "href": "chapters/10-two-part-tariff-and-bundling.html#两种定价方式的比较",
+    "title": "10  两部收费与捆绑销售：二级价格歧视与市场效率",
+    "section": "10.3 两种定价方式的比较",
+    "text": "10.3 两种定价方式的比较\n\n\n\n\n\n\n\n\n维度\n两部收费\n纯捆绑销售\n\n\n\n\n定价工具\n固定费与单位使用费\n多件商品的组合价格\n\n\n主要作用维度\n消费数量与市场参与\n商品组合与市场参与\n\n\n效率损失来源\n单位价格偏离边际成本，或部分消费者退出\n商品过度配置，或有效率的单品交易未发生\n\n\n实现零 DWL 的一种充分条件\n同质消费者，单位价格等于边际成本，固定费不阻碍参与\n组合估值相同，且各单品估值均不低于成本，所有人购买组合",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>两部收费与捆绑销售：二级价格歧视与市场效率</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-two-part-tariff-and-bundling.html#核心结论",
+    "href": "chapters/10-two-part-tariff-and-bundling.html#核心结论",
+    "title": "10  两部收费与捆绑销售：二级价格歧视与市场效率",
+    "section": "10.4 核心结论",
+    "text": "10.4 核心结论\n两部收费与捆绑销售都可能提高企业提取消费者剩余的能力，但提取剩余本身不是无谓损失。消费者剩余转化为企业利润只是剩余的重新分配；只有当原本有效率的交易没有发生，或者无效率的交易发生时，社会总剩余才会下降。\n因此，判断二级价格歧视的福利效应，不能只看定价方式，而应比较企业最优定价下的实际配置与社会最优配置。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>两部收费与捆绑销售：二级价格歧视与市场效率</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-tying-bundling-bulk-pricing.html",
+    "href": "chapters/11-tying-bundling-bulk-pricing.html",
+    "title": "11  搭售、捆绑销售与批量定价（Tying、Bundling 与 Bulk Pricing）",
+    "section": "",
+    "text": "11.1 搭售如何让使用量透露消费者类型？\n对应讲义：第 1.4.2、1.6.1–1.6.2 节。\n买打印机时，以下三种安排有什么区别？\n三种安排可以同时出现。判断时，先看消费者的选择受到什么限制，再看企业如何定价。\n讲义第 1.6.2 节的 Example 1.12 假设只有一种打印机。企业用户打印更多，对机器的估值也更高。墨水的生产成本为零，若各种墨盒都兼容，用户可以从竞争市场免费取得墨水。厂商只卖机器时，难以向两类用户收取不同的机器价格。\n如果机器只兼容指定墨盒，厂商便可以把总收费与打印需求联系起来。讲义给出两种方案。\n机器完全一样，多付的 100 美元换来额外 27 盒墨水。若家庭用户对这些额外墨水的总估值低于 100 美元，企业用户的估值高于 100 美元，并且双方都愿意参与，两类人就会自行分开。\n为什么这个例子看起来也像捆绑销售？ 指定墨盒的兼容性限制体现搭售，每档列明机器和墨盒数量又构成固定组合。若用户先买机器，以后按需购买指定墨盒，搭售仍然存在，墨盒总量却可以事先不确定。讲义用这一点区分典型的搭售与固定组合。互补性本身不足以判定搭售，关键还在于厂商是否附加购买或使用条件。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>搭售、捆绑销售与批量定价（Tying、Bundling 与 Bulk Pricing）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-tying-bundling-bulk-pricing.html#搭售如何让使用量透露消费者类型",
+    "href": "chapters/11-tying-bundling-bulk-pricing.html#搭售如何让使用量透露消费者类型",
+    "title": "11  搭售、捆绑销售与批量定价（Tying、Bundling 与 Bulk Pricing）",
+    "section": "",
+    "text": "方案\n打印机\n每年墨盒配额\n总价\n\n\n\n\n家庭版\n1 台\n3 盒\n100 美元\n\n\n企业版\n1 台\n30 盒\n200 美元",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>搭售、捆绑销售与批量定价（Tying、Bundling 与 Bulk Pricing）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-tying-bundling-bulk-pricing.html#捆绑销售为什么能让企业多赚-2-元",
+    "href": "chapters/11-tying-bundling-bulk-pricing.html#捆绑销售为什么能让企业多赚-2-元",
+    "title": "11  搭售、捆绑销售与批量定价（Tying、Bundling 与 Bulk Pricing）",
+    "section": "11.2 捆绑销售为什么能让企业多赚 2 元？",
+    "text": "11.2 捆绑销售为什么能让企业多赚 2 元？\n讲义第 1.6.1 节的 Example 1.11 中，两位消费者对每首歌的估值互不依赖。沿用例题的零边际成本设定，并假设价格等于支付意愿时消费者愿意购买。\n\n\n\n消费者\n歌曲 1\n歌曲 2\n两首合计\n\n\n\n\nTom\n8\n7\n15\n\n\nBob\n7\n8\n15\n\n\n\n分开卖。 每首定价 8 元只能卖一份，收入为 8 元。定价 7 元能卖两份，收入为 14 元。因此两首各卖 7 元，总利润为 28 元。\n打包卖。 Tom 对第一首多愿付 1 元，Bob 对第二首多愿付 1 元。加总后，两人都恰好愿付 15 元。定价 15 元能卖出两套，总利润为 30 元。\n\n\n\n销售方式\n企业利润\n消费者总剩余\n社会总剩余\n\n\n\n\n分开卖\n28\n2\n30\n\n\n打包卖\n30\n0\n30\n\n\n\n两人听到的歌完全相同，企业多赚的 2 元全部来自原有消费者剩余，无谓损失为零。这里起作用的是两首歌的估值差异恰好抵消。如果同一个人对两首歌都估值较高，加总后未必能消除差异。\n只卖组合称为纯捆绑，同时提供单品和组合称为混合捆绑。纯捆绑可能让只想买一首歌的人退出。若提供额外选项没有成本，混合捆绑可以把组合价定得足够高，保留单卖的结果，所以最优利润至少与单卖一样高。这一利润结论不能直接推及社会福利。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>搭售、捆绑销售与批量定价（Tying、Bundling 与 Bulk Pricing）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-tying-bundling-bulk-pricing.html#批量定价为什么会影响消费数量",
+    "href": "chapters/11-tying-bundling-bulk-pricing.html#批量定价为什么会影响消费数量",
+    "title": "11  搭售、捆绑销售与批量定价（Tying、Bundling 与 Bulk Pricing）",
+    "section": "11.3 批量定价为什么会影响消费数量？",
+    "text": "11.3 批量定价为什么会影响消费数量？\n讲义第 1.4.2 节把纵向差异化模型中的质量 \\(q\\) 改读为同一种商品的数量。消费者在不同数量与总价之间选择。\n\n\n\n数量\n总价\n平均单价\n\n\n\n\n1 件\n10 元\n10 元\n\n\n2 件\n15 元\n7.5 元\n\n\n\n已经打算买一件的人，应当把第二件的价值与增量支出 5 元比较。若类型为 \\(\\theta\\) 的消费者购买 \\(q\\) 件的总价值为 \\(\\theta u(q)\\)，选择两件优于或等于一件的条件是\n\\[\n\\theta[u(2)-u(1)]\\ge 15-10=5.\n\\]\n还需检查购买是否优于不买。若允许无成本合购或转售，两位各需要一件的人可以平分大包，每人只付 7.5 元，原来的筛选机制就会失效。\n在两类型最优菜单中，高类型可以改买小包，企业必须给他留下信息租金\n\\[\nR_H=(\\theta_H-\\theta_L)u(q_L).\n\\]\n小包越大，高类型降档越划算。企业可能因此缩小小包，甚至放弃低需求市场。若低类型还有支付意愿超过边际成本的单位没有买到，就出现无谓损失。仅凭平均单价下降，无法判断数量是否低于社会最优。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>搭售、捆绑销售与批量定价（Tying、Bundling 与 Bulk Pricing）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-tying-bundling-bulk-pricing.html#tyingbundling-与-bulk-pricing-属于二级还是三级价格歧视",
+    "href": "chapters/11-tying-bundling-bulk-pricing.html#tyingbundling-与-bulk-pricing-属于二级还是三级价格歧视",
+    "title": "11  搭售、捆绑销售与批量定价（Tying、Bundling 与 Bulk Pricing）",
+    "section": "11.4 Tying、Bundling 与 Bulk Pricing 属于二级还是三级价格歧视？",
+    "text": "11.4 Tying、Bundling 与 Bulk Pricing 属于二级还是三级价格歧视？\n判断时先问一个问题：换一位消费者来买完全相同的方案，他能拿到同样的报价吗？\n如果所有人面对同一份菜单，企业利用不同类型对数量、质量或组合的偏好差异，让他们自行选出不同方案，这是二级价格歧视的典型机制。如果企业能核验群体身份，并据此对同一方案收取不同价格，且价差不能由成本差异解释，就属于三级价格歧视。仅凭套餐总价不同，还无法断定存在价格歧视。\n\n\n\n\n\n\n\n\n销售策略\n讲义中的分类与理由\n怎样引入三级价格歧视？\n\n\n\n\n搭售（Tying）\n例 1.12 用墨盒需求筛选用户。两档都向所有人开放，体现二级价格歧视\n核验家庭或企业身份，对完全相同的打印机和墨盒方案分别报价\n\n\n捆绑销售（Bundling）\n例 1.11 只有一个统一包价，没有通过菜单区分两人。若同时卖单曲和组合并借此筛选类型，则可实施二级价格歧视\n核验学生身份，对同一个歌曲包收取学生价和普通价\n\n\n批量定价（Bulk Pricing）\n第 1.4.2 节以数量套餐筛选需求强度，属于二级价格歧视\n根据可核验的群体身份，对相同数量的同款商品收取不同价格\n\n\n\n\n11.4.1 为什么讲义说搭售可以实现三级价格歧视？\n看例 1.12 中的 100 美元和 200 美元。谁决定消费者付哪一个价格？ 如果家庭用户和企业用户都能选任一套餐，厂商就必须让企业用户觉得多拿 27 盒墨水值得多付 100 美元，同时让家庭用户觉得不值得。这正是激励相容约束（IC）在起作用。\n假如厂商能直接核验身份，就可以对同一台打印机向家庭用户收 100 美元、向企业用户收 200 美元，并免费供应墨水。只要两类用户都愿意购买，且不能冒用身份或转售，厂商就能直接分组收费。\n讲义第 30 页强调的是收费结果。在墨水成本为零、两类用户按预期选择时，搭售也能让厂商从两组人身上分别收到 100 和 200 美元。但两种方式的可选方案不同。若企业用户觉得额外墨水只值 60 美元，就会改选便宜套餐。可见，自我筛选未必能复制直接分组定价的最优结果。\n\n\n11.4.2 为什么歌曲捆绑又不同？\n例 1.11 中，Tom 和 Bob 都付 15 元。按各自估值拆分，Tom 的账单可以写成 8 加 7，Bob 的可以写成 7 加 8。这样算出的收入与逐人逐曲差别收费相同，但商家实际只报了一个总价。两人买了同样的组合，也付了同样的钱。 这个例子靠估值差异相互抵消来提取剩余，无须让两人选择不同套餐。\n\n\n11.4.3 两种机制能同时出现吗？\n可以。假设打印机厂商先核验学生身份，给学生和普通用户不同的价目表，再让每组用户在小墨盒套餐和大墨盒套餐之间自由选择。若同一套餐有学生优惠，组间按身份定价体现三级价格歧视。若每组内部又利用数量折扣筛选需求，组内按用量自选体现二级价格歧视。搭售可以承载这两层安排，讲义的打印机例子只展示了后一层。\n福利判断。 比较交易前后谁购买、买了什么、买了多少，再与社会最优对照。歌曲例子只改变剩余分配。数量套餐可能压低小包数量。若搭售提高了耗材的使用价格，还可能让用户放弃价值高于成本的打印需求。三种形式都不能单独决定效率。\n延伸阅读见两部收费与捆绑销售。两部收费规定固定费和单位使用费，搭售规定购买或使用条件，两者也可以同时存在。\n依据《IO Notes》第 1.4.2 节及第 1.6.1–1.6.2 节，印刷页码 22–23、29–30。开头的墨盒报价为补充示例。",
+    "crumbs": [
+      "垄断企业行为（Monopoly Behaviors）",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>搭售、捆绑销售与批量定价（Tying、Bundling 与 Bulk Pricing）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-cournot-duopoly-strategic-substitutes.html",
+    "href": "chapters/12-cournot-duopoly-strategic-substitutes.html",
+    "title": "12  古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补",
+    "section": "",
+    "text": "12.1 对手减产，为什么我愿意扩产？\n对应讲义：第 2.1.5 节。\n假设两家企业销售同一种产品。对手每件产品的成本上涨 3 元，我的成本没有变化，为什么我会愿意多生产一件？如果我能接手对手的全部订单，为什么还会留给它一部分市场？\n这两个问题都可以从企业的同一个决策入手。多卖一件能赚多少钱，又会让原来卖出的每一件少赚多少钱？\n两家企业同时选择产量，市场逆需求为 \\(P=A-B(q_1+q_2)\\)，其中 \\(B&gt;0\\)。两家的边际成本恒定，满足 \\(c_1\\le c_2&lt;A\\)，没有固定成本和产能限制。先从企业 1 的角度看，给定对手的产量 \\(q_2\\)，它面对的剩余逆需求是\n\\[\nP=(A-Bq_2)-Bq_1.\n\\]\n假设 \\(P=100-q_1-q_2\\)，企业 1 的边际成本为 10。对手生产 10 件时，企业 1 生产 40 件，市场价格为 50，利润为 1,600。此时多生产一件划算吗？\n以第二行为例，多生产一件会让价格从 52 降到 51。新卖出的这一件能赚 41 元，原来的 40 件各少赚 1 元，合计净赚 1 元。对手少生产两件，抬高了我能卖出的价格，但我扩产给原有销量造成的降价损失仍是 40 元。 所以，同样是第 41 件，现在值得生产了。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-cournot-duopoly-strategic-substitutes.html#对手减产为什么我愿意扩产",
+    "href": "chapters/12-cournot-duopoly-strategic-substitutes.html#对手减产为什么我愿意扩产",
+    "title": "12  古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补",
+    "section": "",
+    "text": "对手产量\n我生产 40 件的利润\n我生产 41 件的利润\n多生产一件的净收益\n\n\n\n\n10 件\n1,600\n1,599\n−1\n\n\n8 件\n1,680\n1,681\n+1",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-cournot-duopoly-strategic-substitutes.html#战略替代性如何体现在最优反应中",
+    "href": "chapters/12-cournot-duopoly-strategic-substitutes.html#战略替代性如何体现在最优反应中",
+    "title": "12  古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补",
+    "section": "12.2 战略替代性如何体现在最优反应中？",
+    "text": "12.2 战略替代性如何体现在最优反应中？\n企业 1 的利润和边际收益分别为\n\\[\n\\pi_1=[A-B(q_1+q_2)-c_1]q_1,\n\\]\n\\[\nMR_1=A-Bq_2-2Bq_1.\n\\]\n对手增产会降低我的边际收益。令边际收益等于边际成本，并考虑产量不能为负，得到两条最优反应函数。\n\\[\nBR_1(q_2)=\\max\\left\\{0,\\frac{A-c_1}{2B}-\\frac{q_2}{2}\\right\\},\n\\]\n\\[\nBR_2(q_1)=\\max\\left\\{0,\\frac{A-c_2}{2B}-\\frac{q_1}{2}\\right\\}.\n\\]\n只要我的最优产量为正，对手每多生产两件，我的最优产量就减少一件。这种最优反应随对方行动水平上升而下降的关系，称为战略替代性（strategic substitutes）。\n这里要分清两个问题。对手的产量改变时，我沿自己的最优反应曲线移动。对手的成本上升时，它的反应曲线向内移动，我的反应曲线保持不变。两条曲线的新交点才是新的均衡。两家同时决策，推理时无需假设谁先行动。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-cournot-duopoly-strategic-substitutes.html#对手的成本上涨-3-元谁会增产多少",
+    "href": "chapters/12-cournot-duopoly-strategic-substitutes.html#对手的成本上涨-3-元谁会增产多少",
+    "title": "12  古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补",
+    "section": "12.3 对手的成本上涨 3 元，谁会增产多少？",
+    "text": "12.3 对手的成本上涨 3 元，谁会增产多少？\n当两家都生产时，联立两条最优反应函数可得\n\\[\nq_1^*=\\frac{A-2c_1+c_2}{3B},\\qquad q_2^*=\\frac{A-2c_2+c_1}{3B}.\n\\]\n\\[\nQ^*=\\frac{2A-c_1-c_2}{3B},\\qquad P^*=\\frac{A+c_1+c_2}{3}.\n\\]\n沿用前面的例子，固定 \\(c_1=10\\)，让 \\(c_2\\) 从 40 上升到 43。\n\n\n\n企业 2 的边际成本\n企业 1 产量\n企业 2 产量\n总产量\n价格\n\n\n\n\n40\n40\n10\n50\n50\n\n\n43\n41\n8\n49\n51\n\n\n变化\n+1\n−2\n−1\n+1\n\n\n\n这就是开头两行利润计算中，对手产量从 10 变成 8 的原因。企业 2 的成本上升，企业 1 只补上了它减产的一半，市场总产量因此下降，价格上升。\n讲义 Takeaway 2.3 的前三点可以直接从均衡式读出。在两家都生产的范围内，任一家成本上升，自己的产量减少，对手的产量增加，总产量下降，价格上升。两家产量之差为\n\\[\nq_1^*-q_2^*=\\frac{c_2-c_1}{B}.\n\\]\n因此，成本较低的企业占有更大的市场份额。注意反应函数的斜率是 \\(-1/2\\)，而对手成本对我均衡产量的影响是 \\(1/(3B)\\)。前者问对手多生产一件会怎样，后者问对手成本多一元会怎样。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-cournot-duopoly-strategic-substitutes.html#低成本企业为什么没有包揽全部生产",
+    "href": "chapters/12-cournot-duopoly-strategic-substitutes.html#低成本企业为什么没有包揽全部生产",
+    "title": "12  古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补",
+    "section": "12.4 低成本企业为什么没有包揽全部生产？",
+    "text": "12.4 低成本企业为什么没有包揽全部生产？\n回到 \\(c_2=40\\) 的情形。市场价格为 50，高成本企业每件仍赚 10 元，生产 10 件可以获得 100 元利润。\n从社会角度，维持总产量 50 件，把这 10 件交给企业 1，生产成本会从 \\(40\\times10+10\\times40=800\\) 降到 \\(50\\times10=500\\)。同样的产量可以节约 300 元，这就是生产无效率。\n但企业 1 只能决定自己的产量。若它单方面从 40 件增产到 50 件，对手仍生产 10 件，市场总产量就会达到 60 件，价格跌到 40。企业 1 的利润从 1,600 降至 \\(50\\times(40-10)=1{,}500\\)。\n把对手的 10 件转给自己生产，与自己单方面多生产 10 件，后果完全不同。 这解释了为什么社会可以节约生产成本，而企业 1 却没有单方面扩产的激励。\n此外，价格 50 仍高于最低边际成本 10。若由企业 1 生产，社会有效产量为 90 件。即使解决了谁来生产的问题，生产多少仍然影响福利，这属于配置效率问题。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-cournot-duopoly-strategic-substitutes.html#高成本企业何时停产",
+    "href": "chapters/12-cournot-duopoly-strategic-substitutes.html#高成本企业何时停产",
+    "title": "12  古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补",
+    "section": "12.5 高成本企业何时停产？",
+    "text": "12.5 高成本企业何时停产？\n若企业 1 独占市场，它会选择\n\\[\nq_1^M=\\frac{A-c_1}{2B},\\qquad P_1^M=\\frac{A+c_1}{2}.\n\\]\n在这个产量下，企业 2 从零开始生产的边际收益恰好是 \\(P_1^M\\)。如果连第一小单位的边际收益都无法超过成本，继续增产只会更不划算。因此\n\\[\nq_2^*&gt;0\\quad\\Longleftrightarrow\\quad c_2&lt;P_1^M.\n\\]\n例子中的门槛是 55。当 \\(c_2\\ge55\\) 时，企业 2 停产，企业 1 生产 45 件，价格为 55。此后企业 2 的成本即使继续上升，市场价格和产量也不再变化。这是 Takeaway 2.3 后两点所强调的共存条件与停产边界。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-cournot-duopoly-strategic-substitutes.html#换成价格竞争为什么会出现战略互补",
+    "href": "chapters/12-cournot-duopoly-strategic-substitutes.html#换成价格竞争为什么会出现战略互补",
+    "title": "12  古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补",
+    "section": "12.6 换成价格竞争，为什么会出现战略互补？",
+    "text": "12.6 换成价格竞争，为什么会出现战略互补？\n假设两家企业出售差异化的替代品，同时定价。企业 1 面对的需求为 \\(q_1=a-bp_1+dp_2\\)，其中 \\(b&gt;d&gt;0\\)。最大化 \\((p_1-c_1)q_1\\)，可得内点最优价格\n\\[\nBR_1(p_2)=\\frac{a+dp_2+bc_1}{2b},\\qquad BR_1'(p_2)=\\frac{d}{2b}&gt;0.\n\\]\n对手涨价后，部分顾客转向我。在这个线性需求模型中，我每涨一元损失的销量仍为 \\(b\\)，但能享受更高售价的顾客更多了，因此我也愿意提高价格。这叫战略互补性（strategic complements）。\n\n\n\n模型\n对手的行动\n对我的边际激励\n我的最优反应\n\n\n\n\n同质品古诺竞争\n增产\n扩产的收益降低\n减产，战略替代\n\n\n上述差异化伯特兰竞争\n涨价\n提价的收益提高\n涨价，战略互补\n\n\n\n更一般地，若策略是一维连续变量，最优解在内部且自身利润二阶导数严格为负，对一阶条件做隐函数求导可得\n\\[\nBR_i'(s_j)=-\\frac{\\partial^2\\pi_i/\\partial s_i\\partial s_j}{\\partial^2\\pi_i/\\partial s_i^2}.\n\\]\n此时看交叉偏导的符号即可判断最优反应的方向。古诺例子中它为 \\(-B\\)，伯特兰例子中它为 \\(d\\)。\n产品替代性看消费者如何转移购买，战略替代性看企业如何调整决策。 在伯特兰例子里，消费者把两种产品当作替代品，两家企业的定价策略却相互补充。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-cournot-duopoly-strategic-substitutes.html#讲义思考题高成本企业的成本上升行业总利润会下降吗",
+    "href": "chapters/12-cournot-duopoly-strategic-substitutes.html#讲义思考题高成本企业的成本上升行业总利润会下降吗",
+    "title": "12  古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补",
+    "section": "12.7 讲义思考题：高成本企业的成本上升，行业总利润会下降吗？",
+    "text": "12.7 讲义思考题：高成本企业的成本上升，行业总利润会下降吗？\n两家都生产时，由一阶条件 \\(P^*-c_i=Bq_i^*\\) 可得 \\(\\pi_i^*=B(q_i^*)^2\\)。因此行业总利润的变化率为\n\\[\n\\frac{d(\\pi_1^*+\\pi_2^*)}{dc_2}=\\frac{2}{3}(q_1^*-2q_2^*)=\\frac{2(5c_2-A-4c_1)}{9B}.\n\\]\n当两家规模接近时，企业 2 的利润损失更大，行业利润下降。当企业 1 的产量超过企业 2 的两倍时，企业 1 从涨价和扩产中获得的利润足以抵消企业 2 的损失。\n在本例中，转折点为 \\(c_2=(100+4\\times10)/5=28\\)。\n\n\n\n企业 2 的边际成本\n企业 1 利润\n企业 2 利润\n行业总利润\n\n\n\n\n10\n900\n900\n1,800\n\n\n28\n1,296\n324\n1,620\n\n\n40\n1,600\n100\n1,700\n\n\n43\n1,681\n64\n1,745\n\n\n55 及以上\n2,025\n0\n2,025\n\n\n\n所以行业利润先降后升，随后维持在垄断利润水平。回看开头的成本冲击，行业利润增加了 45 元，消费者却要多付一元才能买到一件商品。行业利润的增加本身不能说明社会福利改善。\n\n依据《IO Notes》第 2.1.5 节 Duopoly with heterogeneous costs、Takeaway 2.3 及第 38 页思考题整理。第 6 节用差异化价格竞争作对照。\n延伸阅读：古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/13-cournot-heterogeneous-costs-hhi.html",
+    "href": "chapters/13-cournot-heterogeneous-costs-hhi.html",
+    "title": "13  古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）",
+    "section": "",
+    "text": "13.1 从双寡头到 N 家企业\n对应讲义：第 2.1.6 节。\n一个市场有五家企业，为什么均衡时可能只有三家生产？如果三家的市场份额分别为 60%、30% 和 10%，为什么计算行业平均加成率时，要把这三个份额分别平方再相加？\n把两道题放在一起看，关键是每家在产企业的一阶条件 \\(p-c_i=Bq_i\\)。它先告诉我们哪些企业愿意生产，再把一家企业的加成率和它的市场份额联系起来。算行业平均加成率时，市场份额还要作为权重再用一次，平方就这样出现了。\n沿用古诺双寡头模型的设定，把企业数量推广到 \\(N\\) 家。各家同时选择同质产品的产量，市场总产量决定价格。\n\\[\nQ=\\sum_{j=1}^{N}q_j,\\qquad p=A-BQ,\\quad B&gt;0.\n\\]\n假设没有固定成本和产能限制，各企业的边际成本恒定，按从低到高排列为 \\(c_1&lt;c_2&lt;\\cdots&lt;c_N&lt;A\\)。\n记其他企业的总产量为 \\(Q_{-i}\\)。企业 \\(i\\) 把它视为给定，求解\n\\[\n\\max_{q_i\\ge 0}\\ \\pi_i=[A-B(Q_{-i}+q_i)-c_i]q_i.\n\\]",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/13-cournot-heterogeneous-costs-hhi.html#从双寡头到-n-家企业",
+    "href": "chapters/13-cournot-heterogeneous-costs-hhi.html#从双寡头到-n-家企业",
+    "title": "13  古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）",
+    "section": "",
+    "text": "13.1.1 求导时，哪些量保持不变？\n企业 \\(i\\) 把其他企业的产量看作常数。它自己增产时，市场总产量仍会增加，价格随之下降。\n\\[\n\\frac{\\partial Q}{\\partial q_i}=1,\\qquad \\frac{\\partial p}{\\partial q_i}=-B.\n\\]\n利润为 \\(\\pi_i=pq_i-c_iq_i\\)。销售收入 \\(pq_i\\) 的两个因子都会变化，所以要用乘积法则。\n\\[\n\\begin{aligned}\\frac{\\partial\\pi_i}{\\partial q_i}&=p\\frac{\\partial q_i}{\\partial q_i}+q_i\\frac{\\partial p}{\\partial q_i}-c_i\\\\&=p-Bq_i-c_i.\\end{aligned}\n\\]\n对产量为正的企业，令导数为零，得到\n\\[\n\\boxed{\\underbrace{p-c_i}_{\\text{新增销售的边际净收益}}=\\underbrace{Bq_i}_{\\text{原有销量的边际降价损失}}}.\n\\]\n为什么右边是 \\(Bq_i\\)，而不是 \\(BQ\\)？假设企业甲卖出 90 件，乙卖出 10 件。若市场价格下降 1 元，甲原有销量的收入会减少 90 元，乙只会减少 10 元。甲决定是否增产时，只承担自己损失的 90 元。企业卖得越多，扩产压低价格时，受影响的自家产品就越多。\n\n\n13.1.2 如何把零产量也包括进来？\n利润对自身产量的二阶导数为 \\(-2B&lt;0\\)，所以利润严格凹。若从零开始增产的边际利润已经非正，最优选择就是零产量。合并两种情形，均衡时有\n\\[\n\\boxed{q_i^*=\\max\\left\\{0,\\frac{p^*-c_i}{B}\\right\\}}.\n\\]\n这里的 \\(p^*\\) 由所有企业的产量共同决定。求导时若把价格也当成常数，就会漏掉 \\(Bq_i\\) 这一项。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/13-cournot-heterogeneous-costs-hhi.html#哪些企业会停产",
+    "href": "chapters/13-cournot-heterogeneous-costs-hhi.html#哪些企业会停产",
+    "title": "13  古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）",
+    "section": "13.2 哪些企业会停产？",
+    "text": "13.2 哪些企业会停产？\n假设只有成本最低的前 \\(n\\) 家企业生产，记相应的候选均衡价格为 \\(p_n\\)。将各家产量相加，再代入逆需求。\n\\[\nQ_n=\\sum_{i=1}^{n}\\frac{p_n-c_i}{B}=\\frac{np_n-\\sum_{i=1}^{n}c_i}{B}.\n\\]\n\\[\np_n=A-BQ_n=A-np_n+\\sum_{i=1}^{n}c_i.\n\\]\n于是得到一个方便计算的价格公式。\n\\[\n\\boxed{p_n=\\frac{A+\\sum_{i=1}^{n}c_i}{n+1}}.\n\\]\n从最低成本企业独占市场时的价格 \\(p_1=(A+c_1)/2\\) 开始，依次考察下一家企业。\n\n若 \\(c_{n+1}&lt;p_n\\)，下一家企业从零产量开始增产有利可图。把它纳入后，重新计算价格。\n若 \\(c_{n+1}\\ge p_n\\)，下一家企业的最优产量为零，其余企业成本更高，也都不会生产。\n\n为什么加入新企业后，它仍然能盈利？新价格是原价格与新企业成本的加权平均。\n\\[\np_{n+1}=\\frac{(n+1)p_n+c_{n+1}}{n+2}.\n\\]\n若 \\(c_{n+1}&lt;p_n\\)，就有 \\(c_{n+1}&lt;p_{n+1}&lt;p_n\\)。因此新价格虽然下降，仍高于所有已纳入企业的边际成本。这个过程只是求同时决策均衡的计算方法，企业没有先后行动的顺序。\n\n13.2.1 例题：五家企业，三家生产\n设 \\(p=100-Q\\)，五家企业的边际成本依次为 20、35、45、50、70。\n\n\n\n暂时纳入的企业\n候选价格\n下一家企业的决策\n\n\n\n\n企业 1\n60\n35 低于 60，纳入企业 2\n\n\n企业 1、2\n51.67\n45 低于 51.67，纳入企业 3\n\n\n企业 1、2、3\n50\n企业 4 的成本恰好为 50，停止计算\n\n\n\n为什么成本等于价格也要停产？如果企业 4 在其他企业合计生产 50 单位时再生产 \\(x&gt;0\\)，市场价格就会降到 \\(50-x\\)，它的利润为 \\((50-x-50)x=-x^2&lt;0\\)。\n所以均衡价格为 50，总产量为 50。利用 \\(q_i=(p-c_i)/B\\) 可以算出下表。\n\n\n\n企业\n边际成本\n产量\n市场份额\n加成率\n\n\n\n\n1\n20\n30\n60%\n60%\n\n\n2\n35\n15\n30%\n30%\n\n\n3\n45\n5\n10%\n10%\n\n\n4、5\n50、70\n各为 0\n各为 0\n无销售",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/13-cournot-heterogeneous-costs-hhi.html#一家企业的成本变化会影响谁",
+    "href": "chapters/13-cournot-heterogeneous-costs-hhi.html#一家企业的成本变化会影响谁",
+    "title": "13  古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）",
+    "section": "13.3 一家企业的成本变化会影响谁？",
+    "text": "13.3 一家企业的成本变化会影响谁？\n讲义将 Takeaway 2.3 推广到多家企业。只要正产量企业的集合不变，某家在产企业 \\(i\\) 的边际成本每上升 1 元，价格公式和产量公式就给出以下变化。\n\n\n\n变量\n变化量\n\n\n\n\n市场价格\n\\(+1/(n+1)\\)\n\n\n企业 \\(i\\) 的产量\n\\(-n/[B(n+1)]\\)\n\n\n每家其他在产企业的产量\n\\(+1/[B(n+1)]\\)\n\n\n市场总产量\n\\(-1/[B(n+1)]\\)\n\n\n\n竞争对手会补上一部分产量，但补不完。因此市场总产量下降，价格上升。已停产企业的成本若变化后仍高于均衡价格，就不会影响均衡。若有企业开始生产或停产，则需重新确定 \\(n\\)。\n低成本企业份额更大，仍可能存在生产无效率。 例题中，若保持总产量不变，把企业 3 的一单位产量转给企业 1，生产成本就能节省 \\(45-20=25\\) 元。在没有产能限制、边际成本恒定的模型里，同一总产量由最低成本企业生产最节约资源。模型的古诺均衡中，各企业独立追求利润，高成本企业只要还有利可图就会生产。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/13-cournot-heterogeneous-costs-hhi.html#从一阶条件到企业的勒纳公式式-2.9",
+    "href": "chapters/13-cournot-heterogeneous-costs-hhi.html#从一阶条件到企业的勒纳公式式-2.9",
+    "title": "13  古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）",
+    "section": "13.4 从一阶条件到企业的勒纳公式（式 2.9）",
+    "text": "13.4 从一阶条件到企业的勒纳公式（式 2.9）\n例题里，企业 1 的市场份额和加成率都是 60%。它们一定相等吗？先看二者各自的分母。市场份额 \\(s_i=q_i/Q\\) 以总销量为分母，勒纳指数 \\(L_i=(p-c_i)/p\\) 以售价为分母。以下省略均衡值的星号，只讨论正在生产的 \\(n\\) 家企业。\n\n13.4.1 为什么要同时乘除总产量？\n把一阶条件两边除以售价，得到 \\(L_i=Bq_i/p\\)。为了把单家企业的产量写成市场份额，乘上等于 1 的 \\(Q/Q\\)。\n\\[\n\\begin{aligned}L_i&=\\frac{Bq_i}{p}\\cdot\\frac{Q}{Q}\\\\&=\\underbrace{\\frac{q_i}{Q}}_{\\text{企业份额}}\\cdot\\underbrace{\\frac{BQ}{p}}_{\\text{所有企业相同}}.\\end{aligned}\n\\]\n\n\n13.4.2 为什么剩下的那一项是弹性的倒数？\n逆需求的斜率是 \\(dp/dQ=-B\\)，需求价格弹性用的却是需求对价格的导数 \\(dQ/dp\\)。先把逆需求改写成需求函数。\n\\[\nQ=\\frac{A-p}{B}\\quad\\Longrightarrow\\quad\\frac{dQ}{dp}=-\\frac{1}{B}.\n\\]\n代入弹性定义，再取绝对值和倒数。\n\\[\n\\epsilon(p)=\\frac{dQ}{dp}\\frac{p}{Q}=-\\frac{p}{BQ}.\n\\]\n\\[\n|\\epsilon(p)|=\\frac{p}{BQ}\\quad\\Longrightarrow\\quad\\frac{1}{|\\epsilon(p)|}=\\frac{BQ}{p}.\n\\]\n把两项放回原式，就得到讲义的式（2.9）。\n\\[\n\\boxed{L_i=\\frac{p-c_i}{p}=\\frac{s_i}{|\\epsilon(p)|}}.\n\\]\n份额决定企业要承担多少降价损失，市场需求弹性决定扩产会让价格下降多少。 例如，某家企业把自身产量提高 1%，其他企业不动。若它占市场的 60%，市场总产量就提高 0.6%。若该点需求弹性绝对值为 2，价格约下降 0.3%。同样的增产比例下，份额越小或市场需求越有弹性，价格降幅就越小。\n回到例题，\\(p=Q=50\\) 且 \\(B=1\\)，所以 \\(|\\epsilon|=1\\)。这才是企业 1 的加成率恰好等于份额的原因。换到需求弹性绝对值为 2 的市场，同样占 60% 份额的企业，加成率为 \\(0.6/2=30\\%\\)。\n\n\n13.4.3 垄断、古诺寡头与完全竞争\n\n\n\n市场结构\n单家企业的份额\n勒纳指数\n\n\n\n\n垄断\n1\n\\(1/\\lvert\\epsilon\\rvert\\)\n\n\n对称双寡头\n1/2\n\\(1/(2\\lvert\\epsilon\\rvert)\\)\n\n\n对称的 \\(n\\) 家企业\n\\(1/n\\)\n\\(1/(n\\lvert\\epsilon\\rvert)\\)\n\n\n非对称古诺寡头\n\\(s_i\\)\n\\(s_i/\\lvert\\epsilon\\rvert\\)\n\n\n\n各行的弹性都在各自的均衡点计算。若企业份额趋近于零，且需求弹性绝对值保持在某个正数以上，勒纳指数就趋近于零，价格与边际成本之间的相对差距也趋近于零。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/13-cournot-heterogeneous-costs-hhi.html#行业平均加成率为什么出现份额的平方",
+    "href": "chapters/13-cournot-heterogeneous-costs-hhi.html#行业平均加成率为什么出现份额的平方",
+    "title": "13  古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）",
+    "section": "13.5 行业平均加成率为什么出现份额的平方？",
+    "text": "13.5 行业平均加成率为什么出现份额的平方？\n随机抽一家在产企业，三家企业被抽到的概率各为三分之一。随机抽一件已售商品，它来自企业 1 的概率却是 60%。讲义要算的是后一种平均值。因为产品同价，每家企业的销量份额也等于其销售收入份额。\n\n13.5.1 第一步，按销量份额加权（式 2.10）\n把式（2.9）两边都乘以 \\(s_i\\)，得到 \\(s_iL_i=s_i^2/|\\epsilon(p)|\\)。再对所有在产企业求和。市场需求弹性对各家相同，可以提到求和符号外面。\n\\[\n\\sum_{i=1}^{n}s_i\\frac{p-c_i}{p}=\\sum_{i=1}^{n}\\frac{s_i^2}{|\\epsilon(p)|}=\\frac{\\sum_{i=1}^{n}s_i^2}{|\\epsilon(p)|}.\n\\]\n第一个份额来自加权平均，第二个份额来自企业自身的勒纳公式。 例题中，企业 1 的加成率为 60%，它又占了 60% 的销量，因此它对行业平均加成率的贡献是 36 个百分点。\n\n\n13.5.2 第二步，化简左边（式 2.11）\n记份额加权的平均边际成本为 \\(\\bar c=\\sum_i s_i c_i\\)。由于所有企业以同一价格销售，可以把分母 \\(p\\) 提出来，再用 \\(\\sum_i s_i=1\\) 化简。\n\\[\n\\begin{aligned}\\sum_i s_i\\frac{p-c_i}{p}&=\\frac{1}{p}\\sum_i(s_ip-s_ic_i)\\\\&=\\frac{p\\sum_i s_i-\\sum_i s_ic_i}{p}\\\\&=\\frac{p-\\bar c}{p}.\\end{aligned}\n\\]\n把这个结果代回式（2.10），就得到行业层面的勒纳公式。\n\\[\n\\boxed{\\frac{p-\\bar c}{p}=\\frac{\\sum_i s_i^2}{|\\epsilon(p)|}}.\n\\]",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/13-cournot-heterogeneous-costs-hhi.html#赫芬达尔赫希曼指数hhi",
+    "href": "chapters/13-cournot-heterogeneous-costs-hhi.html#赫芬达尔赫希曼指数hhi",
+    "title": "13  古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）",
+    "section": "13.6 赫芬达尔–赫希曼指数（HHI）",
+    "text": "13.6 赫芬达尔–赫希曼指数（HHI）\n讲义用 HI 或 HHI 表示市场集中度。若 \\(s_i\\) 用 0 到 1 之间的小数表示，将其换成百分数的数值后再平方求和。\n\\[\n\\mathrm{HHI}=\\sum_i(100s_i)^2=10{,}000\\sum_i s_i^2.\n\\]\n将份额平方和换成 HHI，式（2.11）就可以写成\n\\[\n\\boxed{\\frac{p-\\bar c}{p}=\\frac{\\mathrm{HHI}}{10{,}000\\,|\\epsilon(p)|}}.\n\\]\n回到五家企业的例子。两家停产企业的份额为零，对 HHI 没有贡献。用两种方法可以核对同一个行业平均加成率。\n\n\n\n\n\n\n\n\n方法\n计算\n结果\n\n\n\n\n按成本计算\n平均边际成本为 \\(0.6\\times20+0.3\\times35+0.1\\times45=27\\)\n\\((50-27)/50=46\\%\\)\n\n\n按集中度计算\n\\(60^2+30^2+10^2=4{,}600\\)，且 \\(\\lvert\\epsilon\\rvert=1\\)\n\\(4{,}600/10{,}000=46\\%\\)\n\n\n\n若简单平均三家在产企业的加成率，只会得到 33.33%。它给销量最小的企业和销量最大的企业相同权重，低估了本例中每单位销售对应的平均加成率。\n\n13.6.1 企业数量相同，集中度也可能不同\n\n\n\n市场份额分布\nHHI\n\n\n\n\n一家独占\n10,000\n\n\n两家分别占 90%、10%\n8,200\n\n\n两家平分\n5,000\n\n\n三家分别占 60%、30%、10%\n4,600\n\n\n三家平分\n约 3,333\n\n\n十家平分\n1,000\n\n\n\n同样是两家企业，90% 与 10% 的分布比各占一半更接近独占。平方会让大企业的份额在指数中占更大比重。\n当 \\(n\\) 家企业平分市场时，\\(\\mathrm{HHI}=10{,}000/n\\)。如果把一份市场份额 \\(a+b\\) 拆给两家企业，其他份额不变，由于 \\((a+b)^2-a^2-b^2=2ab&gt;0\\)，集中度就会下降。\n如何解读高 HHI？ 在同质产品古诺模型中，给定市场需求弹性，集中度越高，行业加权平均加成率越高。跨市场比较时还要看需求弹性和竞争方式。仅凭 HHI 不能断定加成率有多高，也不能据此认定企业存在合谋。\n依据《IO Notes》第 2.1.6 节 General oligopoly with heterogeneous costs（印刷页码 38–40），重点为式（2.9）至（2.11）。五家企业的例题与比较静态推导为补充说明。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/14-bertrand-differentiated-products.html",
+    "href": "chapters/14-bertrand-differentiated-products.html",
+    "title": "14  差异化 Bertrand 竞争：为什么对手涨价，我也愿意涨价？",
+    "section": "",
+    "text": "14.1 霍特林双寡头：降价能抢走多少顾客？\n对应讲义：第 2.3 节。\n海滩两头各有一家冰淇淋店，都卖 10 元。左边的店涨到 12 元，还有人买吗？离左店近的人可能愿意多付 2 元，省得走到另一头。降价只能吸引一部分顾客，这给两家店都留下了加价空间。\n消费者均匀分布在单位长度的海滩上，总量为 1，每人必须买一份。两家店分别位于 0 和 1，边际成本为零，同时定价。设单位距离的出行成本为 \\(t&gt;0\\)。位于 \\(\\hat x\\) 的消费者去两家店的总花费相同。\n\\[\np_1+t\\hat x=p_2+t(1-\\hat x).\n\\]\n只要两家都有顾客，分界点左侧的区间长度就是店 1 的销量。\n\\[\nq_1=\\hat x=\\frac12+\\frac{p_2-p_1}{2t},\\qquad q_2=1-q_1.\n\\]\n取 \\(t=10\\)。店 1 从 10 元涨到 12 元，店 2 维持 10 元，店 1 仍占 40% 的市场。但它的利润从 \\(10\\times0.5=5\\) 降到 \\(12\\times0.4=4.8\\)。留得住顾客，为什么涨价还会吃亏？\n因为涨价会流失一部分顾客。对店 1 的利润 \\(\\pi_1=p_1q_1\\) 求导，恰好能看到这两股力量。\n\\[\n\\frac{\\partial\\pi_1}{\\partial p_1}=\\underbrace{q_1}_{\\text{每份卖得更贵}}-\\underbrace{\\frac{p_1}{2t}}_{\\text{流失顾客的损失}}.\n\\]\n令导数为零，得到双方在内部解下的最优反应。联立即得均衡。\n\\[\np_1=\\frac{t+p_2}{2},\\qquad p_2=\\frac{t+p_1}{2}.\n\\]\n\\[\n\\boxed{p_i^*=t,\\qquad q_i^*=\\frac12,\\qquad \\pi_i^*=\\frac t2}.\n\\]\nTakeaway 2.7　产品差异化削弱价格竞争。 在两店都有顾客的范围内，降价 1 元能抢到 \\(1/(2t)\\) 的市场份额。出行越贵，降价越难把远处的顾客吸引过来，均衡价格就越高。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>差异化 Bertrand 竞争：为什么对手涨价，我也愿意涨价？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/14-bertrand-differentiated-products.html#线性需求产品互为替代价格为何互补",
+    "href": "chapters/14-bertrand-differentiated-products.html#线性需求产品互为替代价格为何互补",
+    "title": "14  差异化 Bertrand 竞争：为什么对手涨价，我也愿意涨价？",
+    "section": "14.2 线性需求：产品互为替代，价格为何互补？",
+    "text": "14.2 线性需求：产品互为替代，价格为何互补？\n讲义例 2.2 把需求写成 \\(q_i=a+wp_j-bp_i\\)，其中 \\(b&gt;w&gt;0\\)，\\(0\\le c_i&lt;a/b\\)。在正销量区间，企业最大化 \\((p_i-c_i)q_i\\)，一阶条件给出\n\\[\nq_i-b(p_i-c_i)=0\\quad\\Longrightarrow\\quad BR_i(p_j)=\\frac{a+bc_i+wp_j}{2b}.\n\\]\n对手涨价，一些顾客转向我。按原价计算，我手里的销量增加了，而每涨 1 元会流失的销量仍是 \\(b\\)。于是，涨价带来的额外收入增加，我也愿意提价。\n消费者眼里，两种产品互为替代品。企业决策中，两个价格却具有战略互补性。 最优反应的斜率为 \\(\\rho=w/(2b)&gt;0\\)。对照古诺双寡头，对手增产会压低市场价格，我反而愿意减产。\n记 \\(\\kappa_i=(a+bc_i)/(2b)\\)。把 \\(p_j=\\kappa_j+\\rho p_i\\) 代入 \\(p_i=\\kappa_i+\\rho p_j\\)，得到\n\\[\np_i^*=\\frac{\\kappa_i+\\rho\\kappa_j}{1-\\rho^2}.\n\\]",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>差异化 Bertrand 竞争：为什么对手涨价，我也愿意涨价？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/14-bertrand-differentiated-products.html#哪些变化会推高均衡价格",
+    "href": "chapters/14-bertrand-differentiated-products.html#哪些变化会推高均衡价格",
+    "title": "14  差异化 Bertrand 竞争：为什么对手涨价，我也愿意涨价？",
+    "section": "14.3 哪些变化会推高均衡价格？",
+    "text": "14.3 哪些变化会推高均衡价格？\n\n\n\n\n\n\n\n\n其他参数不变\n两家均衡价格\n原因\n\n\n\n\n企业 2 的边际成本 \\(c_2\\) 上升\n都上升\n企业 2 提价，企业 1 跟涨，反过来又提高企业 2 的最优价格\n\n\n自身价格系数 \\(b\\) 上升\n都下降\n涨价会流失更多顾客\n\n\n交叉价格系数 \\(w\\) 上升\n都上升\n给定对手的正价格，自家需求增加，涨价的边际收益提高\n\n\n\n成本冲击会被放大。 若 \\(\\rho=1/4\\)，企业 2 的单位成本增加 8 元。固定对手价格，它会提价 4 元。考虑对手跟涨，均衡中它会提价 \\(4/(1-\\rho^2)\\approx4.27\\) 元。\n单独提高 \\(w\\) 与降低出行成本有何区别？ 霍特林模型中 \\(b=w=1/(2t)\\)，降低 \\(t\\) 会同时提高两个系数。例 2.2 单独提高 \\(w\\) 时，\\(b\\) 保持不变。两种比较的前提不同，价格变化方向也就可以不同。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>差异化 Bertrand 竞争：为什么对手涨价，我也愿意涨价？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/14-bertrand-differentiated-products.html#如果企业可以自己选址呢",
+    "href": "chapters/14-bertrand-differentiated-products.html#如果企业可以自己选址呢",
+    "title": "14  差异化 Bertrand 竞争：为什么对手涨价，我也愿意涨价？",
+    "section": "14.4 如果企业可以自己选址呢？",
+    "text": "14.4 如果企业可以自己选址呢？\n假设先选址、再定价。两店同价时，左店从 0 移到 0.2，右店留在 1，分界点就从 0.5 移到 0.6。左店能多拿 10 个百分点的份额。但到了定价阶段，两店靠得更近，顾客更容易转向对方，价格竞争也更激烈。\n企业选址要权衡靠近对手能多卖多少和拉开距离能保留多少加价空间。最终选址取决于出行成本函数和消费者分布。\n依据《IO Notes》第 2.3 节（第 46–51 页），重点为 Takeaway 2.7 和 Example 2.2。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>差异化 Bertrand 竞争：为什么对手涨价，我也愿意涨价？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/15-sequential-price-competition.html",
+    "href": "chapters/15-sequential-price-competition.html",
+    "title": "15  序贯价格竞争：为什么价格跟随者具有后发优势？",
+    "section": "",
+    "text": "15.1 模型设定与逆向归纳\n对应讲义：第 2.4.3 节。\n在 Stackelberg 数量竞争中，先决定产量的企业具有先发优势。如果把决策变量换成价格，谁先行动更有利？在讲义的差异化产品模型中，两家企业先后定价可以缓解价格竞争，而后定价的一方能够获得更高的利润。\n沿用差异化 Bertrand 竞争的线性需求。两家企业的需求函数为\n\\[\nq_1=\\max\\{a+wp_2-bp_1,0\\},\\qquad q_2=\\max\\{a+wp_1-bp_2,0\\}.\n\\]\n假设 \\(a&gt;0,\\ b&gt;w&gt;0\\)，边际成本相同，满足 \\(0\\le c&lt;a/b\\)。企业 1（Leader）先选择价格，企业 2（Follower）观察后再定价。\n使用逆向归纳法求子博弈精炼纳什均衡（SPE）。以下最优价格均对应正销量。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>序贯价格竞争：为什么价格跟随者具有后发优势？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/15-sequential-price-competition.html#模型设定与逆向归纳",
+    "href": "chapters/15-sequential-price-competition.html#模型设定与逆向归纳",
+    "title": "15  序贯价格竞争：为什么价格跟随者具有后发优势？",
+    "section": "",
+    "text": "15.1.1 第一步：求 Follower 的最优反应\n给定企业 1 的价格，企业 2 最大化\n\\[\n\\pi_2=(p_2-c)(a+wp_1-bp_2).\n\\]\n一阶条件及其解为\n\\[\n\\frac{\\partial\\pi_2}{\\partial p_2}=a+wp_1-bp_2-b(p_2-c)=0,\n\\]\n\\[\n\\boxed{p_2^*(p_1)=\\frac{a+wp_1+bc}{2b}}.\n\\]\n最优反应的斜率为 \\(w/(2b)&gt;0\\)。企业 1 涨价后，企业 2 也愿意涨价，这就是价格决策的战略互补性。\n\n\n15.1.2 第二步：求 Leader 的最优价格\n企业 1 知道企业 2 会如何反应，因此把 \\(p_2^*(p_1)\\) 代入自己的需求函数。\n\\[\n\\begin{aligned}q_1&=a+w\\frac{a+wp_1+bc}{2b}-bp_1\\\\&=\\underbrace{\\frac{2ab+aw+wbc}{2b}}_{\\alpha}-\\underbrace{\\left(b-\\frac{w^2}{2b}\\right)}_{\\beta}p_1.\\end{aligned}\n\\]\n由于 \\(b&gt;w\\)，有 \\(\\beta&gt;0\\)。于是企业 1 的利润最大化问题可以写成\n\\[\n\\max_{c&lt;p_1&lt;\\alpha/\\beta}(p_1-c)(\\alpha-\\beta p_1).\n\\]\n令导数为零，得到\n\\[\n\\alpha-2\\beta p_1+\\beta c=0\\quad\\Longrightarrow\\quad\\boxed{p_1^*=\\frac{\\alpha+\\beta c}{2\\beta}}.\n\\]\n将 \\(p_1^*\\) 代回 Follower 的反应函数，即可求得实际均衡价格 \\(p_2^*=p_2^*(p_1^*)\\)。SPE 还要求给出 Follower 对各个可能的先行价格的反应。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>序贯价格竞争：为什么价格跟随者具有后发优势？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/15-sequential-price-competition.html#为什么-leader-更愿意涨价",
+    "href": "chapters/15-sequential-price-competition.html#为什么-leader-更愿意涨价",
+    "title": "15  序贯价格竞争：为什么价格跟随者具有后发优势？",
+    "section": "15.2 为什么 Leader 更愿意涨价？",
+    "text": "15.2 为什么 Leader 更愿意涨价？\n在同时决策的 Bertrand 模型中，企业 1 涨价时将企业 2 的价格视为给定，需求变化为\n\\[\n\\frac{\\partial q_1}{\\partial p_1}=-b.\n\\]\n在序贯模型中，企业 2 会对企业 1 的价格作出反应，所以 Leader 的需求变化为\n\\[\n\\frac{dq_1}{dp_1}=-b+w\\frac{dp_2^*}{dp_1}=-b+\\frac{w^2}{2b}=-\\beta.\n\\]\n取讲义的参数 \\(b=2,\\ w=1\\)。在正销量区间内，按每一元的价格变化计算边际效应。若对手价格不变，Leader 的销量减少 2 个单位；若对手跟涨 0.25 元，就能弥补 0.25 个单位的销量损失，净减少 1.75 个单位。\nLeader 能够通过率先提价诱导对手涨价，使涨价造成的销量损失变小。\n这个直觉也可以通过一阶条件验证。记同时决策时双方的均衡价格为 \\(p^B=(a+bc)/(2b-w)\\)。在这个价格上，企业 1 按同时决策方式计算的边际利润为零。但考虑 Follower 的反应后，边际利润变为\n\\[\n0+(p^B-c)\\frac{w^2}{2b}&gt;0.\n\\]\n所以 Leader 会选择高于 \\(p^B\\) 的价格。Follower 的最优反应函数向上倾斜，斜率小于 1，由此有\n\\[\n\\boxed{p_1^*&gt;p_2^*&gt;p^B}.\n\\]\n两家企业都能获利更多。Leader 可以选择原来的 Bertrand 价格，却通过重新优化取得更高利润。Follower 面对更高的对手价格，自身需求和最优利润也随之提高。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>序贯价格竞争：为什么价格跟随者具有后发优势？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/15-sequential-price-competition.html#为什么-follower-获得更高的利润",
+    "href": "chapters/15-sequential-price-competition.html#为什么-follower-获得更高的利润",
+    "title": "15  序贯价格竞争：为什么价格跟随者具有后发优势？",
+    "section": "15.3 为什么 Follower 获得更高的利润？",
+    "text": "15.3 为什么 Follower 获得更高的利润？\n令 \\(a=1,\\ b=2,\\ w=1,\\ c=0\\)，对比两种均衡结果。\n\n\n\n变量\n同时定价（Bertrand）\n序贯定价\n\n\n\n\n企业 1 价格\n0.3333\n0.3571\n\n\n企业 2 价格\n0.3333\n0.3393\n\n\n企业 1 利润\n0.2222\n0.2232\n\n\n企业 2 利润\n0.2222\n0.2302\n\n\n\n为什么两家企业都受益，Follower 却受益更多？\n假想 Follower 放弃自己的最优价格，改为与 Leader 的价格相同，并保持 Leader 的价格不变。由于产品需求及成本对称，此时两家的利润相同。但这个变化会使 Leader 因竞争对手涨价而获利更多，Follower 则因偏离自己的最优价格而利润下降。因此，原均衡中 Follower 的利润一定高于 Leader。\n\\[\n\\boxed{\\pi_2^*&gt;\\pi_1^*}.\n\\]\nFollower 可以观察先行者的固定价格后，再选择自己的最优价格。这使它能够以较低价格吸引更多消费者。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>序贯价格竞争：为什么价格跟随者具有后发优势？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/15-sequential-price-competition.html#三个核心结论takeaway-2.112.13",
+    "href": "chapters/15-sequential-price-competition.html#三个核心结论takeaway-2.112.13",
+    "title": "15  序贯价格竞争：为什么价格跟随者具有后发优势？",
+    "section": "15.4 三个核心结论（Takeaway 2.11–2.13）",
+    "text": "15.4 三个核心结论（Takeaway 2.11–2.13）\n\n\n\n\n\n\n\n讲义结论\n经济学直觉\n\n\n\n\n2.11 序贯价格竞争缓解竞争，两家利润提高，消费者福利下降\nLeader 通过提价诱导 Follower 提价\n\n\n2.12 Follower 定价低于 Leader\nLeader 承担引导对手提价的角色，Follower 可以选择较低的最优价格\n\n\n2.13 后发优势（Second-mover advantage）\nFollower 观察对手的固定价格后，选择利润最大的价格",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>序贯价格竞争：为什么价格跟随者具有后发优势？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/15-sequential-price-competition.html#与-stackelberg-数量竞争对比",
+    "href": "chapters/15-sequential-price-competition.html#与-stackelberg-数量竞争对比",
+    "title": "15  序贯价格竞争：为什么价格跟随者具有后发优势？",
+    "section": "15.5 与 Stackelberg 数量竞争对比",
+    "text": "15.5 与 Stackelberg 数量竞争对比\n\n\n\n\n序贯数量竞争\n差异化序贯价格竞争\n\n\n\n\n战略关系\n战略替代\n战略互补\n\n\nLeader 的行为（相对同时行动）\n增产\n涨价\n\n\nFollower 的反应\n减产\n涨价\n\n\n行动优势\n先发优势\n后发优势\n\n\n相对同时行动的市场价格\n下降\n上升（两家均涨价）\n\n\n消费者福利\n提高\n下降\n\n\n\n上述比较基于讲义的线性需求模型。若产品完全同质，Follower 具有强烈的压价动机，序贯定价也可以出现边际成本定价的结果。严格的纯策略 SPE 存在性取决于允许的价格集合及平价时如何分配需求。\n依据《IO Notes》第 2.4.3 节 Sequential Price Competition（印刷页码 58–60）。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>序贯价格竞争：为什么价格跟随者具有后发优势？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/16-personalized-pricing-under-competition.html",
+    "href": "chapters/16-personalized-pricing-under-competition.html",
+    "title": "16  竞争中的个性化定价：为什么价格歧视可能使消费者受益？",
+    "section": "",
+    "text": "16.1 从统一定价到个性化定价\n对应讲义：第 2.5 节。\n垄断企业如果知道每位消费者的支付意愿，就可以实施完全价格歧视，获取更多消费者剩余。那么，两家相互竞争的企业都能针对每位顾客单独报价，会发生什么？讲义第 2.5 节利用霍特林模型发现，个性化定价可能加剧竞争，使企业利润下降、消费者福利提高。\n沿用差异化 Bertrand 竞争的霍特林双寡头模型。两家企业分别位于单位区间的两端，边际成本为零；消费者均匀分布，总量为 1，每人必须购买一份；单位距离的交通成本为 \\(t&gt;0\\)。\n统一定价时，均衡结果是\n\\[\np_1^*=p_2^*=t,\\qquad q_1^*=q_2^*=\\frac12,\\qquad \\pi_1^*=\\pi_2^*=\\frac t2.\n\\]\n现在允许企业观察消费者的位置 \\(x\\)，向每位消费者分别提供价格 \\(p_1^x\\) 和 \\(p_2^x\\)，报价非负，双方同时定价。同一个消费者面临两种包含交通费用的总成本。\n\\[\nC_1=p_1^x+tx,\\qquad C_2=p_2^x+t(1-x).\n\\]\n若总成本相同，假设消费者选择离自己更近的企业；在正中间则随机选择。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>竞争中的个性化定价：为什么价格歧视可能使消费者受益？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/16-personalized-pricing-under-competition.html#如何求解每位消费者的均衡价格",
+    "href": "chapters/16-personalized-pricing-under-competition.html#如何求解每位消费者的均衡价格",
+    "title": "16  竞争中的个性化定价：为什么价格歧视可能使消费者受益？",
+    "section": "16.2 如何求解每位消费者的均衡价格？",
+    "text": "16.2 如何求解每位消费者的均衡价格？\n考虑左半段的消费者 \\(x&lt;1/2\\)。他选择企业 1 的条件是\n\\[\n\\begin{aligned}p_1^x+tx&\\le p_2^x+t(1-x)\\\\p_1^x-p_2^x&\\le t(1-2x).\\end{aligned}\n\\]\n记企业 1 相对于企业 2 的交通成本优势为 \\(\\Delta=t(1-2x)&gt;0\\)。例如，\\(t=10\\)，消费者位于 0.2 时，去两家企业分别需花 2 元与 8 元，企业 1 拥有 6 元的位置优势。\n只要企业 2 仍然可以盈利地降价，它就有动力争夺当前由企业 1 服务的消费者。若企业 2 抢到了消费者，企业 1 也会利用位置优势降价夺回顾客。\n更严格地说，令 \\(e=p_1^x-\\Delta\\)，那么，可能存在以下三种情况。\n\n若 \\(0&lt;e\\le p_2^x\\)，消费者选择企业 1，企业 2 可以略微压价至低于 \\(e\\) 并获利。\n若 \\(0\\le p_2^x&lt;e\\)，企业 2 赢得消费者，企业 1 可以通过降价获利并夺回消费者。\n若 \\(e&lt;p_2^x\\)，企业 1 可以适当涨价，同时保住消费者。\n\n因此，均衡时必须有 \\(e=p_2^x=0\\)。位置较远的企业将价格降至边际成本，位置较近的企业把交通成本优势全部转化为价格加成。\n\\[\n\\boxed{\\begin{cases}p_1^{x*}=t(1-2x),\\quad p_2^{x*}=0,&0\\le x\\le 1/2,\\\\p_1^{x*}=0,\\quad p_2^{x*}=t(2x-1),&1/2\\le x\\le 1.\\end{cases}}\n\\]\n在数字例子中，企业 2 报价 0 元，企业 1 报价 6 元，两种购买方式的总成本都是 8 元。消费者选择企业 1。企业 1 再涨价就会失去顾客，企业 2 则无法盈利地继续降价，因此双方互为最优反应。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>竞争中的个性化定价：为什么价格歧视可能使消费者受益？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/16-personalized-pricing-under-competition.html#哪些消费者会从价格歧视中受益",
+    "href": "chapters/16-personalized-pricing-under-competition.html#哪些消费者会从价格歧视中受益",
+    "title": "16  竞争中的个性化定价：为什么价格歧视可能使消费者受益？",
+    "section": "16.3 哪些消费者会从价格歧视中受益？",
+    "text": "16.3 哪些消费者会从价格歧视中受益？\n均衡中，每位消费者仍然选择距离较近的企业。实际支付的商品价格为\n\\[\n\\boxed{p^*(x)=t|1-2x|}.\n\\]\n\n\n\n统一定价与个性化定价的价格曲线（t=10）\n\n\n图中取 \\(t=10\\)。统一定价是水平线，个性化定价呈 V 形。位于中点的消费者面临最激烈的价格竞争，因此商品价格为零。离某家企业越近，企业的位置优势越强，价格加成也越高。\n\n\n\n消费者位置\n统一定价\n个性化定价\n\n\n\n\n0\n10\n10\n\n\n0.25\n10\n5\n\n\n0.5\n10\n0\n\n\n0.75\n10\n5\n\n\n1\n10\n10\n\n\n\n由于 \\(t|1-2x|\\le t\\)，均匀分布下，除两端点消费者外，每位消费者的商品购买价格都下降了。两端点的价格不变。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>竞争中的个性化定价：为什么价格歧视可能使消费者受益？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/16-personalized-pricing-under-competition.html#为什么企业利润反而下降",
+    "href": "chapters/16-personalized-pricing-under-competition.html#为什么企业利润反而下降",
+    "title": "16  竞争中的个性化定价：为什么价格歧视可能使消费者受益？",
+    "section": "16.4 为什么企业利润反而下降？",
+    "text": "16.4 为什么企业利润反而下降？\n统一定价时，企业希望降价吸引新的顾客，却必须同时降低原有消费者支付的价格。因此，数量效应（吸引顾客）与价格效应（原有销售收入下降）相互权衡。\n个性化定价允许企业仅对一个尚未吸引到的消费者降价，其他交易的报价保持不变。争夺新顾客时，企业不再承担向原有顾客全面降价的损失。 这加强了降价的激励，让竞争发生在每一位消费者身上。\n企业 1 的个性化定价利润为\n\\[\n\\pi_1^{PD}=\\int_0^{1/2}t(1-2x)\\,dx=\\frac t4.\n\\]\n企业 2 同理。将两种制度的结果进行比较。\n\n\n\n指标\n统一定价\n个性化定价\n\n\n\n\n每家企业利润\n\\(t/2\\)\n\\(t/4\\)\n\n\n消费者支付的平均商品价格\n\\(t\\)\n\\(t/2\\)\n\n\n市场总产量\n1\n1\n\n\n总交通成本\n\\(t/4\\)\n\\(t/4\\)\n\n\n\n在两种制度中，实际销售企业和总销量均不变。所以在这个没有生产成本、消费者必须购买的模型里，消费者总剩余增加 \\(t/2\\)，企业总利润减少 \\(t/2\\)，社会总福利保持不变。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>竞争中的个性化定价：为什么价格歧视可能使消费者受益？</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/16-personalized-pricing-under-competition.html#一般情形与垄断市场的对比",
+    "href": "chapters/16-personalized-pricing-under-competition.html#一般情形与垄断市场的对比",
+    "title": "16  竞争中的个性化定价：为什么价格歧视可能使消费者受益？",
+    "section": "16.5 一般情形与垄断市场的对比",
+    "text": "16.5 一般情形与垄断市场的对比\n消费者不均匀分布时，统一定价的均衡价格不一定等于 \\(t\\)。例如，中间聚集了较多消费者，统一价格可能下降。图中虚线展示了统一价格为 7 元的假想情形。这时，靠近两端的消费者（位置小于 0.15 或大于 0.85）会因个性化定价而多付钱，靠近中间的消费者仍然受益。\n讲义援引 Rhodes and Zhou (2024) 的研究指出，在消费者分布对称并满足一定正则条件时，个性化定价会降低市场平均价格。\n\n\n\n\n完全垄断（完全价格歧视）\n本节双寡头（均匀分布）\n\n\n\n\n个性化定价的作用\n提取消费者的支付意愿\n针对每位消费者展开竞争\n\n\n企业利润\n提高或不变\n下降\n\n\n消费者剩余\n被全部提取\n提高\n\n\n核心机制\n垄断者独自决定价格\n竞争者可以针对性降价\n\n\n\n因此，分析价格歧视的福利效应时，需要同时考虑企业的信息条件、市场竞争结构及消费者偏好的分布。\n依据《IO Notes》第 2.5 节 Personalized Pricing under Competition（印刷页码 60–63）。",
+    "crumbs": [
+      "寡头竞争（Oligopoly Competition）",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>竞争中的个性化定价：为什么价格歧视可能使消费者受益？</span>"
+    ]
+  }
+]
