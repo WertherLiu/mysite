@@ -1,0 +1,38 @@
+# 前言 {.unnumbered}
+
+本书汇编了个人网站微观经济学栏目中有关产业组织理论的 16 篇学习笔记，按照Chen Lyu 老师的 *Lecture Notes on Industrial Organization*（Peking University HSBC Business School，2026 年 11 月 16 日版）的知识顺序重新编排。阅读重点是经济学直觉、模型推导、均衡结果与福利分析。
+
+## 阅读路线
+
+- **第一篇：垄断企业行为。** 从需求弹性、定价与市场势力出发，学习社会福利、价格歧视、产品差异化，以及捆绑与搭售。
+- **第二篇：寡头竞争。** 从异质成本的 Cournot 模型出发，理解战略替代与互补、差异化 Bertrand 竞争、序贯定价和竞争中的个性化定价。
+
+本书为现有笔记汇编，而非讲义逐章翻译或完整教材。因此未单独整理的讲义章节暂不补写，后续可逐步扩充。每章开头注明与讲义的对应关系；跨主题笔记保留原文中的交叉链接与参考资料。
+
+## 章节与讲义对照
+
+| 本书章节 | IO Notes 对应节 |
+|---|---|
+| 1. [经济学中的弹性（Elasticity）：直觉、导数与应用](chapters/01-elasticity.qmd) | 1.1.1 |
+| 2. [Lerner’s Formula 与 Lerner’s Index：市场势力的衡量](chapters/02-lerner-index.qmd) | 1.2.1（并延伸至 2.1.6） |
+| 3. [垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）](chapters/03-monopoly-welfare-dwl.qmd) | 1.2.2 |
+| 4. [三级价格歧视的福利效应：Bergemann, Brooks and Morris (2015)](chapters/04-third-degree-price-discrimination-welfare.qmd) | 1.3.1 |
+| 5. [非线性定价与完美价格歧视（Non-linear Pricing and Perfect Price Discrimination）](chapters/05-nonlinear-pricing-perfect-discrimination.qmd) | 1.3.2 |
+| 6. [纵向产品差异化与二级价格歧视：信息租金为何扭曲质量？](chapters/06-vertical-differentiation-screening.qmd) | 1.4.1–1.4.2 |
+| 7. [霍特林模型（一）：市场覆盖、重叠与边界截断（Observation 1–2）](chapters/07-hotelling-coverage.qmd) | 1.5.1 |
+| 8. [霍特林模型（二）：统一定价与最优选址（Observation 3–4）](chapters/08-hotelling-pricing-location.qmd) | 1.5.1 |
+| 9. [霍特林模型（三）：最优开店数量与产品多样性（Takeaway 1.11–1.12）](chapters/09-hotelling-optimal-variety.qmd) | 1.5.2–1.5.3 |
+| 10. [两部收费与捆绑销售：二级价格歧视与市场效率](chapters/10-two-part-tariff-and-bundling.qmd) | 1.3.2、1.6.1 |
+| 11. [搭售、捆绑销售与批量定价（Tying、Bundling 与 Bulk Pricing）](chapters/11-tying-bundling-bulk-pricing.qmd) | 1.4.2、1.6.1–1.6.2 |
+| 12. [古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补](chapters/12-cournot-duopoly-strategic-substitutes.qmd) | 2.1.5 |
+| 13. [古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）](chapters/13-cournot-heterogeneous-costs-hhi.qmd) | 2.1.6 |
+| 14. [差异化 Bertrand 竞争：为什么对手涨价，我也愿意涨价？](chapters/14-bertrand-differentiated-products.qmd) | 2.3 |
+| 15. [序贯价格竞争：为什么价格跟随者具有后发优势？](chapters/15-sequential-price-competition.qmd) | 2.4.3 |
+| 16. [竞争中的个性化定价：为什么价格歧视可能使消费者受益？](chapters/16-personalized-pricing-under-competition.qmd) | 2.5 |
+
+## 参考资料
+
+- Lyu, Chen. *Lecture Notes on Industrial Organization*. Peking University HSBC Business School, 2026-11-16.
+- Bergemann, D., Brooks, B., & Morris, S. (2015). The Limits of Price Discrimination. *American Economic Review*, 105(3), 921–957.
+
+[返回个人网站学习栏目](/study/)

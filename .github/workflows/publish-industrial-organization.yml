@@ -1,0 +1,32 @@
+name: Publish industrial organization book
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'books/industrial-organization/**'
+      - '.github/workflows/publish-industrial-organization.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: industrial-organization-book
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - name: Render Quarto book
+        working-directory: books/industrial-organization
+        run: quarto render --to html
+      - name: Validate and publish
+        run: python3 books/industrial-organization/publish.py
+      - name: Commit published output
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add static/books/industrial-organization content/cn/study/_index.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish industrial organization Quarto book"
+          git push origin HEAD:main

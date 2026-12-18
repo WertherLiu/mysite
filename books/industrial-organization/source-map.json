@@ -1,0 +1,114 @@
+[
+  {
+    "id": "elasticity",
+    "chapter": "chapters/01-elasticity.qmd",
+    "original_sha": "afb92152a6a374462f7731c702188e6dca2f72c6",
+    "lecture_section": "1.1.1",
+    "original_title": "经济学中的弹性（Elasticity）：直觉、导数与应用"
+  },
+  {
+    "id": "lerner-index",
+    "chapter": "chapters/02-lerner-index.qmd",
+    "original_sha": "f98ec2b37d6500a46c6d1bca33bac2b90c2ff7bb",
+    "lecture_section": "1.2.1（并延伸至 2.1.6）",
+    "original_title": "Lerner’s Formula 与 Lerner’s Index：市场势力的衡量"
+  },
+  {
+    "id": "monopoly-welfare-dwl",
+    "chapter": "chapters/03-monopoly-welfare-dwl.qmd",
+    "original_sha": "dcbefdc7bd4a13f748f417c8823ac6d4fb6927f1",
+    "lecture_section": "1.2.2",
+    "original_title": "垄断的社会最优与无谓损失（Social Optimum and Deadweight Loss）"
+  },
+  {
+    "id": "third-degree-price-discrimination-welfare",
+    "chapter": "chapters/04-third-degree-price-discrimination-welfare.qmd",
+    "original_sha": "82a20adb5b870bdf1fed4cb03acf66dfa195b490",
+    "lecture_section": "1.3.1",
+    "original_title": "三级价格歧视的福利效应：Bergemann, Brooks and Morris (2015)"
+  },
+  {
+    "id": "nonlinear-pricing-perfect-discrimination",
+    "chapter": "chapters/05-nonlinear-pricing-perfect-discrimination.qmd",
+    "original_sha": "95a58c2102749b701ca4529bb44206a1766e5442",
+    "lecture_section": "1.3.2",
+    "original_title": "非线性定价与完美价格歧视（Non-linear Pricing and Perfect Price Discrimination）"
+  },
+  {
+    "id": "vertical-differentiation-screening",
+    "chapter": "chapters/06-vertical-differentiation-screening.qmd",
+    "original_sha": "0aaf7a21dc3694ccb8ec25b821ee35d2a60ba5d4",
+    "lecture_section": "1.4.1–1.4.2",
+    "original_title": "纵向产品差异化与二级价格歧视：信息租金为何扭曲质量？"
+  },
+  {
+    "id": "hotelling-coverage",
+    "chapter": "chapters/07-hotelling-coverage.qmd",
+    "original_sha": "e9dcd63b523af56a5b5ffea2f8895ef8658e3262",
+    "lecture_section": "1.5.1",
+    "original_title": "霍特林模型（一）：市场覆盖、重叠与边界截断（Observation 1–2）"
+  },
+  {
+    "id": "hotelling-pricing-location",
+    "chapter": "chapters/08-hotelling-pricing-location.qmd",
+    "original_sha": "4a6cb34693cfd96da380298235a9f726d5fb8246",
+    "lecture_section": "1.5.1",
+    "original_title": "霍特林模型（二）：统一定价与最优选址（Observation 3–4）"
+  },
+  {
+    "id": "hotelling-optimal-variety",
+    "chapter": "chapters/09-hotelling-optimal-variety.qmd",
+    "original_sha": "c0aae39b447326901f845943a18c3e5781b96754",
+    "lecture_section": "1.5.2–1.5.3",
+    "original_title": "霍特林模型（三）：最优开店数量与产品多样性（Takeaway 1.11–1.12）"
+  },
+  {
+    "id": "two-part-tariff-and-bundling",
+    "chapter": "chapters/10-two-part-tariff-and-bundling.qmd",
+    "original_sha": "c87957440bd234c932a3b7d0d08f65bf45e4e0ab",
+    "lecture_section": "1.3.2、1.6.1",
+    "original_title": "两部收费与捆绑销售：二级价格歧视与市场效率"
+  },
+  {
+    "id": "tying-bundling-bulk-pricing",
+    "chapter": "chapters/11-tying-bundling-bulk-pricing.qmd",
+    "original_sha": "c392ede15dc623f2a2665329e53449212f85ff10",
+    "lecture_section": "1.4.2、1.6.1–1.6.2",
+    "original_title": "搭售、捆绑销售与批量定价（Tying、Bundling 与 Bulk Pricing）"
+  },
+  {
+    "id": "cournot-duopoly-strategic-substitutes",
+    "chapter": "chapters/12-cournot-duopoly-strategic-substitutes.qmd",
+    "original_sha": "79a98b27b712926e29d4b1a94d45a52bf82e8548",
+    "lecture_section": "2.1.5",
+    "original_title": "古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补"
+  },
+  {
+    "id": "cournot-heterogeneous-costs-hhi",
+    "chapter": "chapters/13-cournot-heterogeneous-costs-hhi.qmd",
+    "original_sha": "7f0d1563b1db6640ec8c444df3574b0c661c496d",
+    "lecture_section": "2.1.6",
+    "original_title": "古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）"
+  },
+  {
+    "id": "bertrand-differentiated-products",
+    "chapter": "chapters/14-bertrand-differentiated-products.qmd",
+    "original_sha": "c7ac60f5525dda191bb6d7bdf7e4056b5b6f6ba6",
+    "lecture_section": "2.3",
+    "original_title": "差异化 Bertrand 竞争：为什么对手涨价，我也愿意涨价？"
+  },
+  {
+    "id": "sequential-price-competition",
+    "chapter": "chapters/15-sequential-price-competition.qmd",
+    "original_sha": "0642a1ae381eb04f7c8678564094d5752fb08202",
+    "lecture_section": "2.4.3",
+    "original_title": "序贯价格竞争：为什么价格跟随者具有后发优势？"
+  },
+  {
+    "id": "personalized-pricing-under-competition",
+    "chapter": "chapters/16-personalized-pricing-under-competition.qmd",
+    "original_sha": "257a5f51fa73dc3ace037b1f2da6c22909b3f2f9",
+    "lecture_section": "2.5",
+    "original_title": "竞争中的个性化定价：为什么价格歧视可能使消费者受益？"
+  }
+]

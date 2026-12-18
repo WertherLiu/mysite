@@ -1,0 +1,43 @@
+project:
+  type: book
+  output-dir: docs
+lang: zh
+book:
+  title: 产业组织理论
+  subtitle: Industrial Organization｜课程学习笔记
+  author: 刘亚林
+  search: true
+  page-navigation: true
+  chapters:
+  - index.qmd
+  - part: 垄断企业行为（Monopoly Behaviors）
+    chapters:
+    - chapters/01-elasticity.qmd
+    - chapters/02-lerner-index.qmd
+    - chapters/03-monopoly-welfare-dwl.qmd
+    - chapters/04-third-degree-price-discrimination-welfare.qmd
+    - chapters/05-nonlinear-pricing-perfect-discrimination.qmd
+    - chapters/06-vertical-differentiation-screening.qmd
+    - chapters/07-hotelling-coverage.qmd
+    - chapters/08-hotelling-pricing-location.qmd
+    - chapters/09-hotelling-optimal-variety.qmd
+    - chapters/10-two-part-tariff-and-bundling.qmd
+    - chapters/11-tying-bundling-bulk-pricing.qmd
+  - part: 寡头竞争（Oligopoly Competition）
+    chapters:
+    - chapters/12-cournot-duopoly-strategic-substitutes.qmd
+    - chapters/13-cournot-heterogeneous-costs-hhi.qmd
+    - chapters/14-bertrand-differentiated-products.qmd
+    - chapters/15-sequential-price-competition.qmd
+    - chapters/16-personalized-pricing-under-competition.qmd
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    code-copy: true
+    html-math-method: mathjax
+execute:
+  enabled: false

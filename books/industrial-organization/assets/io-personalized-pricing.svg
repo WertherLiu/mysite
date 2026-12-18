@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460" role="img" aria-labelledby="title desc">
+<title id="title">统一定价与个性化定价</title>
+<desc id="desc">交通成本 t=10，消费者位置从0到1。个性化价格曲线为 V 形，从10下降到中点的0，再上升到10。均匀分布的统一价格为10，虚线为假想的统一价格7。</desc>
+<rect width="720" height="460" rx="12" fill="#fff"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<text x="360" y="30" font-size="22" font-weight="600" text-anchor="middle" fill="#172b42">消费者实际支付的商品价格（t = 10）</text>
+<g fill="none" stroke="#e6ebef" stroke-width="1">
+<path d="M76 326H672 M76 209H672 M76 92H672 M374 64V326"/>
+</g>
+<path d="M76 62V326H672" stroke="#334155" stroke-width="1.8" fill="none"/>
+<path d="M72 92h4 M72 162.2h4 M72 209h4 M72 326h4 M76 326v5 M225 326v5 M374 326v5 M523 326v5 M672 326v5" stroke="#334155" fill="none"/>
+<g fill="#334155" font-size="17" text-anchor="end">
+<text x="64" y="98">10</text><text x="64" y="168">7</text><text x="64" y="215">5</text><text x="64" y="332">0</text>
+</g>
+<g fill="#334155" font-size="17" text-anchor="middle">
+<text x="76" y="351">0</text><text x="225" y="351">0.25</text><text x="374" y="351">0.5</text><text x="523" y="351">0.75</text><text x="672" y="351">1</text>
+<text x="374" y="378">消费者位置 x</text>
+</g>
+<path d="M76 92H672" stroke="#2563eb" stroke-width="3.6"/>
+<path d="M76 162.2H672" stroke="#64748b" stroke-width="2.8" stroke-dasharray="8 5"/>
+<path d="M76 92L374 326L672 92" stroke="#c2410c" stroke-width="4" stroke-linejoin="round" fill="none"/>
+<g font-size="17" fill="#253649">
+<path d="M72 410h30" stroke="#2563eb" stroke-width="3.6"/><text x="112" y="416">统一价格（10）</text>
+<path d="M358 410h30" stroke="#c2410c" stroke-width="4"/><text x="398" y="416">个性化价格</text>
+<path d="M72 439h30" stroke="#64748b" stroke-width="2.8" stroke-dasharray="8 5"/><text x="112" y="445">假想的较低统一价格（7）</text>
+</g>
+</g>
+</svg>
