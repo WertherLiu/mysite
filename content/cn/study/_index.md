@@ -29,6 +29,7 @@
 11. 2026-12-16 [霍特林模型（三）：最优开店数量与产品多样性（Takeaway 1.11–1.12）]({{< relref "hotelling-optimal-variety.md" >}})
 12. 2026-12-17 [古诺双寡头竞争：成本差异如何影响产量？从战略替代到战略互补]({{< relref "cournot-duopoly-strategic-substitutes.md" >}})
 13. 2026-12-16 [古诺寡头竞争：异质成本、企业停产与市场集中度（HHI）]({{< relref "cournot-heterogeneous-costs-hhi.md" >}})
+14. 2026-12-18 [差异化 Bertrand 竞争：为什么对手涨价，我也愿意涨价？]({{< relref "bertrand-differentiated-products.md" >}})
 
 ### 宏观经济学
 
