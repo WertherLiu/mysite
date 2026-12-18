@@ -50,6 +50,7 @@ def main():
     assert (OUTPUT / 'search.json').is_file(), 'Missing search index'
     assert (OUTPUT / 'styles.css').is_file(), 'Missing template stylesheet'
     homepage = Page(OUTPUT / 'index.html')
+    assert 'https://yalinliu.org/study/' in homepage.links, 'Missing return link to study page'
     linked = {str((OUTPUT / unquote(urlsplit(x).path)).resolve()) for x in homepage.links if not urlsplit(x).scheme and not x.startswith('/')}
     for item in items:
         page = OUTPUT / Path(item['chapter']).with_suffix('.html')
