@@ -6,6 +6,8 @@ author: 刘亚林
 categories: ["经济学"]
 ---
 
+> 本文为原始笔记。[阅读《产业组织理论》对应章节](/books/industrial-organization/chapters/12-cournot-duopoly-strategic-substitutes.html)
+
 假设两家企业销售同一种产品。对手每件产品的成本上涨 3 元，我的成本没有变化，为什么我会愿意多生产一件？如果我能接手对手的全部订单，为什么还会留给它一部分市场？
 
 这两个问题都可以从企业的同一个决策入手。**多卖一件能赚多少钱，又会让原来卖出的每一件少赚多少钱？**

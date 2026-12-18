@@ -1,7 +1,7 @@
 #requires -Version 7.0
 [CmdletBinding()]
 param(
-    [ValidateSet('Check', 'Preview', 'Publish')]
+    [ValidateSet('Check', 'Preview', 'Publish', 'Sync')]
     [string]$Action = 'Check',
     [string[]]$Paths = @(),
     [string]$Message,
@@ -19,17 +19,27 @@ function Invoke-Git {
 
 function Test-Site {
     $destination = Join-Path $repoRoot ('.site-work/build-' + [guid]::NewGuid().ToString('N'))
-    & hugo --destination $destination --cacheDir (Join-Path $repoRoot '.site-work/hugo-cache')
+    & hugo --printPathWarnings --panicOnWarning --destination $destination --cacheDir (Join-Path $repoRoot '.site-work/hugo-cache')
     if ($LASTEXITCODE -ne 0) { throw 'Hugo build failed; nothing will be committed or pushed.' }
     if (-not (Test-Path -LiteralPath (Join-Path $destination 'index.html'))) {
         throw 'Hugo did not produce index.html.'
     }
+    & "$PSScriptRoot/check-links.ps1" -Build $destination
     Write-Host "Build passed: $destination"
+    & "$PSScriptRoot/clean-builds.ps1" -Current $destination
 }
 
 Push-Location $repoRoot
 try {
-    if ($Action -eq 'Check') {
+    if ($Action -eq 'Sync') {
+        if ((Invoke-Git branch --show-current) -ne 'main') { throw 'Sync expects main.' }
+        if (@(Invoke-Git status --porcelain).Count) { throw 'Review local edits before syncing.' }
+        Invoke-Git fetch --no-recurse-submodules origin main
+        if ((Invoke-Git rev-list --count origin/main..HEAD) -ne '0') { throw 'Review unpushed commits before syncing.' }
+        Invoke-Git merge --ff-only --no-overwrite-ignore origin/main
+        Invoke-Git submodule update --init -- themes/hugo-ht
+        Test-Site
+    } elseif ($Action -eq 'Check') {
         Test-Site
     } elseif ($Action -eq 'Preview') {
         Write-Host "Preview: http://localhost:$Port/ (includes drafts; Ctrl+C to stop)"

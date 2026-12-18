@@ -6,6 +6,8 @@ author: 刘亚林
 categories: ["经济学"]
 ---
 
+> 本文为原始笔记。[阅读《产业组织理论》对应章节](/books/industrial-organization/chapters/01-elasticity.html)
+
 ## 1. 弹性的定义与经济学直觉
 
 弹性（Elasticity）衡量一个经济变量对另一个变量变化的相对敏感程度。设 y = f(x)，且 x、y 非零，则点弹性定义为：

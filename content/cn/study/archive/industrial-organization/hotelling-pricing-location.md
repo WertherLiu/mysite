@@ -6,6 +6,8 @@ author: 刘亚林
 categories: ["经济学"]
 ---
 
+> 本文为原始笔记。[阅读《产业组织理论》对应章节](/books/industrial-organization/chapters/08-hotelling-pricing-location.html)
+
 一家垄断企业多开一家冰淇淋店，什么时候能多卖冰淇淋，什么时候只能让每份卖得更贵？讲义第 1.5.1 节先证明所有门店应当同价，再求出两种情形的分界点。
 
 ## 1. Observation (iii)　为什么所有店同价、销量相同？

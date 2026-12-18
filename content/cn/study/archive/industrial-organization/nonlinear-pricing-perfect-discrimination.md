@@ -6,6 +6,8 @@ author: 刘亚林
 categories: ["经济学"]
 ---
 
+> 本文为原始笔记。[阅读《产业组织理论》对应章节](/books/industrial-organization/chapters/05-nonlinear-pricing-perfect-discrimination.html)
+
 ## 1. 基本概念
 
 一级价格歧视（First-degree Price Discrimination），又称完美价格歧视（Perfect Price Discrimination），是指企业按照每位消费者对每一单位商品的最高支付意愿收费。

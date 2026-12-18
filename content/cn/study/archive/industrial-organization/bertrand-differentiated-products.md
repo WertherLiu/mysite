@@ -6,6 +6,8 @@ author: 刘亚林
 categories: ["经济学"]
 ---
 
+> 本文为原始笔记。[阅读《产业组织理论》对应章节](/books/industrial-organization/chapters/14-bertrand-differentiated-products.html)
+
 海滩两头各有一家冰淇淋店，都卖 10 元。左边的店涨到 12 元，还有人买吗？离左店近的人可能愿意多付 2 元，省得走到另一头。**降价只能吸引一部分顾客，这给两家店都留下了加价空间。**
 
 ## 1. 霍特林双寡头：降价能抢走多少顾客？

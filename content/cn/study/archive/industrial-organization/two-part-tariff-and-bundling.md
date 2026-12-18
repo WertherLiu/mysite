@@ -6,6 +6,8 @@ author: 刘亚林
 categories: ["经济学"]
 ---
 
+> 本文为原始笔记。[阅读《产业组织理论》对应章节](/books/industrial-organization/chapters/10-two-part-tariff-and-bundling.html)
+
 两部收费（Two-Part Tariff）和捆绑销售（Bundling）都是垄断企业常用的非线性定价工具，也常用于二级价格歧视：企业通过收费结构或商品组合引导消费者自我选择，而不必直接观察其类型。不过，并非所有采用这两种工具的情形都构成价格歧视。
 
 为什么两部收费可以实现社会最优，而捆绑销售可能产生无谓损失（Deadweight Loss, DWL）？关键在于定价是否扭曲了消费数量、市场参与或商品配置，而不是价格歧视的类别本身。

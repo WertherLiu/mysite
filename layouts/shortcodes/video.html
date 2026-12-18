@@ -1,0 +1,7 @@
+{{- $src := .Get "src" -}}
+{{- if not (or (hasPrefix $src "/videos/") (hasPrefix $src "https://")) -}}
+  {{- errorf "Use /videos/ or an HTTPS video URL at %s" .Position -}}
+{{- end -}}
+<video controls playsinline preload="metadata" style="max-width:100%" src="{{ $src }}"{{ with .Get "poster" }} poster="{{ . }}"{{ end }}>
+  <a href="{{ $src }}">下载视频</a>
+</video>

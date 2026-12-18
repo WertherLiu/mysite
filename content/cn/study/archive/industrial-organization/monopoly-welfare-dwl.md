@@ -6,6 +6,8 @@ author: 刘亚林
 categories: ["经济学"]
 ---
 
+> 本文为原始笔记。[阅读《产业组织理论》对应章节](/books/industrial-organization/chapters/03-monopoly-welfare-dwl.html)
+
 ## 1. 社会最优（Social Optimum）
 
 考虑单产品垄断市场，逆需求函数为 P(q)，边际成本恒为 c。逆需求曲线反映消费者按从高到低排列的支付意愿（Willingness to Pay, WTP）。

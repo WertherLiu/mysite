@@ -12,6 +12,14 @@ footnotereturnlinkcontents = "↩"
 [module.hugoVersion]
   min = "0.147.9"
 
+# Preserve the original public URLs of the first photo album.
+[[module.mounts]]
+  source = "static"
+  target = "static"
+[[module.mounts]]
+  source = "static/images/Posts/2026-11-02-Halloween"
+  target = "static/image/Posts/2026-11-02-Halloween"
+
 [outputs]
   home = ["HTML", "RSS"]
   section = ["HTML", "RSS"]
@@ -101,7 +109,7 @@ footnotereturnlinkcontents = "↩"
 
     [[languages.en.menu.main]]
       name = "Article"
-      url = "/article/"
+      url = "/paper/"
       weight = 4
 
     [[languages.en.menu.main]]
@@ -113,6 +121,7 @@ footnotereturnlinkcontents = "↩"
       name = "Book"
       url = "/books/intimate-relationships/"
       weight = 6
+      params = { shared = true }
 
   [languages.cn]
     languageName = "中文"
@@ -131,6 +140,7 @@ footnotereturnlinkcontents = "↩"
 
     [languages.cn.permalinks]
       posts = ":year/:month/:day/:slug/"
+      study = "/study/:slugorcontentbasename/"
 
     [[languages.cn.menu.main]]
       name = "首页"

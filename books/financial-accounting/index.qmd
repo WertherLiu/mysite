@@ -27,4 +27,4 @@
 
 - [期中复习题目](chapters/13-accounting-midterm-review.qmd)
 
-[返回个人网站 · 学习—经济学](/study/)
+[返回个人网站 · 学习—经济学](https://yalinliu.org/study/)

@@ -6,6 +6,8 @@ author: 刘亚林
 categories: ["经济学"]
 ---
 
+> 本文为原始笔记。[阅读《产业组织理论》对应章节](/books/industrial-organization/chapters/15-sequential-price-competition.html)
+
 在 Stackelberg 数量竞争中，先决定产量的企业具有先发优势。如果把决策变量换成价格，谁先行动更有利？在讲义的差异化产品模型中，两家企业先后定价可以缓解价格竞争，而后定价的一方能够获得更高的利润。
 
 ## 1. 模型设定与逆向归纳

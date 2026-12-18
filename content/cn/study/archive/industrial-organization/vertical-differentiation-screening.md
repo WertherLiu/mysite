@@ -6,6 +6,8 @@ author: 刘亚林
 categories: ["经济学"]
 ---
 
+> 本文为原始笔记。[阅读《产业组织理论》对应章节](/books/industrial-organization/chapters/06-vertical-differentiation-screening.html)
+
 同一架飞机上，假如头等舱与经济舱同价，人人都想坐头等舱。但乘客愿意为升级多付多少钱，却因人而异。航空公司如果改善经济舱，固然可以多收一点票价，也可能让原本愿意买头等舱的乘客觉得升级不值。**设计经济舱时，企业还要考虑头等舱能卖多少钱。**
 
 这就是纵向差异化（vertical differentiation）。给定相同价格，消费者对质量的排序一致。横向差异化（horizontal differentiation）则允许排序不同，例如同价的红色和蓝色 T 恤，各有人偏爱。

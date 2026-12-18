@@ -6,6 +6,8 @@ author: 刘亚林
 categories: ["经济学"]
 ---
 
+> 本文为原始笔记。[阅读《产业组织理论》对应章节](/books/industrial-organization/chapters/16-personalized-pricing-under-competition.html)
+
 垄断企业如果知道每位消费者的支付意愿，就可以实施完全价格歧视，获取更多消费者剩余。那么，两家相互竞争的企业都能针对每位顾客单独报价，会发生什么？讲义第 2.5 节利用霍特林模型发现，个性化定价可能加剧竞争，使企业利润下降、消费者福利提高。
 
 ## 1. 从统一定价到个性化定价

@@ -3,14 +3,12 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 import json
-import re
 import shutil
-import hashlib
 
 ROOT = Path('books/industrial-organization')
 OUTPUT = ROOT / 'docs'
 DEST = Path('static/books/industrial-organization')
-STUDY = Path('content/cn/study')
+ARCHIVE = Path('content/cn/study/archive/industrial-organization')
 BOOK_LINK = '/books/industrial-organization/'
 
 class Page(HTMLParser):
@@ -28,20 +26,6 @@ class Page(HTMLParser):
             self.images.append(a['src'])
         if 'math' in a.get('class', '').split():
             self.math += 1
-
-def update_index(text, items):
-    start, tail = text.split('### 微观经济学\n', 1)
-    micro, end = tail.split('\n### 宏观经济学', 1)
-    ids = {x['id'] for x in items}
-    kept = [line for line in micro.splitlines() if not any(f'"{i}.md"' in line for i in ids)]
-    if BOOK_LINK not in micro:
-        kept.insert(1, '1. 2026-12-18 [产业组织理论（Industrial Organization）](' + BOOK_LINK + ')')
-    n = 0
-    for i, line in enumerate(kept):
-        if re.match(r'^\d+\. ', line):
-            n += 1
-            kept[i] = re.sub(r'^\d+\. ', f'{n}. ', line)
-    return start + '### 微观经济学\n' + '\n'.join(kept).rstrip() + '\n\n### 宏观经济学' + end
 
 def main():
     items = json.loads((ROOT / 'source-map.json').read_text(encoding='utf-8'))
@@ -62,23 +46,15 @@ def main():
             path = unquote(urlsplit(link).path)
             if not urlsplit(link).scheme and (path.endswith('.svg') or (path.endswith('.html') and not path.startswith('/'))):
                 assert (page.parent / path).is_file(), f'Broken chapter resource in {page}: {link}'
+        note = ARCHIVE / (item['id'] + '.md')
+        assert BOOK_LINK + page.relative_to(OUTPUT).as_posix() in note.read_text(encoding='utf-8'), note
+    for source in (ROOT / 'chapters').glob('*.qmd'):
+        assert (OUTPUT / 'chapters' / source.with_suffix('.html').name).is_file(), source
     for svg in (ROOT / 'assets').glob('*.svg'):
         assert (OUTPUT / 'assets' / svg.name).is_file(), f'Missing figure {svg}'
-    index = STUDY / '_index.md'
-    old = index.read_text(encoding='utf-8')
-    # Before the initial publication, check that articles did not change after compilation.
-    if BOOK_LINK not in old:
-        for item in items:
-            data = (STUDY / (item['id'] + '.md')).read_bytes()
-            sha = hashlib.sha1(b'blob ' + str(len(data)).encode() + b'\0' + data).hexdigest()
-            assert sha == item['original_sha'], f'Original article changed: {item["id"]}'
-    new = update_index(old, items)
-    assert BOOK_LINK in new
-    # Preserve all original posts at their URLs; only the study index is consolidated.
     if DEST.exists():
         shutil.rmtree(DEST)
     shutil.copytree(OUTPUT, DEST)
-    index.write_text(new, encoding='utf-8')
     print(f'Validated and published {len(items)} chapters and {len(list((ROOT / "assets").glob("*.svg")))} SVG figures.')
 
 if __name__ == '__main__':

@@ -6,6 +6,8 @@ author: 刘亚林
 categories: ["经济学"]
 ---
 
+> 本文为原始笔记。[阅读《产业组织理论》对应章节](/books/industrial-organization/chapters/02-lerner-index.html)
+
 ## 1. Lerner’s Index（勒纳指数）
 
 勒纳指数衡量企业价格偏离边际成本的相对程度，是市场势力（Market Power）的一个指标。

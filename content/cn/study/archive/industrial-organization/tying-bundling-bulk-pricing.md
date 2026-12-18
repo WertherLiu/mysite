@@ -6,6 +6,8 @@ author: 刘亚林
 categories: ["经济学"]
 ---
 
+> 本文为原始笔记。[阅读《产业组织理论》对应章节](/books/industrial-organization/chapters/11-tying-bundling-bulk-pricing.html)
+
 买打印机时，以下三种安排有什么区别？
 
 - 打印机只能使用指定品牌的墨盒，这是**搭售（Tying）**。

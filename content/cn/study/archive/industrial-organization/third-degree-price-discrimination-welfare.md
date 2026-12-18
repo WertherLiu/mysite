@@ -6,6 +6,8 @@ author: 刘亚林
 categories: ["经济学"]
 ---
 
+> 本文为原始笔记。[阅读《产业组织理论》对应章节](/books/industrial-organization/chapters/04-third-degree-price-discrimination-welfare.html)
+
 ## 1. 研究问题
 
 三级价格歧视（Third-degree Price Discrimination），又称 Group Pricing，允许垄断企业按照消费者的可观察特征划分市场，并对不同群体制定不同价格。
