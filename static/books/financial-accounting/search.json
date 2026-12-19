@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "财务会计",
     "section": "",
-    "text": "前言\n本书由个人网站“学习—经济学”栏目中的 13 篇财务会计学习笔记整理而成，保留原有案例、会计分录、公式及中英文术语，按知识体系重新编排。内容采用课程中的简化教学口径，适用于财务会计课程学习与期中复习。",
+    "text": "前言\n本书由个人网站“学习—经济学”栏目中的 14 篇财务会计学习笔记整理而成，保留原有案例、会计分录、公式及中英文术语，按知识体系重新编排。内容采用课程中的简化教学口径，适用于财务会计课程学习与期中复习。",
     "crumbs": [
       "前言"
     ]
@@ -35,6 +35,16 @@
     "title": "财务会计",
     "section": "商品流通与存货会计",
     "text": "商品流通与存货会计\n\n财务会计中的商品流通企业（Merchandising Company）\n财务会计中的永续盘存制与定期盘存制（Inventory Systems）\n财务会计中的 FOB Shipping Point 与 FOB Destination\n财务会计中的购货折扣条款及隐含融资成本（Purchase Discounts Terms）\n财务会计中的销货退回与折让（Sales Returns and Allowances）\n财务会计中的成本与市价孰低法（Lower-of-Cost-or-Market）",
+    "crumbs": [
+      "前言"
+    ]
+  },
+  {
+    "objectID": "index.html#固定资产与折旧",
+    "href": "index.html#固定资产与折旧",
+    "title": "财务会计",
+    "section": "固定资产与折旧",
+    "text": "固定资产与折旧\n\n双倍余额递减法（Double-Declining Balance Method）",
     "crumbs": [
       "前言"
     ]
@@ -765,69 +775,113 @@
     ]
   },
   {
+    "objectID": "chapters/double-declining-balance.html",
+    "href": "chapters/double-declining-balance.html",
+    "title": "13  双倍余额递减法（Double-Declining Balance Method）",
+    "section": "",
+    "text": "13.1 为什么前期多提折旧？\n一台设备预计使用五年，直线法每年计提 21,000 美元。为什么用双倍余额递减法（DDB），第一年的折旧却是 47,160 美元，超过了 21,000 的两倍？\n“双倍”指折旧率翻倍。两种方法用来乘这个比率的金额也不同。\n假设一台设备刚投入使用时产量较高，后来随着磨损和技术更新，每年能提供的服务逐渐减少。如果企业预计设备带来的经济利益也按这种方式递减，前期多分摊成本、后期少分摊成本，就能让折旧费用与各期受益情况更好地匹配。\n双倍余额递减法用一个固定比率实现这种分配。设预计使用年限为 \\(n\\) 年，年初账面价值为 \\(B_t\\)，即资产原价减去截至上年末的累计折旧（Accumulated Depreciation）。调整残值前，当年折旧额为\n\\[\nD_t=B_t\\times\\frac{2}{n}.\n\\]\n每年计提折旧后，剩下的账面价值就是下一年的计算基数。以五年为例，每年提取年初账面价值的 40%，留下 60%。因此，在触及残值限制前，下一年的折旧额也是上一年的 60%。",
+    "crumbs": [
+      "固定资产与折旧",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>双倍余额递减法（Double-Declining Balance Method）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/double-declining-balance.html#课件例题五年的折旧怎么算",
+    "href": "chapters/double-declining-balance.html#课件例题五年的折旧怎么算",
+    "title": "13  双倍余额递减法（Double-Declining Balance Method）",
+    "section": "13.2 课件例题：五年的折旧怎么算？",
+    "text": "13.2 课件例题：五年的折旧怎么算？\nCH10 课件中的设备原价为 117,900 美元，预计残值（Salvage Value）为 12,900 美元，预计使用五年。五年合计应分摊的成本为 \\(117{,}900-12{,}900=105{,}000\\) 美元。\n第一年（2007 年），直线法将可折旧成本平均分为五份，双倍余额递减法则从设备原价起算。\n\\[\n\\begin{aligned}\n\\text{Straight-line} &= (117{,}900-12{,}900)\\times 20\\% = 21{,}000,\\\\\n\\text{DDB} &= 117{,}900\\times 40\\% = 47{,}160.\n\\end{aligned}\n\\]\n第二年（2008 年），上年已计提的 47,160 美元要从原价中扣除。年初账面价值为 \\(117{,}900-47{,}160=70{,}740\\) 美元，折旧率仍为 40%，当年计提 \\(70{,}740\\times40\\%=28{,}296\\) 美元。\n下表按课件逐年取整，金额单位为美元。沿着最后一列往下看，每一行的期末余额都会转入下一行的期初。\n\n\n\n年份\n期初账面价值\n当年折旧\n累计折旧\n期末账面价值\n\n\n\n\n2007\n117,900\n47,160\n47,160\n70,740\n\n\n2008\n70,740\n28,296\n75,456\n42,444\n\n\n2009\n42,444\n16,978\n92,434\n25,466\n\n\n2010\n25,466\n10,186\n102,620\n15,280\n\n\n2011\n15,280\n2,380\n105,000\n12,900",
+    "crumbs": [
+      "固定资产与折旧",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>双倍余额递减法（Double-Declining Balance Method）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/double-declining-balance.html#最后一年的-plug-是怎么算出来的",
+    "href": "chapters/double-declining-balance.html#最后一年的-plug-是怎么算出来的",
+    "title": "13  双倍余额递减法（Double-Declining Balance Method）",
+    "section": "13.3 最后一年的 Plug 是怎么算出来的？",
+    "text": "13.3 最后一年的 Plug 是怎么算出来的？\n2011 年初还剩 15,280 美元。如果照常乘以 40%，折旧额就是 6,112 美元，期末只剩 9,168 美元，低于预计残值 12,900 美元。\n课件把最后一年的折旧额标为 Plug（倒挤数）。已知期末要保留的残值，就可以倒推出当年还能计提多少折旧。\n\\[\nD_{2011}=15{,}280-12{,}900=\\boxed{2{,}380}.\n\\]\n也可以从累计折旧核对。五年应计提 105,000 美元，前四年已经计提 102,620 美元，恰好还差 2,380 美元。\n残值的作用是限制折旧总额。 常规计算时直接用期初账面价值乘以折旧率，无需先扣残值。每年计算后都要检查，计提折旧是否会使账面价值低于残值。",
+    "crumbs": [
+      "固定资产与折旧",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>双倍余额递减法（Double-Declining Balance Method）</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/double-declining-balance.html#对利润有什么影响",
+    "href": "chapters/double-declining-balance.html#对利润有什么影响",
+    "title": "13  双倍余额递减法（Double-Declining Balance Method）",
+    "section": "13.4 对利润有什么影响？",
+    "text": "13.4 对利润有什么影响？\n本例中，双倍余额递减法前两年共计提 75,456 美元，直线法同期计提 42,000 美元。假设折旧直接计入当期费用，其他条件相同，采用双倍余额递减法会使前两年的税前利润合计少 33,456 美元。后三年这部分差额会逐步抵消，两种方法五年的折旧总额都是 105,000 美元。",
+    "crumbs": [
+      "固定资产与折旧",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>双倍余额递减法（Double-Declining Balance Method）</span>"
+    ]
+  },
+  {
     "objectID": "chapters/13-accounting-midterm-review.html",
     "href": "chapters/13-accounting-midterm-review.html",
-    "title": "13  期中复习题目",
+    "title": "14  期中复习题目",
     "section": "",
-    "text": "13.1 题目（Transaction Cases）\n本题根据财务会计复习课件《Review for MIDI》第2页的 Transaction 案例整理。要求根据13笔交易编制 Journal（日记账）、Ledger（分类账）和 Income Statement（利润表）。\n以下金额单位均为千（Thousands）。\n原题将第1–2笔归为 Financing Activities，第3–4笔归为 Investing Activities，第5–13笔列在 Operating Activities 下。该分组不等同于正式现金流量表分类；例如现金股利通常可列入筹资活动。\n解题假设： 公司期初各账户余额为零；第3、4笔假定为现金购买；采用永续盘存制，简化生产成本结转，不单列在产品账户；不考虑题目未给出的折旧、应计利息或其他期末调整。",
+    "text": "14.1 题目（Transaction Cases）\n本题根据财务会计复习课件《Review for MIDI》第2页的 Transaction 案例整理。要求根据13笔交易编制 Journal（日记账）、Ledger（分类账）和 Income Statement（利润表）。\n以下金额单位均为千（Thousands）。\n原题将第1–2笔归为 Financing Activities，第3–4笔归为 Investing Activities，第5–13笔列在 Operating Activities 下。该分组不等同于正式现金流量表分类；例如现金股利通常可列入筹资活动。\n解题假设： 公司期初各账户余额为零；第3、4笔假定为现金购买；采用永续盘存制，简化生产成本结转，不单列在产品账户；不考虑题目未给出的折旧、应计利息或其他期末调整。",
     "crumbs": [
       "综合复习",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>期中复习题目</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>期中复习题目</span>"
     ]
   },
   {
     "objectID": "chapters/13-accounting-midterm-review.html#题目transaction-cases",
     "href": "chapters/13-accounting-midterm-review.html#题目transaction-cases",
-    "title": "13  期中复习题目",
+    "title": "14  期中复习题目",
     "section": "",
     "text": "No.\nTransaction（原题交易内容）\n\n\n\n\n1\nShareholders invest 3,200 to start a business.\n\n\n2\nThe company borrows 5,100 from the bank for six months.\n\n\n3\nPurchases PPE for 5,700.\n\n\n4\nPurchases land for 150.\n\n\n5\nPurchases raw materials for 2,400, pays 1,600 in cash, and will pay the balance next year.\n\n\n6\nProduces finished goods valued at 3,600, consuming raw materials costing 2,400 and paying labor costs of 1,200 in cash.\n\n\n7\nMakes revenue of 4,300 with COGS of 3,100; receives cash of 3,000 and will receive the balance next year.\n\n\n8\nPays 150 in cash for next year’s purchase of raw materials.\n\n\n9\nPays administrative expenses of 150 and selling expenses of 250 in cash.\n\n\n10\nPays research and development expenses of 50 in cash.\n\n\n11\nPays bank interest of 130 in cash.\n\n\n12\nPays income taxes of 100 in cash.\n\n\n13\nPays cash dividends of 100.",
     "crumbs": [
       "综合复习",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>期中复习题目</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>期中复习题目</span>"
     ]
   },
   {
     "objectID": "chapters/13-accounting-midterm-review.html#journal日记账",
     "href": "chapters/13-accounting-midterm-review.html#journal日记账",
-    "title": "13  期中复习题目",
-    "section": "13.2 Journal（日记账）",
-    "text": "13.2 Journal（日记账）\n\n\n\nNo.\nAccount Title\nDebit\nCredit\n\n\n\n\n1\nCash\n3,200\n\n\n\n\nShare Capital\n\n3,200\n\n\n2\nCash\n5,100\n\n\n\n\nShort-term Notes Payable\n\n5,100\n\n\n3\nProperty, Plant and Equipment (excluding land)\n5,700\n\n\n\n\nCash\n\n5,700\n\n\n4\nLand\n150\n\n\n\n\nCash\n\n150\n\n\n5\nRaw Materials Inventory\n2,400\n\n\n\n\nCash\n\n1,600\n\n\n\nAccounts Payable\n\n800\n\n\n6\nFinished Goods Inventory\n3,600\n\n\n\n\nRaw Materials Inventory\n\n2,400\n\n\n\nCash\n\n1,200\n\n\n7(a)\nCash\n3,000\n\n\n\n\nAccounts Receivable\n1,300\n\n\n\n\nSales Revenue\n\n4,300\n\n\n7(b)\nCost of Goods Sold\n3,100\n\n\n\n\nFinished Goods Inventory\n\n3,100\n\n\n8\nAdvances to Suppliers (Prepaid Expenses)\n150\n\n\n\n\nCash\n\n150\n\n\n9\nAdministrative Expenses\n150\n\n\n\n\nSelling Expenses\n250\n\n\n\n\nCash\n\n400\n\n\n10\nResearch and Development Expenses\n50\n\n\n\n\nCash\n\n50\n\n\n11\nInterest Expense\n130\n\n\n\n\nCash\n\n130\n\n\n12\nIncome Tax Expense\n100\n\n\n\n\nCash\n\n100\n\n\n13\nDividends\n100\n\n\n\n\nCash\n\n100\n\n\n\nTotal\n28,480\n28,480\n\n\n\n\n13.2.1 关键交易解析\n\nTransaction 6：生产产品。 原材料成本 2,400 与直接人工成本 1,200 共同构成产成品成本 3,600。人工成本在此计入存货，而不是直接确认为当期费用。为简化分录，省略 Work in Process（在产品）中间账户。\nTransaction 7：销售商品。 永续盘存制下须同时记录销售收入和销售成本。即使有 1,300 尚未收到，也应确认全部销售收入 4,300；销售成本 3,100 从产成品存货转入 COGS。\nTransaction 8：预付采购款。 150 对应下一年的原材料采购，应确认为预付资产（Advances to Suppliers），不是本期费用。\nTransaction 13：支付股利。 Dividends 是向股东分配利润，不属于费用，不影响本期净利润。",
+    "title": "14  期中复习题目",
+    "section": "14.2 Journal（日记账）",
+    "text": "14.2 Journal（日记账）\n\n\n\nNo.\nAccount Title\nDebit\nCredit\n\n\n\n\n1\nCash\n3,200\n\n\n\n\nShare Capital\n\n3,200\n\n\n2\nCash\n5,100\n\n\n\n\nShort-term Notes Payable\n\n5,100\n\n\n3\nProperty, Plant and Equipment (excluding land)\n5,700\n\n\n\n\nCash\n\n5,700\n\n\n4\nLand\n150\n\n\n\n\nCash\n\n150\n\n\n5\nRaw Materials Inventory\n2,400\n\n\n\n\nCash\n\n1,600\n\n\n\nAccounts Payable\n\n800\n\n\n6\nFinished Goods Inventory\n3,600\n\n\n\n\nRaw Materials Inventory\n\n2,400\n\n\n\nCash\n\n1,200\n\n\n7(a)\nCash\n3,000\n\n\n\n\nAccounts Receivable\n1,300\n\n\n\n\nSales Revenue\n\n4,300\n\n\n7(b)\nCost of Goods Sold\n3,100\n\n\n\n\nFinished Goods Inventory\n\n3,100\n\n\n8\nAdvances to Suppliers (Prepaid Expenses)\n150\n\n\n\n\nCash\n\n150\n\n\n9\nAdministrative Expenses\n150\n\n\n\n\nSelling Expenses\n250\n\n\n\n\nCash\n\n400\n\n\n10\nResearch and Development Expenses\n50\n\n\n\n\nCash\n\n50\n\n\n11\nInterest Expense\n130\n\n\n\n\nCash\n\n130\n\n\n12\nIncome Tax Expense\n100\n\n\n\n\nCash\n\n100\n\n\n13\nDividends\n100\n\n\n\n\nCash\n\n100\n\n\n\nTotal\n28,480\n28,480\n\n\n\n\n14.2.1 关键交易解析\n\nTransaction 6：生产产品。 原材料成本 2,400 与直接人工成本 1,200 共同构成产成品成本 3,600。人工成本在此计入存货，而不是直接确认为当期费用。为简化分录，省略 Work in Process（在产品）中间账户。\nTransaction 7：销售商品。 永续盘存制下须同时记录销售收入和销售成本。即使有 1,300 尚未收到，也应确认全部销售收入 4,300；销售成本 3,100 从产成品存货转入 COGS。\nTransaction 8：预付采购款。 150 对应下一年的原材料采购，应确认为预付资产（Advances to Suppliers），不是本期费用。\nTransaction 13：支付股利。 Dividends 是向股东分配利润，不属于费用，不影响本期净利润。",
     "crumbs": [
       "综合复习",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>期中复习题目</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>期中复习题目</span>"
     ]
   },
   {
     "objectID": "chapters/13-accounting-midterm-review.html#ledger分类账",
     "href": "chapters/13-accounting-midterm-review.html#ledger分类账",
-    "title": "13  期中复习题目",
-    "section": "13.3 Ledger（分类账）",
-    "text": "13.3 Ledger（分类账）\n以下为结账前分类账，括号内为交易编号。Dr. 表示借方余额，Cr. 表示贷方余额。\n\n13.3.1 Assets（资产）\n\n\n\n\n\n\n\n\n\nAccount\nDebit postings\nCredit postings\nEnding Balance\n\n\n\n\nCash\n3,200 (1); 5,100 (2); 3,000 (7)\n5,700 (3); 150 (4); 1,600 (5); 1,200 (6); 150 (8); 400 (9); 50 (10); 130 (11); 100 (12); 100 (13)\n1,720 Dr.\n\n\nAccounts Receivable\n1,300 (7)\n—\n1,300 Dr.\n\n\nRaw Materials Inventory\n2,400 (5)\n2,400 (6)\n0\n\n\nFinished Goods Inventory\n3,600 (6)\n3,100 (7)\n500 Dr.\n\n\nAdvances to Suppliers\n150 (8)\n—\n150 Dr.\n\n\nPPE (excluding land)\n5,700 (3)\n—\n5,700 Dr.\n\n\nLand\n150 (4)\n—\n150 Dr.\n\n\nTotal Assets\n\n\n9,520\n\n\n\n以 Cash 的 T-account 为例：\n\n\n\nDebit\nCredit\n\n\n\n\n3,200\n5,700\n\n\n5,100\n150\n\n\n3,000\n1,600\n\n\n\n1,200\n\n\n\n150\n\n\n\n400\n\n\n\n50\n\n\n\n130\n\n\n\n100\n\n\n\n100\n\n\n11,300\n9,580\n\n\nEnding balance: 1,720 Dr.\n\n\n\n\n\n\n13.3.2 Liabilities（负债）\n\n\n\nAccount\nDebit postings\nCredit postings\nEnding Balance\n\n\n\n\nShort-term Notes Payable\n—\n5,100 (2)\n5,100 Cr.\n\n\nAccounts Payable\n—\n800 (5)\n800 Cr.\n\n\nTotal Liabilities\n\n\n5,900\n\n\n\n\n\n13.3.3 Stockholders’ Equity（股东权益）\n\n\n\nAccount\nDebit postings\nCredit postings\nEnding Balance\n\n\n\n\nShare Capital\n—\n3,200 (1)\n3,200 Cr.\n\n\nDividends\n100 (13)\n—\n100 Dr.\n\n\n\n\n\n13.3.4 Revenue（收入）\n\n\n\nAccount\nDebit postings\nCredit postings\nEnding Balance\n\n\n\n\nSales Revenue\n—\n4,300 (7)\n4,300 Cr.\n\n\n\n\n\n13.3.5 Expenses（费用）\n\n\n\nAccount\nDebit postings\nCredit postings\nEnding Balance\n\n\n\n\nCost of Goods Sold\n3,100 (7)\n—\n3,100 Dr.\n\n\nAdministrative Expenses\n150 (9)\n—\n150 Dr.\n\n\nSelling Expenses\n250 (9)\n—\n250 Dr.\n\n\nResearch and Development Expenses\n50 (10)\n—\n50 Dr.\n\n\nInterest Expense\n130 (11)\n—\n130 Dr.\n\n\nIncome Tax Expense\n100 (12)\n—\n100 Dr.\n\n\nTotal Expenses\n3,780\n\n3,780 Dr.\n\n\n\n试算平衡（Trial Balance）：借方余额合计为 9,520 + 100 + 3,780 = 13,400；贷方余额合计为 5,900 + 3,200 + 4,300 = 13,400。",
+    "title": "14  期中复习题目",
+    "section": "14.3 Ledger（分类账）",
+    "text": "14.3 Ledger（分类账）\n以下为结账前分类账，括号内为交易编号。Dr. 表示借方余额，Cr. 表示贷方余额。\n\n14.3.1 Assets（资产）\n\n\n\n\n\n\n\n\n\nAccount\nDebit postings\nCredit postings\nEnding Balance\n\n\n\n\nCash\n3,200 (1); 5,100 (2); 3,000 (7)\n5,700 (3); 150 (4); 1,600 (5); 1,200 (6); 150 (8); 400 (9); 50 (10); 130 (11); 100 (12); 100 (13)\n1,720 Dr.\n\n\nAccounts Receivable\n1,300 (7)\n—\n1,300 Dr.\n\n\nRaw Materials Inventory\n2,400 (5)\n2,400 (6)\n0\n\n\nFinished Goods Inventory\n3,600 (6)\n3,100 (7)\n500 Dr.\n\n\nAdvances to Suppliers\n150 (8)\n—\n150 Dr.\n\n\nPPE (excluding land)\n5,700 (3)\n—\n5,700 Dr.\n\n\nLand\n150 (4)\n—\n150 Dr.\n\n\nTotal Assets\n\n\n9,520\n\n\n\n以 Cash 的 T-account 为例：\n\n\n\nDebit\nCredit\n\n\n\n\n3,200\n5,700\n\n\n5,100\n150\n\n\n3,000\n1,600\n\n\n\n1,200\n\n\n\n150\n\n\n\n400\n\n\n\n50\n\n\n\n130\n\n\n\n100\n\n\n\n100\n\n\n11,300\n9,580\n\n\nEnding balance: 1,720 Dr.\n\n\n\n\n\n\n14.3.2 Liabilities（负债）\n\n\n\nAccount\nDebit postings\nCredit postings\nEnding Balance\n\n\n\n\nShort-term Notes Payable\n—\n5,100 (2)\n5,100 Cr.\n\n\nAccounts Payable\n—\n800 (5)\n800 Cr.\n\n\nTotal Liabilities\n\n\n5,900\n\n\n\n\n\n14.3.3 Stockholders’ Equity（股东权益）\n\n\n\nAccount\nDebit postings\nCredit postings\nEnding Balance\n\n\n\n\nShare Capital\n—\n3,200 (1)\n3,200 Cr.\n\n\nDividends\n100 (13)\n—\n100 Dr.\n\n\n\n\n\n14.3.4 Revenue（收入）\n\n\n\nAccount\nDebit postings\nCredit postings\nEnding Balance\n\n\n\n\nSales Revenue\n—\n4,300 (7)\n4,300 Cr.\n\n\n\n\n\n14.3.5 Expenses（费用）\n\n\n\nAccount\nDebit postings\nCredit postings\nEnding Balance\n\n\n\n\nCost of Goods Sold\n3,100 (7)\n—\n3,100 Dr.\n\n\nAdministrative Expenses\n150 (9)\n—\n150 Dr.\n\n\nSelling Expenses\n250 (9)\n—\n250 Dr.\n\n\nResearch and Development Expenses\n50 (10)\n—\n50 Dr.\n\n\nInterest Expense\n130 (11)\n—\n130 Dr.\n\n\nIncome Tax Expense\n100 (12)\n—\n100 Dr.\n\n\nTotal Expenses\n3,780\n\n3,780 Dr.\n\n\n\n试算平衡（Trial Balance）：借方余额合计为 9,520 + 100 + 3,780 = 13,400；贷方余额合计为 5,900 + 3,200 + 4,300 = 13,400。",
     "crumbs": [
       "综合复习",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>期中复习题目</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>期中复习题目</span>"
     ]
   },
   {
     "objectID": "chapters/13-accounting-midterm-review.html#income-statement利润表",
     "href": "chapters/13-accounting-midterm-review.html#income-statement利润表",
-    "title": "13  期中复习题目",
-    "section": "13.4 Income Statement（利润表）",
-    "text": "13.4 Income Statement（利润表）\n采用多步式利润表（Multi-step Income Statement）。\n\n\n\nItems\nAmount (Thousands)\n\n\n\n\nSales Revenue（销售收入）\n4,300\n\n\nLess: Cost of Goods Sold（销售成本）\n(3,100)\n\n\nGross Profit（毛利润）\n1,200\n\n\nOperating Expenses（营业费用）\n\n\n\nAdministrative Expenses\n(150)\n\n\nSelling Expenses\n(250)\n\n\nResearch and Development Expenses\n(50)\n\n\nTotal Operating Expenses\n(450)\n\n\nOperating Income（营业利润）\n750\n\n\nLess: Interest Expense\n(130)\n\n\nIncome Before Tax（税前利润）\n620\n\n\nLess: Income Tax Expense\n(100)\n\n\nNet Income（净利润）\n520\n\n\n\n\n\n\nProfitability Ratio\nCalculation\nResult\n\n\n\n\nGross Profit Margin（毛利率）\n1,200 ÷ 4,300\n27.91%\n\n\nOperating Profit Margin（营业利润率）\n750 ÷ 4,300\n17.44%\n\n\nNet Profit Margin（净利率）\n520 ÷ 4,300\n12.09%",
+    "title": "14  期中复习题目",
+    "section": "14.4 Income Statement（利润表）",
+    "text": "14.4 Income Statement（利润表）\n采用多步式利润表（Multi-step Income Statement）。\n\n\n\nItems\nAmount (Thousands)\n\n\n\n\nSales Revenue（销售收入）\n4,300\n\n\nLess: Cost of Goods Sold（销售成本）\n(3,100)\n\n\nGross Profit（毛利润）\n1,200\n\n\nOperating Expenses（营业费用）\n\n\n\nAdministrative Expenses\n(150)\n\n\nSelling Expenses\n(250)\n\n\nResearch and Development Expenses\n(50)\n\n\nTotal Operating Expenses\n(450)\n\n\nOperating Income（营业利润）\n750\n\n\nLess: Interest Expense\n(130)\n\n\nIncome Before Tax（税前利润）\n620\n\n\nLess: Income Tax Expense\n(100)\n\n\nNet Income（净利润）\n520\n\n\n\n\n\n\nProfitability Ratio\nCalculation\nResult\n\n\n\n\nGross Profit Margin（毛利率）\n1,200 ÷ 4,300\n27.91%\n\n\nOperating Profit Margin（营业利润率）\n750 ÷ 4,300\n17.44%\n\n\nNet Profit Margin（净利率）\n520 ÷ 4,300\n12.09%",
     "crumbs": [
       "综合复习",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>期中复习题目</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>期中复习题目</span>"
     ]
   },
   {
     "objectID": "chapters/13-accounting-midterm-review.html#会计恒等式验证accounting-equation",
     "href": "chapters/13-accounting-midterm-review.html#会计恒等式验证accounting-equation",
-    "title": "13  期中复习题目",
-    "section": "13.5 会计恒等式验证（Accounting Equation）",
-    "text": "13.5 会计恒等式验证（Accounting Equation）\n期初留存收益为零，期末 Retained Earnings = Net Income − Dividends = 520 − 100 = 420。\n\n\n\n\n\n\n\n\n\nAssets\nAmount\nLiabilities & Equity\nAmount\n\n\n\n\nCash\n1,720\nShort-term Notes Payable\n5,100\n\n\nAccounts Receivable\n1,300\nAccounts Payable\n800\n\n\nInventory\n500\nShare Capital\n3,200\n\n\nAdvances to Suppliers\n150\nRetained Earnings\n420\n\n\nPPE (excluding land)\n5,700\n\n\n\n\nLand\n150\n\n\n\n\nTotal Assets\n9,520\nTotal Liabilities & Equity\n9,520\n\n\n\nAssets = Liabilities + Stockholders’ Equity，即 9,520 = 5,900 + 3,620，会计恒等式成立。\n补充说明： 若13笔交易严格按题目顺序发生，第6笔结束后现金余额暂为 −350，意味着存在资金周转缺口。题目没有提供额外融资记录，因此不自行增加融资分录，保留原题数据。期末现金余额仍为 1,720。",
+    "title": "14  期中复习题目",
+    "section": "14.5 会计恒等式验证（Accounting Equation）",
+    "text": "14.5 会计恒等式验证（Accounting Equation）\n期初留存收益为零，期末 Retained Earnings = Net Income − Dividends = 520 − 100 = 420。\n\n\n\n\n\n\n\n\n\nAssets\nAmount\nLiabilities & Equity\nAmount\n\n\n\n\nCash\n1,720\nShort-term Notes Payable\n5,100\n\n\nAccounts Receivable\n1,300\nAccounts Payable\n800\n\n\nInventory\n500\nShare Capital\n3,200\n\n\nAdvances to Suppliers\n150\nRetained Earnings\n420\n\n\nPPE (excluding land)\n5,700\n\n\n\n\nLand\n150\n\n\n\n\nTotal Assets\n9,520\nTotal Liabilities & Equity\n9,520\n\n\n\nAssets = Liabilities + Stockholders’ Equity，即 9,520 = 5,900 + 3,620，会计恒等式成立。\n补充说明： 若13笔交易严格按题目顺序发生，第6笔结束后现金余额暂为 −350，意味着存在资金周转缺口。题目没有提供额外融资记录，因此不自行增加融资分录，保留原题数据。期末现金余额仍为 1,720。",
     "crumbs": [
       "综合复习",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>期中复习题目</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>期中复习题目</span>"
     ]
   }
 ]
