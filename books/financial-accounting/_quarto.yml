@@ -30,6 +30,9 @@ book:
         - chapters/10-purchase-discounts.qmd
         - chapters/11-sales-returns-allowances.qmd
         - chapters/12-lower-of-cost-or-market.qmd
+    - part: "固定资产与折旧"
+      chapters:
+        - chapters/double-declining-balance.qmd
     - part: "综合复习"
       chapters:
         - chapters/13-accounting-midterm-review.qmd

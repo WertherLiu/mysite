@@ -1,6 +1,6 @@
 # 前言 {.unnumbered}
 
-本书由个人网站“学习—经济学”栏目中的 13 篇财务会计学习笔记整理而成，保留原有案例、会计分录、公式及中英文术语，按知识体系重新编排。内容采用课程中的简化教学口径，适用于财务会计课程学习与期中复习。
+本书由个人网站“学习—经济学”栏目中的 14 篇财务会计学习笔记整理而成，保留原有案例、会计分录、公式及中英文术语，按知识体系重新编排。内容采用课程中的简化教学口径，适用于财务会计课程学习与期中复习。
 
 ## 会计基础
 
@@ -22,6 +22,10 @@
 - [财务会计中的购货折扣条款及隐含融资成本（Purchase Discounts Terms）](chapters/10-purchase-discounts.qmd)
 - [财务会计中的销货退回与折让（Sales Returns and Allowances）](chapters/11-sales-returns-allowances.qmd)
 - [财务会计中的成本与市价孰低法（Lower-of-Cost-or-Market）](chapters/12-lower-of-cost-or-market.qmd)
+
+## 固定资产与折旧
+
+- [双倍余额递减法（Double-Declining Balance Method）](chapters/double-declining-balance.qmd)
 
 ## 综合复习
 
