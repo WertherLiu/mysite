@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>1&nbsp; 经济学中的弹性（Elasticity）：直觉、导数与应用 – 产业组织理论</title>
+<title>1&nbsp; 弹性（Elasticity） – 产业组织理论</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -119,7 +119,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="展开或折叠侧边栏导航" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/01-elasticity.html">垄断企业行为（Monopoly Behaviors）</a></li><li class="breadcrumb-item"><a href="../chapters/01-elasticity.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">经济学中的弹性（Elasticity）：直觉、导数与应用</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/01-elasticity.html">垄断企业行为（Monopoly Behaviors）</a></li><li class="breadcrumb-item"><a href="../chapters/01-elasticity.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">弹性（Elasticity）</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="搜索" onclick="window.quartoOpenSearch();">
@@ -159,7 +159,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/01-elasticity.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">经济学中的弹性（Elasticity）：直觉、导数与应用</span></span></a>
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">弹性（Elasticity）</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -272,20 +272,21 @@ window.Quarto = {
     <h2 id="toc-title">目录</h2>
    
   <ul class="collapse">
-  <li><a href="#弹性的定义与经济学直觉" id="toc-弹性的定义与经济学直觉" class="nav-link active" data-scroll-target="#弹性的定义与经济学直觉"><span class="header-section-number">1.1</span> 弹性的定义与经济学直觉</a></li>
-  <li><a href="#弹性与导数的区别" id="toc-弹性与导数的区别" class="nav-link" data-scroll-target="#弹性与导数的区别"><span class="header-section-number">1.2</span> 弹性与导数的区别</a></li>
-  <li><a href="#弹性的经济学应用" id="toc-弹性的经济学应用" class="nav-link" data-scroll-target="#弹性的经济学应用"><span class="header-section-number">1.3</span> 弹性的经济学应用</a></li>
-  <li><a href="#弹性与对数函数" id="toc-弹性与对数函数" class="nav-link" data-scroll-target="#弹性与对数函数"><span class="header-section-number">1.4</span> 弹性与对数函数</a></li>
-  <li><a href="#总结" id="toc-总结" class="nav-link" data-scroll-target="#总结"><span class="header-section-number">1.5</span> 总结</a></li>
+  <li><a href="#弹性的定义" id="toc-弹性的定义" class="nav-link active" data-scroll-target="#弹性的定义"><span class="header-section-number">1.1</span> 弹性的定义</a></li>
+  <li><a href="#弹性的经济学直觉" id="toc-弹性的经济学直觉" class="nav-link" data-scroll-target="#弹性的经济学直觉"><span class="header-section-number">1.2</span> 弹性的经济学直觉</a></li>
+  <li><a href="#弹性与导数的区别" id="toc-弹性与导数的区别" class="nav-link" data-scroll-target="#弹性与导数的区别"><span class="header-section-number">1.3</span> 弹性与导数的区别</a></li>
+  <li><a href="#一些例子" id="toc-一些例子" class="nav-link" data-scroll-target="#一些例子"><span class="header-section-number">1.4</span> 一些例子</a></li>
+  <li><a href="#弹性的经济学应用" id="toc-弹性的经济学应用" class="nav-link" data-scroll-target="#弹性的经济学应用"><span class="header-section-number">1.5</span> 弹性的经济学应用</a></li>
+  <li><a href="#总结" id="toc-总结" class="nav-link" data-scroll-target="#总结"><span class="header-section-number">1.6</span> 总结</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/01-elasticity.html">垄断企业行为（Monopoly Behaviors）</a></li><li class="breadcrumb-item"><a href="../chapters/01-elasticity.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">经济学中的弹性（Elasticity）：直觉、导数与应用</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/01-elasticity.html">垄断企业行为（Monopoly Behaviors）</a></li><li class="breadcrumb-item"><a href="../chapters/01-elasticity.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">弹性（Elasticity）</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">经济学中的弹性（Elasticity）：直觉、导数与应用</span></h1>
+<h1 class="title"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">弹性（Elasticity）</span></h1>
 </div>
 
 
@@ -302,15 +303,72 @@ window.Quarto = {
 </header>
 
 
-<p><em>对应讲义：第 1.1.1 节。</em></p>
-<section id="弹性的定义与经济学直觉" class="level2" data-number="1.1">
-<h2 data-number="1.1" class="anchored" data-anchor-id="弹性的定义与经济学直觉"><span class="header-section-number">1.1</span> 弹性的定义与经济学直觉</h2>
-<p>弹性（Elasticity）衡量一个经济变量对另一个变量变化的相对敏感程度。设 y = f(x)，且 x、y 非零，则点弹性定义为：</p>
-<p><span class="math display">\[
+<section id="弹性的定义" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="弹性的定义"><span class="header-section-number">1.1</span> 弹性的定义</h2>
+<p>弹性（Elasticity）衡量一个经济变量对另一个变量变化的相对敏感程度。它回答的问题是：<strong>当 x 增加 1% 时，y 大约变化百分之几？</strong></p>
+<p>弹性最一般的定义：设 y = f(x)，且 x、y 非零，则点弹性定义为： <span class="math display">\[
 \varepsilon_{y,x}=\lim_{\Delta x\to 0}\frac{\Delta y/y}{\Delta x/x}=\frac{dy}{dx}\frac{x}{y}
 \]</span></p>
-<p>它回答的问题是：<strong>当 x 增加 1% 时，y 大约变化百分之几？</strong></p>
-<p>例如，某商品的需求价格弹性为 -2，意味着其他条件不变时，价格上涨 1%，需求量大约下降 2%。这是局部近似，并非对任意幅度的价格变化都精确成立。</p>
+<p>如果考虑单产品企业面对的需求函数 Q(p)，其中 p 是价格，Q(p) 是该价格下的需求量。在 p &gt; 0、Q(p) &gt; 0 且需求函数可微时，定义价格弹性函数为： <span class="math display">\[
+\boxed{\epsilon(p)=Q'(p)\frac{p}{Q(p)}=\frac{dQ}{dp}\frac{p}{Q(p)}=\frac{dQ/Q}{dp/p}=\frac{d\log Q(p)}{d\log p}}
+\]</span></p>
+<p>强调以下四点：</p>
+<ol type="1">
+<li><strong>符号约定。</strong> 需求曲线通常向下倾斜，因此需求价格弹性通常为负数。在不会引起歧义时，经济学家常用其绝对值表示弹性的大小。下文以带符号的 ε(p) 为默认定义。</li>
+<li><strong>弹性是价格的函数。</strong> 上述四种表达形式完全等价，并且都依赖于所考察的价格 p。不能在没有给出价格或其他条件的情况下，将一般需求曲线的弹性视为固定常数。</li>
+<li><strong>经济学直觉。</strong> 若某价格 p 处的 ε(p) = -2，则在该价格附近，价格上涨（下降）1%，需求量大约下降（上涨）2%。绝对值越大，需求越富有弹性。</li>
+<li><strong>弹性也可表示为数量的函数。</strong> 当需求函数存在反函数 P(q) = Q⁻¹(q) 时，价格与需求量一一对应。因此，可以用对应的价格来定义数量 q 处的需求价格弹性：</li>
+</ol>
+<p><span class="math display">\[
+\epsilon(P(q))=Q'(P(q))\frac{P(q)}{q}
+\]</span></p>
+<p>​ 如果反函数在该点可微且导数非零，由反函数求导法则还可以得到：</p>
+<p><span class="math display">\[
+\epsilon(P(q))=\frac{P(q)}{qP'(q)}
+\]</span></p>
+<p>​ 注意：这里的 ε(P(q)) 仍然是<strong>需求量对价格的弹性</strong>，只是改用数量标记需求曲线上的位置，而不是把因变量与 自变量互换。逆需求中价格对数量的弹性为上述弹性的倒数（在倒数存在时）。</p>
+</section>
+<section id="弹性的经济学直觉" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="弹性的经济学直觉"><span class="header-section-number">1.2</span> 弹性的经济学直觉</h2>
+<p>注意弹性给出的是局部近似，并非对任意幅度的价格变化都精确成立。假设某商品的需求函数为：[ Q= ]。假设初始价格为 10 元，需求量为 1。我们比较利用弹性预测的结果与实际结果：</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>价格上涨幅度</th>
+<th>弹性预测的需求量变化</th>
+<th>实际需求量变化</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0.1%</td>
+<td>−0.2%</td>
+<td>−0.1997%</td>
+</tr>
+<tr class="even">
+<td>1%</td>
+<td>−2%</td>
+<td>−1.97%</td>
+</tr>
+<tr class="odd">
+<td>10%</td>
+<td>−20%</td>
+<td>−17.36%</td>
+</tr>
+<tr class="even">
+<td>50%</td>
+<td>−100%</td>
+<td>−55.56%</td>
+</tr>
+<tr class="odd">
+<td>100%</td>
+<td>−200%</td>
+<td>−75%</td>
+</tr>
+</tbody>
+</table>
+<p>可以发现，价格变化越大，利用弹性直接预测产生的误差就越大。</p>
+<p>弹性刻画经济主体调整行为的相对强度。替代品的可获得性、商品在预算中的占比以及调整时间等因素，均可能影响需求价格弹性。</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -341,31 +399,7 @@ window.Quarto = {
 </tr>
 </tbody>
 </table>
-<p>弹性刻画经济主体调整行为的相对强度。替代品的可获得性、商品在预算中的占比以及调整时间等因素，均可能影响需求价格弹性。</p>
-<section id="产业组织理论中的需求价格弹性definition-1.1" class="level3" data-number="1.1.1">
-<h3 data-number="1.1.1" class="anchored" data-anchor-id="产业组织理论中的需求价格弹性definition-1.1"><span class="header-section-number">1.1.1</span> 产业组织理论中的需求价格弹性（Definition 1.1）</h3>
-<p>按照 Chen Lyu 的《Lecture Notes on Industrial Organization》第 5 页（讲义印刷页码，PDF 第 4 页），考虑单产品企业面对的需求函数 Q(p)，其中 p 是价格，Q(p) 是该价格下的需求量。在 p &gt; 0、Q(p) &gt; 0 且需求函数可微时，定义价格弹性函数为：</p>
-<p><span class="math display">\[
-\boxed{\epsilon(p)=Q'(p)\frac{p}{Q(p)}=\frac{dQ}{dp}\frac{p}{Q(p)}=\frac{dQ/Q}{dp/p}=\frac{d\log Q(p)}{d\log p}}
-\]</span></p>
-<p>讲义强调以下四点：</p>
-<ol type="1">
-<li><strong>符号约定。</strong> 需求曲线通常向下倾斜，因此需求价格弹性通常为负数。在不会引起歧义时，经济学家常用其绝对值表示弹性的大小。下文以带符号的 ε(p) 为默认定义。</li>
-<li><strong>弹性是价格的函数。</strong> 上述四种表达形式完全等价，并且都依赖于所考察的价格 p。不能在没有给出价格或其他条件的情况下，将一般需求曲线的弹性视为固定常数。</li>
-<li><strong>经济学直觉。</strong> 若某价格 p 处的 ε(p) = -2，则在该价格附近，价格上涨（下降）1%，需求量大约下降（上涨）2%。绝对值越大，需求越富有弹性。这里的百分比解释是局部的一阶近似。</li>
-<li><strong>弹性也可表示为数量的函数。</strong> 当需求函数存在反函数 P(q) = Q⁻¹(q) 时，价格与需求量一一对应。因此，可以用对应的价格来定义数量 q 处的需求价格弹性：</li>
-</ol>
-<p><span class="math display">\[
-\epsilon(P(q))=Q'(P(q))\frac{P(q)}{q}
-\]</span></p>
-<p>如果反函数在该点可微且导数非零，由反函数求导法则还可以得到（作为补充推导）：</p>
-<p><span class="math display">\[
-\epsilon(P(q))=\frac{P(q)}{qP'(q)}
-\]</span></p>
-<p>注意：这里的 ε(P(q)) 仍然是<strong>需求量对价格的弹性</strong>，只是改用数量标记需求曲线上的位置，而不是把因变量与自变量互换。逆需求中价格对数量的弹性为上述弹性的倒数（在倒数存在时）。</p>
-</section>
-<section id="需求弹性的分类" class="level3" data-number="1.1.2">
-<h3 data-number="1.1.2" class="anchored" data-anchor-id="需求弹性的分类"><span class="header-section-number">1.1.2</span> 需求弹性的分类</h3>
+<p>需求弹性可以进行以下分类：</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -408,62 +442,16 @@ window.Quarto = {
 </tbody>
 </table>
 </section>
-</section>
-<section id="弹性与导数的区别" class="level2" data-number="1.2">
-<h2 data-number="1.2" class="anchored" data-anchor-id="弹性与导数的区别"><span class="header-section-number">1.2</span> 弹性与导数的区别</h2>
+<section id="弹性与导数的区别" class="level2" data-number="1.3">
+<h2 data-number="1.3" class="anchored" data-anchor-id="弹性与导数的区别"><span class="header-section-number">1.3</span> 弹性与导数的区别</h2>
 <p>导数衡量绝对变化率：</p>
 <p><span class="math display">\[
 \frac{dy}{dx}=\lim_{\Delta x\to0}\frac{\Delta y}{\Delta x}
 \]</span></p>
 <p>弹性衡量相对变化率之比：</p>
-<p><span class="math display">\[
-\boxed{\varepsilon_{y,x}=\frac{dy}{dx}\cdot\frac{x}{y}}
-\]</span></p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>比较维度</th>
-<th>导数</th>
-<th>弹性</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>衡量对象</td>
-<td>绝对变化率</td>
-<td>相对变化率</td>
-</tr>
-<tr class="even">
-<td>回答的问题</td>
-<td>x 增加一个单位，y 变化多少单位？</td>
-<td>x 增加 1%，y 变化百分之几？</td>
-</tr>
-<tr class="odd">
-<td>量纲</td>
-<td>通常有量纲</td>
-<td>无量纲</td>
-</tr>
-<tr class="even">
-<td>是否受计量单位改变影响</td>
-<td>通常受影响</td>
-<td>不受纯比例单位换算影响</td>
-</tr>
-<tr class="odd">
-<td>经济学含义</td>
-<td>边际效应</td>
-<td>相对敏感程度</td>
-</tr>
-</tbody>
-</table>
-<p><strong>弹性是经过相对尺度标准化的导数。</strong></p>
-<section id="为什么不能仅比较导数" class="level3" data-number="1.2.1">
-<h3 data-number="1.2.1" class="anchored" data-anchor-id="为什么不能仅比较导数"><span class="header-section-number">1.2.1</span> 为什么不能仅比较导数？</h3>
-<p>考虑两个假设市场：</p>
+<p>$$ </p>
+<p>$$</p>
+<p><strong>弹性是经过相对尺度标准化的导数。</strong>既然已经有了导数的概念，为什么还需要弹性？让我们考虑两个假设市场：</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -505,11 +493,54 @@ window.Quarto = {
 </tr>
 </tbody>
 </table>
-<p>汽车价格上涨 0.1%，需求量下降 1%；手机价格上涨 2%，需求量下降 0.1%。两者的绝对变化率相同，但相对敏感程度明显不同。</p>
+<p>汽车价格上涨 0.1%，需求量下降 1%；手机价格上涨 2%，需求量下降 0.1%。两者的绝对变化相同，但相对敏感程度明显不同。因此导数有量纲，</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>比较维度</th>
+<th>导数</th>
+<th>弹性</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>衡量对象</td>
+<td>绝对变化率</td>
+<td>相对变化率</td>
+</tr>
+<tr class="even">
+<td>回答的问题</td>
+<td>x 增加一个单位，y 变化多少单位？</td>
+<td>x 增加 1%，y 变化百分之几？</td>
+</tr>
+<tr class="odd">
+<td>量纲</td>
+<td>通常有量纲</td>
+<td>无量纲</td>
+</tr>
+<tr class="even">
+<td>是否受计量单位改变影响</td>
+<td>通常受影响</td>
+<td>不受纯比例单位换算影响</td>
+</tr>
+<tr class="odd">
+<td>经济学含义</td>
+<td>边际效应</td>
+<td>相对敏感程度</td>
+</tr>
+</tbody>
+</table>
 </section>
-<section id="线性需求斜率恒定不意味着弹性恒定example-1.2-part-1" class="level3" data-number="1.2.2">
-<h3 data-number="1.2.2" class="anchored" data-anchor-id="线性需求斜率恒定不意味着弹性恒定example-1.2-part-1"><span class="header-section-number">1.2.2</span> 线性需求：斜率恒定不意味着弹性恒定（Example 1.2, Part 1）</h3>
-<p>讲义首先考虑一般形式的线性需求函数，其中 a、b 均为正数：</p>
+<section id="一些例子" class="level2" data-number="1.4">
+<h2 data-number="1.4" class="anchored" data-anchor-id="一些例子"><span class="header-section-number">1.4</span> 一些例子</h2>
+<section id="线性需求函数" class="level3" data-number="1.4.1">
+<h3 data-number="1.4.1" class="anchored" data-anchor-id="线性需求函数"><span class="header-section-number">1.4.1</span> 线性需求函数</h3>
+<p>首先考虑一般形式的线性需求函数，其中 a、b 均为正数：</p>
 <p><span class="math display">\[
 Q(p)=a-bp,\qquad 0&lt;p&lt;a/b
 \]</span></p>
@@ -517,7 +548,7 @@ Q(p)=a-bp,\qquad 0&lt;p&lt;a/b
 <p><span class="math display">\[
 \epsilon(p)=(-b)\frac{p}{a-bp}=-\frac{bp}{a-bp}
 \]</span></p>
-<p>弹性的绝对值及其关于价格的导数为（第二式为补充推导）：</p>
+<p>弹性的绝对值及其关于价格的导数为：</p>
 <p><span class="math display">\[
 |\epsilon(p)|=\frac{bp}{a-bp},\qquad \frac{d|\epsilon(p)|}{dp}=\frac{ab}{(a-bp)^2}&gt;0
 \]</span></p>
@@ -529,55 +560,12 @@ Q(p)=a-bp,\qquad 0&lt;p&lt;a/b
 <p><span class="math display">\[
 |\epsilon(p)|=1\iff p=\frac{a}{2b},\quad Q(p)=\frac{a}{2}
 \]</span></p>
-<p>讲义指出，许多常见的需求函数具有与此类似的弹性特征，但这不是所有需求函数必须满足的性质。下面的恒定弹性需求就是反例。</p>
-<p>例如，取 a = 100、b = 2，则 Q(p) = 100 − 2p：</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: right;">价格 P</th>
-<th style="text-align: right;">需求量 Q</th>
-<th style="text-align: right;">导数 dQ/dP</th>
-<th style="text-align: right;">价格弹性</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: right;">10</td>
-<td style="text-align: right;">80</td>
-<td style="text-align: right;">-2</td>
-<td style="text-align: right;">-0.25</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">20</td>
-<td style="text-align: right;">60</td>
-<td style="text-align: right;">-2</td>
-<td style="text-align: right;">-0.67</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">25</td>
-<td style="text-align: right;">50</td>
-<td style="text-align: right;">-2</td>
-<td style="text-align: right;">-1</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">30</td>
-<td style="text-align: right;">40</td>
-<td style="text-align: right;">-2</td>
-<td style="text-align: right;">-1.5</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">40</td>
-<td style="text-align: right;">20</td>
-<td style="text-align: right;">-2</td>
-<td style="text-align: right;">-4</td>
-</tr>
-</tbody>
-</table>
+<p>许多常见的需求函数具有与此类似的弹性特征（但这不是所有需求函数必须满足的性质）。</p>
 <p>经济学直觉：在高价格、低需求量的位置，同样的绝对价格变化占原价格的比例更小，而同样的绝对数量变化占原需求量的比例更大。因此，即便导数不变，弹性仍然会改变。</p>
 </section>
-<section id="恒定弹性需求demand-of-constant-elasticityexample-1.2-part-2" class="level3" data-number="1.2.3">
-<h3 data-number="1.2.3" class="anchored" data-anchor-id="恒定弹性需求demand-of-constant-elasticityexample-1.2-part-2"><span class="header-section-number">1.2.3</span> 恒定弹性需求（Demand of Constant Elasticity，Example 1.2, Part 2）</h3>
-<p>讲义中的第二种需求函数是负指数幂函数：</p>
+<section id="恒定弹性需求demand-of-constant-elasticity" class="level3" data-number="1.4.2">
+<h3 data-number="1.4.2" class="anchored" data-anchor-id="恒定弹性需求demand-of-constant-elasticity"><span class="header-section-number">1.4.2</span> 恒定弹性需求（Demand of Constant Elasticity）</h3>
+<p>考虑负指数幂函数：</p>
 <p><span class="math display">\[
 Q(p)=ap^{-b},\qquad a&gt;0,\quad b&gt;0,\quad p&gt;0
 \]</span></p>
@@ -594,53 +582,12 @@ Q'(p)=-abp^{-b-1}
 <p><span class="math display">\[
 \log Q(p)=\log a-b\log p,\qquad \frac{d\log Q(p)}{d\log p}=-b
 \]</span></p>
-<p>两类函数的比较：</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>比较维度</th>
-<th>线性需求</th>
-<th>恒定弹性需求</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>函数形式</td>
-<td>Q(p) = a − bp</td>
-<td>Q(p) = ap⁻ᵇ</td>
-</tr>
-<tr class="even">
-<td>导数</td>
-<td>恒为 −b</td>
-<td>随价格变化</td>
-</tr>
-<tr class="odd">
-<td>价格弹性</td>
-<td>−bp/(a − bp)</td>
-<td>恒为 −b</td>
-</tr>
-<tr class="even">
-<td>价格变化时的相对敏感程度</td>
-<td>随价格上升而增大</td>
-<td>保持不变</td>
-</tr>
-</tbody>
-</table>
-<p><strong>线性需求的导数恒定，但弹性不恒定；恒定弹性需求的弹性恒定，但导数不恒定。</strong> 这一对照也解释了为什么经济学家经常采用幂函数形式建模：它允许直接使用参数 b 表示需求的价格敏感程度。</p>
-</section>
-<section id="点弹性与弧弹性" class="level3" data-number="1.2.4">
-<h3 data-number="1.2.4" class="anchored" data-anchor-id="点弹性与弧弹性"><span class="header-section-number">1.2.4</span> 点弹性与弧弹性</h3>
-<p>点弹性适用于某一点附近的微小变化。若研究两个不同价格之间的较大变化，可以采用中点法计算弧弹性（Arc Elasticity）：</p>
-<p><span class="math display">\[
-\varepsilon_{\mathrm{arc}}=\frac{(Q_2-Q_1)/[(Q_1+Q_2)/2]}{(P_2-P_1)/[(P_1+P_2)/2]}
-\]</span></p>
-<p>中点法的优点在于交换起点与终点不会改变计算结果。</p>
 </section>
 </section>
-<section id="弹性的经济学应用" class="level2" data-number="1.3">
-<h2 data-number="1.3" class="anchored" data-anchor-id="弹性的经济学应用"><span class="header-section-number">1.3</span> 弹性的经济学应用</h2>
-<section id="企业定价与销售收入" class="level3" data-number="1.3.1">
-<h3 data-number="1.3.1" class="anchored" data-anchor-id="企业定价与销售收入"><span class="header-section-number">1.3.1</span> 企业定价与销售收入</h3>
+<section id="弹性的经济学应用" class="level2" data-number="1.5">
+<h2 data-number="1.5" class="anchored" data-anchor-id="弹性的经济学应用"><span class="header-section-number">1.5</span> 弹性的经济学应用</h2>
+<section id="企业定价与销售收入" class="level3" data-number="1.5.1">
+<h3 data-number="1.5.1" class="anchored" data-anchor-id="企业定价与销售收入"><span class="header-section-number">1.5.1</span> 企业定价与销售收入</h3>
 <p>设企业的销售收入（Total Revenue）为：</p>
 <p><span class="math display">\[
 TR=P Q(P)
@@ -678,115 +625,15 @@ TR=P Q(P)
 </table>
 <p>收入最大化并不等于利润最大化，后者还必须考虑成本。</p>
 </section>
-<section id="税收归宿tax-incidence" class="level3" data-number="1.3.2">
-<h3 data-number="1.3.2" class="anchored" data-anchor-id="税收归宿tax-incidence"><span class="header-section-number">1.3.2</span> 税收归宿（Tax Incidence）</h3>
-<p>在标准竞争市场、初始无税均衡附近，考虑小额单位税，设供给价格弹性为 εs，需求价格弹性为 εd：</p>
-<p><span class="math display">\[
-\text{消费者承担比例}=\frac{\varepsilon_s}{\varepsilon_s+|\varepsilon_d|}
-\]</span></p>
-<p><span class="math display">\[
-\text{生产者承担比例}=\frac{|\varepsilon_d|}{\varepsilon_s+|\varepsilon_d|}
-\]</span></p>
-<p><strong>相对缺乏弹性的一方通常承担更多税收负担</strong>，因为其调整交易数量的能力较弱。法律规定由哪一方缴税，并不直接决定最终的经济税负分配。</p>
 </section>
-<section id="常见弹性及其用途" class="level3" data-number="1.3.3">
-<h3 data-number="1.3.3" class="anchored" data-anchor-id="常见弹性及其用途"><span class="header-section-number">1.3.3</span> 常见弹性及其用途</h3>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>弹性</th>
-<th>衡量对象</th>
-<th>应用</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Price Elasticity of Demand</td>
-<td>需求量对自身价格</td>
-<td>企业定价、税收归宿</td>
-</tr>
-<tr class="even">
-<td>Price Elasticity of Supply</td>
-<td>供给量对自身价格</td>
-<td>生产决策、税收归宿</td>
-</tr>
-<tr class="odd">
-<td>Income Elasticity</td>
-<td>需求量对收入</td>
-<td>区分正常品与劣等品</td>
-</tr>
-<tr class="even">
-<td>Cross-price Elasticity</td>
-<td>某商品需求量对其他商品价格</td>
-<td>判断替代品与互补品</td>
-</tr>
-<tr class="odd">
-<td>Labor Supply Elasticity</td>
-<td>劳动供给对工资</td>
-<td>劳动经济学与税收政策</td>
-</tr>
-<tr class="even">
-<td>Elasticity of Substitution</td>
-<td>要素投入比例对相对边际替代率的反应</td>
-<td>生产理论与经济增长</td>
-</tr>
-<tr class="odd">
-<td>Intertemporal Elasticity of Substitution</td>
-<td>跨期消费比例对跨期相对价格的反应</td>
-<td>宏观经济学与跨期消费决策</td>
-</tr>
-</tbody>
-</table>
-</section>
-</section>
-<section id="弹性与对数函数" class="level2" data-number="1.4">
-<h2 data-number="1.4" class="anchored" data-anchor-id="弹性与对数函数"><span class="header-section-number">1.4</span> 弹性与对数函数</h2>
-<p>当 x、y 均为正且函数可微时，根据链式法则：</p>
-<p><span class="math display">\[
-\boxed{\varepsilon_{y,x}=\frac{d\ln y}{d\ln x}=\frac{dy}{dx}\frac{x}{y}}
-\]</span></p>
-<p><strong>弹性就是对数空间中的导数。</strong></p>
-<section id="双对数回归模型log-log-model" class="level3" data-number="1.4.1">
-<h3 data-number="1.4.1" class="anchored" data-anchor-id="双对数回归模型log-log-model"><span class="header-section-number">1.4.1</span> 双对数回归模型（Log-Log Model）</h3>
-<p><span class="math display">\[
-\ln Y=\alpha+\beta\ln X+u
-\]</span></p>
-<p>在条件均值的对数模型中，若误差项满足相应的条件均值假设，β 可解释为条件弹性：X 增加 1% 时，预测的几何均值大约变化 β%。这一关系是否具有因果含义，仍取决于识别假设；它也不自动等于原始尺度算术条件均值的弹性。</p>
-<p>对于确定性的幂函数 Y = AX^β，弹性恒等于 β。若 X 精确增加 1%，Y 的精确百分比变化为：</p>
-<p><span class="math display">\[
-100\big[(1.01)^\beta-1\big]\%
-\]</span></p>
-</section>
-<section id="cobb-douglas-生产函数" class="level3" data-number="1.4.2">
-<h3 data-number="1.4.2" class="anchored" data-anchor-id="cobb-douglas-生产函数"><span class="header-section-number">1.4.2</span> Cobb-Douglas 生产函数</h3>
-<p><span class="math display">\[
-Y=AK^\alpha L^\beta
-\]</span></p>
-<p>取对数后：</p>
-<p><span class="math display">\[
-\ln Y=\ln A+\alpha\ln K+\beta\ln L
-\]</span></p>
-<p>其他投入保持不变时：</p>
-<p><span class="math display">\[
-\varepsilon_{Y,K}=\frac{\partial\ln Y}{\partial\ln K}=\alpha,\qquad \varepsilon_{Y,L}=\frac{\partial\ln Y}{\partial\ln L}=\beta
-\]</span></p>
-<p>因此，资本和劳动的指数分别表示资本产出弹性与劳动产出弹性。</p>
-</section>
-</section>
-<section id="总结" class="level2" data-number="1.5">
-<h2 data-number="1.5" class="anchored" data-anchor-id="总结"><span class="header-section-number">1.5</span> 总结</h2>
+<section id="总结" class="level2" data-number="1.6">
+<h2 data-number="1.6" class="anchored" data-anchor-id="总结"><span class="header-section-number">1.6</span> 总结</h2>
 <ul>
 <li>数学层面：弹性是相对变化率之比，也是正变量对数空间中的导数。</li>
 <li>经济学层面：弹性衡量经济主体对外部变量变化的相对敏感程度。</li>
 <li>应用层面：弹性消除了纯比例计量单位的影响，便于跨市场和变量比较，并广泛应用于定价、税收、生产理论和实证研究。</li>
 </ul>
 <p>如果说导数是边际分析（Marginal Analysis）的数学工具，那么弹性就是相对敏感性分析的数学工具。</p>
-<p><strong>课程参考：</strong> Chen Lyu, <em>Lecture Notes on Industrial Organization</em>, November 16, 2026, Chapter 1, §1.1.1, p.&nbsp;5（PDF 第 4 页），Definition 1.1、Remarks about elasticity、Example 1.2。第 1.1 节与第 2.2–2.3 节依据该讲义整理，反函数求导、单调性推导及单位弹性位置为补充推导；其余内容保留自原笔记。</p>
 
 
 </section>
