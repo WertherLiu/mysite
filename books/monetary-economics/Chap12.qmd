@@ -1,5 +1,7 @@
 # How Central Banks Set Interest Rates: The ECB
 
+[中文版](https://yalinliu.org/books/monetary-economics-zh/Chap12.html) · [Study](https://yalinliu.org/en/study/)
+
 ## The Early Years: M3 Reference Value
 
 The ECB’s *Monthly Bulletin* of January 1999 described its monetary policy strategy as follows:
@@ -121,7 +123,7 @@ As with the Federal Reserve, the **deposit rate has become the ECB’s key inter
 
 Since its introduction in 2019, the ESTER reference interest rate has been a little bit below the deposit facility rate. Banks will not make short-term loans at below the deposit facility rate, but non-bank financial institutions (who do not have access to the deposit facility) may be willing to do so.
 
-Today, the deposit facility rate is 3.5%, the MRO rate is 3.65%, and the marginal lending facility rate is 3.9%. In current circumstances, the MRO rate and the marginal lending rate are of little importance (unless you have a “tracker” mortgage rate linked to the MRO).
+In the lecture example, the deposit facility rate is 3.5%, the MRO rate is 3.65%, and the marginal lending facility rate is 3.9%. With abundant reserves, the MRO rate and the marginal lending rate are of little importance (unless you have a “tracker” mortgage rate linked to the MRO).
 
 ## Low Inflation and Pre-Pandemic ECB Policy
 

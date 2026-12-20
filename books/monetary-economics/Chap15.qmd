@@ -1,5 +1,7 @@
 # Quantitative Easing
 
+[中文版](https://yalinliu.org/books/monetary-economics-zh/Chap15.html) · [Study](https://yalinliu.org/en/study/)
+
 ## What is QE and How Is It Implemented?
 
 We have already made references to Quantitative Easing (QE):
@@ -11,21 +13,17 @@ But we did not say what QE was. While the term “QE” is widely used in popula
 
 QE is simply **large scale open market operations involving asset purchases by central banks**. The purchases are paid for via credits to reserve accounts of commercial banks.
 
-Typically, central banks announce a set schedule of asset purchases that they are going to undertake. For example, the Fed may say they are going to purchase $50 billion of Treasury securities each month for a period. Let’s take a look at how QE programmes have affected the balance sheets of the Fed and Euro-system.
+Typically, central banks announce a set schedule of asset purchases that they are going to undertake. For example, the Fed may say they are going to purchase \$50 billion of Treasury securities each month for a period. Let’s take a look at how QE programmes have affected the balance sheets of the Fed and Euro-system.
 
 ### The Fed’s QE
 
-The Federal Reserve first implemented a QE programme in late 2008 during the global financial crisis. From then until June 2010, they purchased $2.1 trillion dollars in mortgage-backed securities and US Treasury bonds. Further rounds of QE occurred November 2010 and June 2011, between September 2012 and October 2014 and during the global pandemic period.
+The Federal Reserve first implemented a QE programme in late 2008 during the global financial crisis. From then until June 2010, they purchased \$2.1 trillion dollars in mortgage-backed securities and US Treasury bonds. Further rounds of QE occurred November 2010 and June 2011, between September 2012 and October 2014 and during the global pandemic period.
 
 These asset purchases led to a huge increase in the Fed’s balance sheet relative to prior to 2008. The chart below illustrates how the Fed paid for these asset purchases. With each round of QE, there was a huge increase in the amounts that commercial banks held in reserve accounts with the Fed (denoted as “deposits of depository institutions” by the Fed).
 
 The Fed is now very gradually reducing its asset holdings, taking payment on maturing assets. It is not actively selling securities.
 
-*Figure 1. The Fed’s Assets*
-
 ![The Fed’s Assets](assets/part15/fig-15-01.jpg){#fig-ch15-01}
-
-*Figure 2. How the Fed Created Money via QE: currency in circulation, deposits of depository institutions, and Treasury balances .*
 
 ![How the Fed Created Money via QE](assets/part15/fig-15-02.jpg){#fig-ch15-02}
 
@@ -41,11 +39,7 @@ From March 2020 to March 2022, there was a “**Pandemic Emergency Purchase Prog
 
 Like the Fed, the Eurosystem is now very gradually reducing its asset holdings, taking payment on maturing assets and not actively selling securities.
 
-*Figure 3. The Eurosystem’s Assets, in millions of euros*
-
 ![The Eurosystem’s Assets](assets/part15/fig-15-03.jpg){#fig-ch15-03}
-
-*Figure 4. The Eurosystem’s Liabilities, in millions of euros*
 
 ![The Eurosystem’s Liabilities](assets/part15/fig-15-04.jpg){#fig-ch15-04}
 
@@ -96,15 +90,9 @@ This provides another channel through which central banks can influence yields o
 
 In actual markets, bond prices are not literally set by two curves crossing. Brokers continuously match buyers and sellers, and prices change from second to second. Nevertheless, the underlying principle remains: when demand to buy bonds is strong, brokers raise prices to induce investors to sell, and the resulting increase in bond prices reduces yields.
 
-*Figure 5. A Demand Curve for Bonds.*
-
 ![A Demand Curve for Bonds](assets/part15/fig-15-05.jpg){#fig-ch15-05}
 
-*Figure 6. Bond Prices Set by Supply and Demand .*
-
 ![Bond Prices Set by Supply and Demand](assets/part15/fig-15-06.jpg){#fig-ch15-06}
-
-*Figure 7. QE Increasing Bond Prices and Reducing Yields: an outward shift in demand*
 
 ![QE Increasing Bond Prices and Reducing Yields](assets/part15/fig-15-07.jpg){#fig-ch15-07}
 
@@ -120,8 +108,6 @@ The data points circled by the red line correspond to bond issues that were not 
 
 The striking result is that only bonds that were purchased by the ECB saw falling average yields. And the more the ECB bought, the more the yields fell.
 
-*Figure 8. How ECB Bond Purchases Affected Greek Bond Yields: changes in yields against ECB purchases as a percentage of each bond*
-
 ![How ECB Bond Purchases Affected Greek Bond Yields](assets/part15/fig-15-08.jpg){#fig-ch15-08}
 
 ### Evidence on the Effects of the Fed’s QE
@@ -132,7 +118,7 @@ Bernanke summarises the evidence on the impact of QE from Ihrig et al (2018) as 
 
 > “QE1 reduced the 10-year term premium by 34 basis points, the Maturity Extension Program reduced term premiums by an additional 28 basis points, and QE3 reduced term premiums yet more, by 31 basis points on announcement and more over time.”
 
-In other words, about $3.5 trillion dollars worth of money created to buy long-term bonds managed to reduce long-term yields by less than one percentage point. So while QE programmes can have an impact on interest rates, it is clear that it takes very large amounts of “money printing” in the form of QE to obtain a relatively small impact on long-term rates.
+In other words, about \$3.5 trillion dollars worth of money created to buy long-term bonds managed to reduce long-term yields by less than one percentage point. So while QE programmes can have an impact on interest rates, it is clear that it takes very large amounts of “money printing” in the form of QE to obtain a relatively small impact on long-term rates.
 
 ## QE-Related Myths and Controversies
 
@@ -155,7 +141,7 @@ Historical documents show that Ben Bernanke, the Fed chair who introduced QE, di
 
 Fed Economists **Joe Gagnon** stated on QE at the March 2009 FOMC Meeting:
 
-> “A memo circulated to the FOMC last December reviewed the economic literature on this question and reported that a Federal Reserve purchase of $500 billion of long-term Treasury securities could plausibly reduce the 10-year Treasury yield by 20 to 100 basis points. Such a purchase would also be expected to lower long-term private yields. Generally speaking, public and private long-term debt markets are closely linked, and correlations of changes in yields across these markets have historically been very high.”
+> “A memo circulated to the FOMC last December reviewed the economic literature on this question and reported that a Federal Reserve purchase of \$500 billion of long-term Treasury securities could plausibly reduce the 10-year Treasury yield by 20 to 100 basis points. Such a purchase would also be expected to lower long-term private yields. Generally speaking, public and private long-term debt markets are closely linked, and correlations of changes in yields across these markets have historically been very high.”
 
 **Dave Reifschneider** stated:
 

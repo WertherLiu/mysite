@@ -1,5 +1,7 @@
 # Banking Crises
 
+[中文版](https://yalinliu.org/books/monetary-economics-zh/Chap5.html) · [Study](https://yalinliu.org/en/study/)
+
 We have discussed how the banking system works and the role that banks play as financial intermediaries during “normal times.” Over the next few weeks, we are going to cover banking crisis. We will focus on how and why they happen, on how governments attempt to prevent them, and on policy options for dealing with them when they occur.
 
 ![A historical bank run.](assets/part5/fig-05-01.jpg){#fig-ch05-01}
@@ -212,7 +214,7 @@ Financial markets panicked.
 
 Faced with uncertainty about which institutions could survive to pay back their debts and which couldn’t, many financial markets effectively collapsed in the weeks and the months after Lehman brothers bankruptcy saw the world economy plunge into its worst recession since the 1930s.
 
-Around the world, authorities decided that they simply could not afford to let any more banks fail for fear of further disruptions. The US quickly passed the Troubled Assets Relief Programme bill, a $700 billion package of measures to restore stability to the banking system. Other countries also passed emergency measures.
+Around the world, authorities decided that they simply could not afford to let any more banks fail for fear of further disruptions. The US quickly passed the Troubled Assets Relief Programme bill, a \$700 billion package of measures to restore stability to the banking system. Other countries also passed emergency measures.
 
 ![The LIBOR–OIS spread during the global financial crisis.](assets/part5/fig-05-04.jpg){#fig-ch05-04}
 
@@ -310,7 +312,7 @@ These partial insurance schemes don’t really prevent bank runs. A similar part
 
 After the financial crisis, many governments made deposit guarantee schemes more generous, raising maximum amounts and eliminated the “partial” element of insured deposits.
 
-- In the US, deposits in individual accounts are now fully insured up to $250,000 and people can have multiple insured accounts. But this didn’t stop a run on SVB, who had large amounts of uninsured deposits from clients such as technology firms.
+- In the US, deposits in individual accounts are now fully insured up to \$250,000 and people can have multiple insured accounts. But this didn’t stop a run on SVB, who had large amounts of uninsured deposits from clients such as technology firms.
 - EU members all now provide full deposit insurance up to €100,000.
 
 #### Risks Due to Deposit Insurance 
@@ -406,3 +408,15 @@ BRRD set up a new body, the Single Resolution Board (SRB) with various powers to
 - The power to enforce FDIC-style “purchase and assumption” deals.
 
 In 2017, Banco Popular of Spain was declared “failing or likely to fail”. Shareholders and subordinated bondholders lost their money. The bank was sold to another bank (Santander) for one euro. Depositors were protected and no state money is used.
+
+## Worked example: following one mortgage payment
+
+Zhang buys a home for RMB 1 million with a 20% down payment. A 30-year amortising loan of RMB 800,000 at a nominal annual rate of 5% calls for 360 monthly payments. With $r=0.05/12$, each payment is
+
+$$
+A=\frac{800{,}000r}{1-(1+r)^{-360}}\approx 4{,}294.57.
+$$
+
+Suppose a special purpose vehicle buys 1,000 identical loans and issues 8,000 equal pass-through claims with face value RMB 100,000 each. Ignoring fees, defaults and prepayments, Li receives $1{,}000A/8{,}000$, or about RMB 536.82 in the first month. Roughly RMB 416.67 is interest and the remainder is a return of principal.
+
+If borrowers refinance, Li may recover principal sooner than expected just when reinvestment rates are low. If many borrowers default together, recoveries and guarantees determine the losses. Splitting the pool into many claims does not diversify away a common fall in house prices.

@@ -1,5 +1,7 @@
 # Long-Term Interest Rates: Bonds and the Expectations Theory
 
+[中文版](https://yalinliu.org/books/monetary-economics-zh/Chap13.html) · [Study](https://yalinliu.org/en/study/)
+
 We have discussed how central banks control short-term interest rates on sums that financial institutions lend and borrow at. These rates receive a huge amount of attention but economically they are not very important. The sums borrowed in these markets are small when compared with the amounts borrowed by businesses and governments via issuance of bonds or borrowing by households in the form of mortgages, car loans, credit card debt and so on.
 
 Check out the Fed’s “Selected Interest Rates” release. As of October 20, 2025,
@@ -33,7 +35,7 @@ The interest rates we will focus on in this lecture will be the interest rates a
 
 Bonds are a form of IOU issued by governments or corporations to people who provide them with money.
 
-An investor agrees to provide the bond issuer (e.g. the government) with a sum of money, say $100. This sum is called the principal.
+An investor agrees to provide the bond issuer (e.g. the government) with a sum of money, say \$100. This sum is called the principal.
 
 In return, the bond issuer provides the investor with a bond certificate that specifies how the money will be repaid. The terms of a bond contract specifies the length of time until the principal is repaid. This is known as the maturity of the bond. It may be that the final repayment exceeds the initial principal provided.
 
@@ -43,10 +45,10 @@ Bond certificates can generally be sold by the holder to other investors at any 
 
 ### Definition of Yield to Maturity
 
-Suppose you have $100 to invest. You decide to purchase a bond with price $100 that will pay you back $116 in five years time. Investors will tell you that your bond has a **yield to maturity of 3%** because
+Suppose you have \$100 to invest. You decide to purchase a bond with price \$100 that will pay you back \$116 in five years time. Investors will tell you that your bond has a **yield to maturity of about 3%** because
 
 $$
-\$100(1.03)^5 = \$116
+\$100(1.03)^5 \approx \$116
 $$
 
 The investment turns out the same as investing at an interest rate of 3% and re-investing the proceeds until five years time.
@@ -54,10 +56,10 @@ The investment turns out the same as investing at an interest rate of 3% and re-
 An alternative way of writing this relationship is:
 
 $$
-\$100 = \frac{\$116}{1.03^5}
+\$100 \approx \frac{\$116}{1.03^5}
 $$
 
-More generally, the price of a bond that pays out $1 in $m$ periods time can always be expressed as
+More generally, the price of a bond that pays out \$1 in $m$ periods time can always be expressed as
 
 $$
 P_m = \frac{1}{(1+y_m)^m}
@@ -71,13 +73,13 @@ $$
 
 ### Inverse Relationship Between Prices and Yields
 
-Let’s still assume you’re still the guy who bought the bond that pays $116 in five years time. Now suppose something happens in financial markets, so that the yield on all bonds has to rise to 4%. If you had to sell your bond now, its price would have to be
+Let’s still assume you’re still the guy who bought the bond that pays \$116 in five years time. Now suppose something happens in financial markets, so that the yield on all bonds has to rise to 4%. If you had to sell your bond now, its price would have to be
 
 $$
 \frac{\$116}{1.04^5} = \$95.34
 $$
 
-This increase in yields may have been good news for new investors who just arrived in the market looking for the best possible return. But if you wanted to sell your bond today, it was bad news for you. The terms of your bond haven’t changed—it still only provides $116 in five years time—so to satisfy the new market-driven yield of 4%, you would have to sell your bond today for less than the $100 you spent to acquire it.
+This increase in yields may have been good news for new investors who just arrived in the market looking for the best possible return. But if you wanted to sell your bond today, it was bad news for you. The terms of your bond haven’t changed—it still only provides \$116 in five years time—so to satisfy the new market-driven yield of 4%, you would have to sell your bond today for less than the \$100 you spent to acquire it.
 
 **Key Point:** **Bond prices and bond yields move in the opposite direction.**
 

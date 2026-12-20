@@ -1,5 +1,7 @@
 # The Fed and the ECB
 
+[中文版](https://yalinliu.org/books/monetary-economics-zh/Chap4.html) · [Study](https://yalinliu.org/en/study/)
+
 Having introduced the general functions of central banks, we now examine two important central-banking systems:
 
 1. The **Federal Reserve System (Fed)** in the United States.
@@ -108,7 +110,7 @@ New York has a central role in U.S. financial markets and in the implementation 
 
 #### Geography of Federal Reserve districts
 
-The **map shows that the boundaries of the twelve Federal Reserve districts reflect the **distribution of the U.S. population around 1913**.
+The map shows that the boundaries of the twelve Federal Reserve districts reflect the **distribution of the U.S. population around 1913**.
 
 ![Twelve Federal Reserve districts](assets/part4/fig-04-01.jpg){#fig-ch04-01}
 

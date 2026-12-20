@@ -1,5 +1,7 @@
 # Banks and Financial Intermediation
 
+[中文版](https://yalinliu.org/books/monetary-economics-zh/Chap1.html) · [Study](https://yalinliu.org/en/study/)
+
 ## Banks and their Financial Statements
 
 The vast majority of economic transactions today use money kept in bank deposits to pay for goods and services.
@@ -25,11 +27,7 @@ Once many people had bank accounts, then they weren’t taking money out of the 
 
 ### History of Central Banks
 
-Suppose Bank A’s depositors ask to have their accounts credited by $€10$ million by presenting cheques from Bank B’s depositors. At the same time, Bank B’s depositors ask to be credited $€15$ million from Bank A depositors. How do we settle these demands?
-
-We could send $€19$ million in cash around town to the various vaults. But the couriers could get held up by bandits!
-
-A better idea was the following: Settle accounts at a “clearing house” bank. At end of the day, the clearing house orders the transfer of $€1$ million from B’s vaults to A’s. Actually, the clearing house could mingle all the cash together and just deduct $€1$ million from the ledger entry for Bank B’s account and add it to Bank A’s.
+Bank A receives cheques for €10 million drawn on Bank B. Bank B receives cheques for €15 million drawn on Bank A. Gross payments total €25 million, but the clearing house only has to debit A by €5 million and credit B by the same amount. Neither bank has to send couriers carrying cash across town.
 
 These clearing houses were the forerunners of today’s central banks. Today, all commercial banks in a country maintain an account with their country’s central bank.
 
@@ -198,3 +196,7 @@ Most banks are thus vulnerable if situations arise in which there are demands to
 Banks also have legally binding contracts with depositors, e.g. people with “‘demand deposits” have been told they can get their money out on demand. These two sets of legal contracts cannot always be jointly honoured.
 
 In the past, governments imposed regulations to limit maturity mismatch: Mortgage lenders took in longer-term savings, banks that had demand deposits only made shorter loans. However, these restrictions have generally been lifted over the years.
+
+## A deposit of 100
+
+If the bank initially holds 100 in cash against deposits of 100 and lends out 85, the payment leaving the bank reduces cash to 15. Lending 90 instead leaves only 10. The additional five of interest-earning assets come at the cost of five less in immediately available funds. This simplified example abstracts from equity. Once we include shareholder funding, assets can exceed deposits.

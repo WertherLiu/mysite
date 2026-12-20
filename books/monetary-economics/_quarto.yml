@@ -2,10 +2,11 @@ project:
   type: book
   output-dir: docs
 
+lang: en
+
 book:
   title: "Money and Banking"
   author: "刘亚林"
-  date: today
   search: true
   page-navigation: true
   sidebar:
@@ -52,4 +53,4 @@ format:
     fig-align: center
 
 execute:
-  freeze: auto
+  enabled: false

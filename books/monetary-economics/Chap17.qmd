@@ -1,5 +1,7 @@
 # Real Interest Rates and the Taylor Rule
 
+[中文版](https://yalinliu.org/books/monetary-economics-zh/Chap17.html) · [Study](https://yalinliu.org/en/study/)
+
 ## Real Interest Rates
 
 We have described how central banks control short-term interest rates on interbank loans. We have also described how longer-term interest rates are affected by expectations about what will happen to short-term rates in the future. It is through this mechanism that central banks influence risk-free rates at all maturities.
@@ -115,19 +117,13 @@ $$
 
 This rule implied that there should have been highly negative federal funds rates during the global financial crisis and again during the COVID pandemic. The lecturer updated this rule using monthly data through October 2023.
 
-*Figure 1. Glenn Rudebusch's Taylor Rule*
-
 ![Glenn Rudebusch's Taylor Rule](assets/part17/fig-17-01.jpg){#fig-ch17-01}
 
 Source: Rudebusch (2009).
 
-*Figure 2. Unemployment Gap and Core Inflation: Inputs into the Rudebusch Taylor Rule*
-
 ![Inputs into the Rudebusch Taylor Rule](assets/part17/fig-17-02.jpg){#fig-ch17-02}
 
 Source: Author's calculations based on data from the St. Louis Fed.
-
-*Figure 3. Updated Rudebusch Taylor Rule: Actual Federal Funds Rate and Predicted Rate*
 
 ![An Update of Rudebusch's Graph](assets/part17/fig-17-03.jpg){#fig-ch17-03}
 
@@ -190,6 +186,10 @@ Central banks responded by raising policy interest rates, but by much less than 
 2. Second, they were concerned that a global recession might be approaching, implying falling inflation.
 3. Third, the real interest rate that matters for the economy is probably not the short-term policy rate minus the current backward-looking measure of inflation. Longer-term real rates—defined as long-term rates minus expected inflation—did increase.
 
-*Figure 4. Monetary Policy Rates Around the World*
-
 ![Monetary Policy Rates Around the World](assets/part17/fig-17-04.jpg){#fig-ch17-04}
+
+## Reading the intercept in a policy rule
+
+With inflation of 4% and an output gap of −1%, the original Taylor rule gives $4+0.5(4-2)+0.5(-1)+2=6.5$ percent. It contains two distinct assumptions of 2 percent, one for the inflation objective and one for the equilibrium real interest rate.
+
+Now use the Rudebusch specification from the lecture. With core inflation of 2% and no unemployment gap, its implied nominal rate is $0.75+1.75(2)=4.25$ percent. Subtracting 2% expected inflation gives an approximate real rate of 2.25%. The intercept of 0.75 is therefore not itself an estimate of the neutral real rate.

@@ -1,5 +1,7 @@
 # Macro-Prudential Policies
 
+[中文版](https://yalinliu.org/books/monetary-economics-zh/Chap8.html) · [Study](https://yalinliu.org/en/study/)
+
 ## Financial Cycles: Booms and Crises
 
 Financial historians such as Charles Kindleberger and Hyman Minsky documented historical evidence of how the financial sector tends to go through its own cyclical ups and downs, often involving extreme booms and crashes.
@@ -180,3 +182,9 @@ Many institutions, including the IMF, the ECB and Central Bank of Ireland releas
 I have provided links to some of these reports.
 
 Typically, the reports monitor vulnerabilities in the financial system, looking at various sectors such as households, businesses and governments and then review the various policy tools that are available and the options for adjusting them.
+
+## A collateral calculation
+
+A home valued at 1 million can support loans of 800,000, 700,000 or 500,000 with down payments of 20%, 30% or 50%. Keep the loan fixed at 700,000 and let the appraisal rise to 1.5 million. The loan-to-value ratio falls from 70% to 46.7% without a single repayment. At a 70% lending limit the owner can now borrow another 350,000. If the appraisal returns to 1 million after the owner draws this amount, the loan-to-value ratio rises to 105%.
+
+This is how an apparently prudent limit can move with the financial cycle. A supervisor can compare a cap on the loan relative to the current appraisal with a cap on debt service relative to household income.

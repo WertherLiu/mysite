@@ -1,11 +1,13 @@
 # More on Long-Term Interest Rates: Term Premia, Risk Premia and Collateral
 
+[中文版](https://yalinliu.org/books/monetary-economics-zh/Chap14.html) · [Study](https://yalinliu.org/en/study/)
+
 ## Term Premia
 
 Recall the expectations theory:
 
 $$
-i_{nt}=\frac{1}{n}E_t\sum_{k=0}^{n} i_{1,t+k}
+i_{nt}=\frac{1}{n}E_t\sum_{k=0}^{n-1} i_{1,t+k}
 $$
 
 Yield curve should only slope upwards if markets expect that short-term interest rates will be increasing. But the yield curve almost always slopes up: Markets cannot always be expecting short rates to be increasing!
@@ -13,7 +15,7 @@ Yield curve should only slope upwards if markets expect that short-term interest
 Alternative: Adapt the model to allow for a positive *term premium*:
 
 $$
-i_{nt}=\mu_n+\frac{1}{n}E_t\sum_{k=0}^{n} i_{1,t+k}
+i_{nt}=\mu_n+\frac{1}{n}E_t\sum_{k=0}^{n-1} i_{1,t+k}
 $$
 
 where
@@ -25,7 +27,7 @@ $$
 Term premia may vary over time. In this case, the model is:
 
 $$
-i_{nt}=\mu_{nt}+\frac{1}{n}E_t\sum_{k=0}^{n} i_{1,t+k}
+i_{nt}=\mu_{nt}+\frac{1}{n}E_t\sum_{k=0}^{n-1} i_{1,t+k}
 $$
 
 ### Bond Returns
@@ -52,7 +54,7 @@ $$
 P_{t+1}=\frac{\$1{,}000}{1.10}\approx\$909.
 $$
 
-The seller has incurred a one-year return of approximately −3.4%.
+The seller has incurred a one-year return of approximately −3.55%.
 
 The effect is far greater for a long-term bond. A ten-year bond purchased one year earlier for approximately \$744 is now worth only about \$424 when yields jump from 3% to 10%:
 
@@ -72,7 +74,7 @@ Now let’s compare the riskiness of long- and short-term bonds.
 
 In favour of long-term bonds:
 
-1. Most investors have a long-term horizon and over that horizon these bonds provide a guaranteed return. Remember, in our example, the bond is guaranteed to pay $1000 at the maturity.
+1. Most investors have a long-term horizon and over that horizon these bonds provide a guaranteed return. Remember, in our example, the bond is guaranteed to pay \$1000 at the maturity.
 2. They turn out to be a good investment if interest rates decline in the future.
 
 Against long-term bonds:
@@ -93,8 +95,6 @@ This means that a downward-sloping yield curve (sometimes called **an inverted y
 As you can see from the next graph, the ten-year Treasury yield being close to or below the two-year yield has regularly been an indicator that there will be a recession (as indicated by the shaded recession bars).
 
 In recent years, the yield curve was inverted but a recession didn’t happen. No indicator is perfect!
-
-*Figure 1. Difference between the 10-year and 2-year US Treasury yields, with shaded US recession periods (FRED; lecture slide 8).*
 
 ![Yield Curve “Inversion” Usually Signals a Recession](assets/part14/fig-14-01.png){#fig-ch14-01}
 
@@ -210,8 +210,6 @@ To assess whether this framework helps to explain variations in interest rates a
 
 This suggests interest rates on credit cards should be the highest, then personal loans, then car loans, then mortgages. The chart below confirms that this is indeed the case.
 
-*Figure 2. US interest rates on credit cards, personal loans, car loans, and 30-year fixed-rate mortgages (FRED).*
-
 ![Interest Rates on Different Types of Household Borrowing](assets/part14/fig-14-02.png){#fig-ch14-02}
 
 ## Corporate Bond Rates
@@ -220,15 +218,11 @@ Large public corporations have their credit-worthiness rated by independent rati
 
 Corporate bond yields tend to move in line with yields on Treasuries of similar maturities, usually around seven years. But BAA bond yields are higher than AAA rates. This reflects higher perceived default rates.
 
-Because default risk goes up and down over the cycle, the “risk spreads（风险利差：风险资产的收益率，减去无风险资产（美国国债）收益率的差额）”associated with these bonds tend to display a cyclical pattern, rising during and after recessions, when corporate default risks are high.
+Because default risk goes up and down over the cycle, the risk spreads (yields relative to comparable Treasuries) associated with these bonds tend to display a cyclical pattern, rising during and after recessions, when corporate default risks are high.
 
 These risk spreads spiked upwards to all-time highs during the period after the Lehmans bankruptcy in 2008. Spreads have actually fallen a bit over the past year despite fears of a possible upcoming recession.
 
-*Figure 3. Moody's AAA and BAA corporate bond yields compared with the 7-year US Treasury yield (FRED).*
-
 ![Relationship Between Treasury and Corporate Bonds](assets/part14/fig-14-03.png){#fig-ch14-03}
-
-*Figure 4. AAA and BAA corporate bond spreads over the 7-year US Treasury yield, with shaded US recession periods (FRED).*
 
 ![Risk Spreads are Cyclical](assets/part14/fig-14-04.png){#fig-ch14-04}
 

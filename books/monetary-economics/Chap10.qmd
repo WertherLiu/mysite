@@ -1,5 +1,7 @@
 # Monetarism
 
+[中文版](https://yalinliu.org/books/monetary-economics-zh/Chap10.html) · [Study](https://yalinliu.org/en/study/)
+
 **Monetarism** is a school of macroeconomic thought associated with Nobel Prize winner **Milton Friedman (1912–2006)**. Friedman was an incredibly influential figure in academic economics and public debate on economic issues. He was both an outstanding academic and a gifted communicator of economics to popular audiences.
 
 ![Portrait of Milton Friedman](assets/part10/fig-10-01.jpg){#fig-ch10-01}

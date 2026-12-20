@@ -1,5 +1,7 @@
 # Liquidity and Solvency
 
+[中文版](https://yalinliu.org/books/monetary-economics-zh/Chap2.html) · [Study](https://yalinliu.org/en/study/)
+
 This section introduces two fundamental concepts in banking: **liquidity** and **solvency**. Although both are essential to a bank's financial health, they refer to different aspects of its balance sheet. Consider the following simplified example.
 
 | Assets (Uses of Funds) |   Amount | Liabilities and Equity (Sources of Funds) |   Amount |
@@ -187,6 +189,6 @@ The essential distinction is summarized below:
 **Final takeaway:** Liquidity concerns a bank's *ability to pay on time*, whereas solvency concerns whether the *value of its assets exceeds its liabilities*. A bank can be liquid but insolvent, or solvent but illiquid. Effective banking supervision must therefore address both dimensions.
 
 ::: {.callout-tip}
-网络上很多视频中关于Equity的理解并不准确，可以参考Youtube上 Stanford 大学经济学家Anat Admati的视频。
+For a discussion of common misconceptions about bank equity, see the lectures by Stanford economist Anat Admati.
 
 :::

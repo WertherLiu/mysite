@@ -1,5 +1,7 @@
 # The Phillips Curve: Evidence and Implications
 
+[中文版](https://yalinliu.org/books/monetary-economics-zh/Chap16.html) · [Study](https://yalinliu.org/en/study/)
+
 ## Central Banks and Economic Conditions
 
 Modern economists tend to see inflation as being determined not by the money supply but by the overall demand for goods and services being strong relative to the economy's capacity to supply them.
@@ -27,15 +29,9 @@ An early version of this idea was the so-called **Phillips curve**, named after 
 
 A 1960 study by MIT economists **Solow and Samuelson** replicated these findings for the United States and emphasised that the relationship also worked for price inflation. The Phillips curve tradeoff quickly became the basis for discussions of macroeconomic policy.
 
-*Figure 1. A. W. Phillips's original relationship between money-wage inflation and unemployment, 1861–1913*
-
 ![A. W. Phillips's original scatterplot, 1861–1913](assets/part16/fig-16-01.jpg){#fig-ch16-01}
 
-*Figure 2. Phillips's curve fitted to data for 1948–1957, with unemployment lagged seven months*
-
 ![A. W. Phillips's later relationship between money-wage inflation and unemployment](assets/part16/fig-16-02.jpg){#fig-ch16-02}
-
-*Figure 3. Solow and Samuelson's modified Phillips curve for the United States, illustrating the proposed choice between unemployment and price stability*
 
 ![Solow and Samuelson's modified Phillips curve](assets/part16/fig-16-03.jpg){#fig-ch16-03}
 
@@ -55,8 +51,6 @@ Friedman argued that if policy-makers tried to exploit an apparent Phillips curv
 
 In the long run, policy-makers cannot fool the public: $\pi_t^e \approx \pi_t$. As a result, unemployment cannot be kept away from its **natural rate**, so $U_t\approx U^*$.
 
-*Figure 4. Friedman's expectations-adjusted Phillips curve, showing how higher inflation expectations shift the curve*
-
 ![Friedman's 1977 graph on the expectations-adjusted Phillips curve](assets/part16/fig-16-04.jpg){#fig-ch16-04}
 
 ## The Demise of the Basic Phillips Curve
@@ -65,11 +59,7 @@ US monetary and fiscal policies in the 1960s were very expansionary. At first, t
 
 This combination of high inflation and high unemployment, known as **stagflation**, became even worse in the 1970s. This was exactly what Friedman had predicted. The data no longer show any clear negative relationship between inflation and unemployment, and the original formulation of the Phillips curve is widely regarded as wrong. The 1960s are now seen as an example of what can go wrong when monetary policy pursues the wrong goals.
 
-*Figure 5. US inflation and unemployment, 1955–2024*
-
 ![US inflation and unemployment time series from 1955 to 2024](assets/part16/fig-16-05.jpg){#fig-ch16-05}
-
-*Figure 6. US inflation and unemployment, 1955–2024: the scatterplot does not show the stable negative relationship implied by the basic Phillips curve. Inflation is measured by the four-quarter percentage change in the GDP deflator*
 
 ![Scatterplot of US unemployment against inflation, 1955–2024](assets/part16/fig-16-06.jpg){#fig-ch16-06}
 
@@ -82,8 +72,6 @@ $$
 $$
 
 This equation relates the **change in inflation** to the gap between unemployment and its natural rate. When unemployment is below its natural rate, inflation will be increasing; when unemployment is above its natural rate, inflation will be decreasing. Because the model relates the rate of acceleration of the price level to unemployment, it is known as the **accelerationist Phillips curve**. This model fitted the data quite well for a long time.
-
-*Figure 7. Unemployment and annual changes in US inflation, 1955–2024. Inflation changes are measured as the change in four-quarter inflation relative to a year earlier*
 
 ![Scatterplot of unemployment against the change in inflation, 1955–2024](assets/part16/fig-16-07.jpg){#fig-ch16-07}
 
@@ -120,8 +108,6 @@ The expectations-augmented Phillips curve suggests that the best outcome is obta
 2. **Conservative central bankers** may also improve outcomes. If a central banker strongly dislikes inflation, and the public believes this, the economy can move closer to the ideal low-inflation outcome without having to raise unemployment. The government may therefore appoint a central banker who is more inflation-averse than the government itself. **Paul Volcker's appointment** as Fed chair in 1979 might be an example.
 
 3. **Consequences for bad inflation outcomes** provide another way to establish credibility. Introducing laws that impose adverse consequences on central bankers when inflation is high can help convince the public that they will adhere to a low-inflation commitment.
-
-*Figure 8. Central bank independence and average inflation across countries, as reported by Alesina and Summers (1993)*
 
 ![Alesina and Summers evidence on central bank independence and inflation](assets/part16/fig-16-08.jpg){#fig-ch16-08}
 

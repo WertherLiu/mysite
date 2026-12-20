@@ -1,5 +1,7 @@
 # Central Banks
 
+[中文版](https://yalinliu.org/books/monetary-economics-zh/Chap3.html) · [Study](https://yalinliu.org/en/study/)
+
 Central banks occupy a central position in modern monetary and financial systems. Two characteristics explain many of the functions performed by central banks:
 
 1. **The central bank is the "bank for banks."** Commercial banks maintain reserve accounts at the central bank, which facilitates payments and settlement between them.
@@ -25,7 +27,7 @@ Major payment and settlement systems include:
 | Fedwire | United States | The Federal Reserve's funds-transfer and settlement system |
 | T2 (successor to TARGET2) | Euro area | The Eurosystem's large-value payment and settlement system |
 
-According to the lecture slides, in 2023 Fedwire processed an average of **773,267 transfers per day**, with an average daily value of **$4.3 trillion**. The euro area's T2 system processed an average of **409,444 transfers per day**, with a daily value of approximately **€2.2 trillion**. These examples illustrate the importance of central banks in supporting the payment system.
+According to the lecture slides, in 2023 Fedwire processed an average of **773,267 transfers per day**, with an average daily value of **\$4.3 trillion**. The euro area's T2 system processed an average of **409,444 transfers per day**, with a daily value of approximately **€2.2 trillion**. These examples illustrate the importance of central banks in supporting the payment system.
 
 ## Money Creation
 
@@ -52,15 +54,15 @@ create money via methods such as open market operations:
 
 **Open market operations (OMOs)** involve central bank purchases or sales of securities, such as government bonds. Consider the example from the lecture:
 
-1. The central bank purchases a bond worth **$1,000** from Janet.
-2. In exchange, the central bank gives Janet a cheque for **$1,000**.
+1. The central bank purchases a bond worth **\$1,000** from Janet.
+2. In exchange, the central bank gives Janet a cheque for **\$1,000**.
 3. Janet deposits the cheque at her commercial bank, **OmoBank**.
 4. OmoBank presents the cheque to the central bank for payment.
-5. The central bank credits OmoBank's reserve account by **$1,000**.
+5. The central bank credits OmoBank's reserve account by **\$1,000**.
 
 This raises a fundamental question:
 
-> Where does the central bank obtain the $1,000 that it credits to OmoBank's reserve account?
+> Where does the central bank obtain the \$1,000 that it credits to OmoBank's reserve account?
 
 **It does not need to obtain the money from elsewhere. The central bank creates the additional reserves by crediting OmoBank's account.**
 
@@ -77,33 +79,33 @@ We can understand this operation more precisely by examining how it affects the 
 
 #### Is Janet Wealthier?
 
-**No, not as a direct result of the transaction.** Janet initially owns a bond worth $1,000. After selling it to the central bank, she holds a bank deposit worth $1,000 instead.
+**No, not as a direct result of the transaction.** Janet initially owns a bond worth \$1,000. After selling it to the central bank, she holds a bank deposit worth \$1,000 instead.
 
 | Before the transaction | After the transaction |
 | --- | --- |
-| Bond: $1,000 | Bank deposit: $1,000 |
+| Bond: \$1,000 | Bank deposit: \$1,000 |
 
 Janet's **portfolio composition** changes, but the transaction does not immediately change her total wealth: she has exchanged one asset for another of equal value.
 
 #### Is OmoBank Wealthier?
 
-**No.** OmoBank receives an additional $1,000 in reserves, but it simultaneously incurs an additional $1,000 deposit liability to Janet.
+**No.** OmoBank receives an additional \$1,000 in reserves, but it simultaneously incurs an additional \$1,000 deposit liability to Janet.
 
 | Change in OmoBank's assets | Change in OmoBank's liabilities |
 | --- | --- |
-| Reserves: +$1,000 | Janet's deposit: +$1,000 |
+| Reserves: +\$1,000 | Janet's deposit: +\$1,000 |
 
 Since OmoBank's assets and liabilities increase by the same amount, its **equity capital (net worth)** remains unchanged.
 
 #### What Happens to the Central Bank's Balance Sheet?
 
-The central bank acquires a bond worth $1,000 and creates a corresponding $1,000 reserve liability to OmoBank.
+The central bank acquires a bond worth \$1,000 and creates a corresponding \$1,000 reserve liability to OmoBank.
 
 | Change in central bank assets | Change in central bank liabilities |
 | --- | --- |
-| Securities: +$1,000 | OmoBank's reserves: +$1,000 |
+| Securities: +\$1,000 | OmoBank's reserves: +\$1,000 |
 
-The central bank's assets and liabilities both increase by $1,000, so its accounting capital does not change at the time of the transaction.
+The central bank's assets and liabilities both increase by \$1,000, so its accounting capital does not change at the time of the transaction.
 
 ### Loans to Commercial Banks
 
@@ -117,11 +119,11 @@ To obtain such a loan, a commercial bank must generally pledge eligible assets a
 
 As with an open market purchase, the central bank supplies the loan by **crediting the commercial bank's reserve account**, thereby creating additional reserves.
 
-For example, consider a central bank loan of $100:
+For example, consider a central bank loan of \$100:
 
 | Change in central bank assets | Change in central bank liabilities |
 | --- | --- |
-| Loan to a commercial bank: +$100 | Bank reserves: +$100 |
+| Loan to a commercial bank: +\$100 | Bank reserves: +\$100 |
 
 The central bank obtains a loan asset and simultaneously creates a reserve liability. The commercial bank acquires additional reserves and incurs a corresponding borrowing liability.
 

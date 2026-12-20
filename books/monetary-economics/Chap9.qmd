@@ -1,5 +1,7 @@
 # Money Supply
 
+[中文版](https://yalinliu.org/books/monetary-economics-zh/Chap9.html) · [Study](https://yalinliu.org/en/study/)
+
 In economics, **money** refers to the most liquid assets—assets that can readily be used to purchase goods and services. Liquidity differs across assets: cash is highly liquid, whereas selling an asset such as a house involves time and transaction costs. Consequently, economists use several monetary aggregates with different degrees of liquidity.
 
 | Aggregate              | Definition                                                   | Main idea                           |
@@ -101,25 +103,25 @@ Central banks do **not** have direct control over these aggregates. Here we desc
 
 ### Money Creation via loans
 
-Let's start by considering a very simple world where **all banks are just starting up in business and do not yet have any sources of funds**. Now suppose the central bank conducts an **open market operation**, buying a security so that deposits rise by **$100**. When the cheque is deposited, the central bank increases the bank's reserves by **$100**.
+Let's start by considering a very simple world where **all banks are just starting up in business and do not yet have any sources of funds**. Now suppose the central bank conducts an **open market operation**, buying a security so that deposits rise by **\$100**. When the cheque is deposited, the central bank increases the bank's reserves by **\$100**.
 
 **First Bank's Balance Sheet — Initial Position**
 
 | First Bank: Assets | Amount | Liabilities | Amount |
 | ------------------ | -----: | ----------- | -----: |
-| Reserves           |   $100 | Deposits    |   $100 |
-| Loans              |     $0 |             |        |
+| Reserves           |   \$100 | Deposits    |   \$100 |
+| Loans              |     \$0 |             |        |
 
-Suppose also that **reserve requirements are 10% of deposits**. Assume the bank wants to keep **only the minimum required level of reserves** and uses the rest of its available funds to make loans, which earn a higher rate of return. The bank **lends out $90** and **keeps the remaining $10 in reserves**.
+Suppose also that **reserve requirements are 10% of deposits**. Assume the bank wants to keep **only the minimum required level of reserves** and uses the rest of its available funds to make loans, which earn a higher rate of return. The bank **lends out \$90** and **keeps the remaining \$10 in reserves**.
 
 **First Bank's Balance Sheet — After Lending**
 
 | First Bank: Assets | Amount | Liabilities | Amount |
 | ------------------ | -----: | ----------- | -----: |
-| Reserves           |    $10 | Deposits    |   $100 |
-| Loans              |    $90 |             |        |
+| Reserves           |    \$10 | Deposits    |   \$100 |
+| Loans              |    \$90 |             |        |
 
-The person who received the **$90 loan** from the first bank deposits the funds at a **second bank**, which sees its deposits and reserves both credited by **$90**.
+The person who received the **\$90 loan** from the first bank deposits the funds at a **second bank**, which sees its deposits and reserves both credited by **\$90**.
 
 **Second Bank's Balance Sheet — Initial Position**
 
@@ -128,7 +130,7 @@ The person who received the **$90 loan** from the first bank deposits the funds 
 | Reserves | 90         | Deposits    | 90         |
 | Loans    | 0          |             |            |
 
-Notice that there are **still $100 of reserves in the system**: **$10 at Bank A** and **$90 at Bank B**.
+Notice that there are **still \$100 of reserves in the system**: **\$10 at Bank A** and **\$90 at Bank B**.
 
 Then Bank B decides to **keep 10% of its deposits in reserves** and **loan out the rest**, so its balance sheet becomes:
 
@@ -139,7 +141,7 @@ Then Bank B decides to **keep 10% of its deposits in reserves** and **loan out t
 | Reserves | 9          | Deposits    | 90         |
 | Loans    | 81         |             |            |
 
-You can probably see what is coming next. The person who received the **$81 loan** from the second bank deposits these funds at a **third bank**, which sees its deposits and reserves both credited by **$81**.
+You can probably see what is coming next. The person who received the **\$81 loan** from the second bank deposits these funds at a **third bank**, which sees its deposits and reserves both credited by **\$81**.
 
 **Third Bank's Balance Sheet — Initial Position**
 
@@ -148,7 +150,7 @@ You can probably see what is coming next. The person who received the **$81 loan
 | Reserves | 81         | Deposits    | 81         |
 | Loans    | 0          |             |            |
 
-Again, there are **still $100 of reserves in the system**: **$10 at Bank A**, **$9 at Bank B**, and **$81 at Bank C**.
+Again, there are **still \$100 of reserves in the system**: **\$10 at Bank A**, **\$9 at Bank B**, and **\$81 at Bank C**.
 
 Then Bank C decides to keep **10% of its deposits in reserves** and loan out the rest, so its balance sheet becomes:
 
@@ -159,13 +161,13 @@ Then Bank C decides to keep **10% of its deposits in reserves** and loan out the
 | Reserves | 8.1        | Deposits    | 81         |
 | Loans    | 72.9       |             |            |
 
-And so on. When the process is finished, the addition of **$100 of reserves** (remember, the increase in reserves was always **$100**) has been associated with an increase in deposits of:
+And so on. When the process is finished, the addition of **\$100 of reserves** (remember, the increase in reserves was always **\$100**) has been associated with an increase in deposits of:
 
 $$
 \$100 + \$90 + \$81 + \cdots = \$1{,}000.
 $$
 
-How do we know the sequence adds to **$1,000**?
+How do we know the sequence adds to **\$1,000**?
 
 Let $r$ be the **reserve requirement ratio**. After an initial increase of **1** in the monetary base, the subsequent increases are $1-r$, $(1-r)^2$, $(1-r)^3$, and so on.
 
@@ -193,7 +195,7 @@ $$
 \Delta D = \frac{\$100}{0.10}=\$1{,}000.
 $$
 
-We should not be too surprised. The central bank added **$100 in reserves**, and each bank sets reserves equal to **10% of deposits**. The equilibrium involves an increase in deposits that is **ten times the increase in reserves**.
+We should not be too surprised. The central bank added **\$100 in reserves**, and each bank sets reserves equal to **10% of deposits**. The equilibrium involves an increase in deposits that is **ten times the increase in reserves**.
 
 ### The Money Multiplier
 
@@ -205,13 +207,13 @@ $$
 
 The money multiplier is often **misinterpreted**.
 
-In our example, the central bank starts by increasing deposits by **$100**, and the actions of the banking system end up increasing deposits by **$1,000**.
+In our example, the central bank starts by increasing deposits by **\$100**, and the actions of the banking system end up increasing deposits by **\$1,000**.
 
-People sometimes think that **individual banks** can somehow take in **$100** and then make an additional **$900 in loans** from this, creating funds out of nowhere. The lecturer argues that this would amount to lending funds they did not have, **which would be fraud**.
+People sometimes think that **individual banks** can somehow take in **\$100** and then make an additional **\$900 in loans** from this, creating funds out of nowhere. The lecturer argues that this would amount to lending funds they did not have, **which would be fraud**.
 
 That is **not what happens in this example**. In each case, banks lend **90% of their deposits** and retain the rest. They do not lend out amounts above those provided to them by depositors, which is their role as **financial intermediaries**.
 
-When a person deposits **$100 in cash** in a bank, that bank can lend at most an additional **$100**. However, in a **fractional-reserve system** with a reserve requirement of **10%**, **$100 of reserves** is consistent with **$1,000 of total deposits**.
+When a person deposits **\$100 in cash** in a bank, that bank can lend at most an additional **\$100**. However, in a **fractional-reserve system** with a reserve requirement of **10%**, **\$100 of reserves** is consistent with **\$1,000 of total deposits**.
 
 ### Balance Sheet with Deposits Staying Within the Bank
 

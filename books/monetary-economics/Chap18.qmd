@@ -1,5 +1,7 @@
 # Exchange Rate Regimes and the Euro
 
+[中文版](https://yalinliu.org/books/monetary-economics-zh/Chap18.html) · [Study](https://yalinliu.org/en/study/)
+
 ## Exchange Rates and Interest Rates
 
 We have talked a lot about interest rates but have not yet focused on another important aspect of monetary policy: **exchange rates**. To understand why exchange rates matter, consider the euro–pound exchange rate, defined as €1 = £$X$.
@@ -98,9 +100,9 @@ Under the **gold standard**, before and after the First World War, currencies we
 
 After the Second World War, the **Bretton Woods system** used US dollars as the principal reserve asset backing exchange rate pegs. The same logic applied: persistent trade deficits could cause a country's holdings of US dollars or other foreign currencies to run out. One response to this situation was to abandon the existing parity and **devalue** the domestic currency. Devaluation could restore export competitiveness and potentially turn trade deficits into surpluses.
 
- **capital account convertibility（资本账户可兑换）**
+ **capital account convertibility**
 
-欧洲先试图在保留各国货币的情况下维持固定汇率，但随着资本自由流动，这套体系越来越难维持；1992–93 年 EMS 危机最终让欧洲各国认识到，与其不断“保卫汇率”，不如直接建立货币联盟。
+Before monetary union, Europe tried to stabilise exchange rates while retaining national currencies. Greater capital mobility made these commitments harder to defend. The 1992–93 EMS crisis exposed the tensions in that arrangement.
 
 ### Exchange Rate Pegs and Speculation
 
@@ -112,7 +114,7 @@ These incentives can create **self-fulfilling exchange rate crises**. Investors 
 
 ### Bretton Woods and the IMF
 
-Capital did not move freely during the Bretton Woods era. The system was designed to support stable exchange rates while allowing countries to retain independent macroeconomic policies. From 1958 onward, however, **current account convertibility（经常账户可兑换）**permitted foreign exchange transactions undertaken to purchase goods. This compromise was intended to facilitate international trade while reducing the risk of self-fulfilling currency crises.
+Capital did not move freely during the Bretton Woods era. The system was designed to support stable exchange rates while allowing countries to retain independent macroeconomic policies. From 1958 onward, however, **current account convertibility** permitted foreign exchange transactions undertaken to purchase goods. This compromise was intended to facilitate international trade while reducing the risk of self-fulfilling currency crises.
 
 The **International Monetary Fund (IMF)** could provide loans to countries whose trade deficits had depleted their holdings of gold or dollars, helping them maintain their fixed exchange rates. If temporary financial assistance could not solve the problem, countries could apply to the IMF for permission to devalue. The IMF would assess whether the trade deficit was sustainable and whether the peg should be maintained or adjusted downward. In practice, the arrangement did not always function as intended: large countries sometimes notified the IMF of a devaluation rather than seeking its prior approval.
 
@@ -124,11 +126,7 @@ European countries nevertheless continued to value exchange rate stability and t
 
 The EMS experienced considerable instability and many devaluations between 1979 and 1987. Despite this, the system survived, partly because substantial capital controls constrained speculative attacks.
 
-*Figure 1. Exchange-rate realignments within the EMS, 1979–1987 (percent). Source: Barry Eichengreen and Charles Wyplosz (1993).*
-
 ![Exchange-rate realignments within the EMS, 1979–1987](assets/part18/fig-18-01.png){#fig-ch18-01}
-
-*Figure 2. Capital controls for EMS countries by type of transaction, 1988. Source: Barry Eichengreen and Charles Wyplosz (1993).*
 
 ![Capital controls in EMS countries in 1988](assets/part18/fig-18-02.png){#fig-ch18-02}
 
@@ -148,11 +146,7 @@ Three developments ended the period of EMS stability.
 
 Eichengreen and Wyplosz (1993) surveyed foreign exchange investors to investigate why the EMS crisis of 1992–93 occurred. The next two exhibits present evidence from these surveys.
 
-*Figure 3. Foreign exchange traders' assessments of the reasons for the 1992 EMS crisis. Source: Barry Eichengreen and Charles Wyplosz (1993).*
-
 ![Foreign exchange trader survey on causes of EMS crisis](assets/part18/fig-18-03.png){#fig-ch18-03}
-
-*Figure 4. Survey evidence on when traders expected imminent ERM parity changes. Source: Barry Eichengreen and Charles Wyplosz (1993).*
 
 ![Survey on expectations of EMS realignment](assets/part18/fig-18-04.png){#fig-ch18-04}
 
@@ -190,8 +184,6 @@ A common European currency faces several difficulties.
 2. Second, there is a **lack of fiscal integration**. Within a common currency area, regions experiencing economic weakness can benefit from lower tax payments and additional transfers, which helps offset their inability to run an independent regional monetary policy. This kind of fiscal insurance is less extensive in the euro area.
 3. Third, **labour mobility** between EU countries is relatively limited. As a result, unemployment in a badly affected member state is less likely to be reduced by migration to stronger regions than would be the case between US states.
 4. Fourth, the euro area lacks a fully centralised **banking backstop**. In the US, deposit insurance and the resolution of insolvent banks are organised centrally. The euro area has a common bank supervisor, but the lecture notes that deposit insurance and bank resolution are still likely to remain largely national responsibilities.
-
-*Figure 5. Consumer price inflation in Italy and Germany, illustrating historical differences in inflation performance. Source: FRED/OECD as reproduced in the lecture.*
 
 ![Inflation in Italy and Germany](assets/part18/fig-18-05.png){#fig-ch18-05}
 

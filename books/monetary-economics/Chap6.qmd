@@ -1,5 +1,7 @@
 # Incentive Problems in Banking
 
+[中文版](https://yalinliu.org/books/monetary-economics-zh/Chap6.html) · [Study](https://yalinliu.org/en/study/)
+
 Why do banks get into trouble sometimes?
 
 Our traditional image of a banker is of someone who is very conservative and risk-averse. Can’t we rely on the self-interest of conservative bankers to ensure that most banks maintain sufficient equity capital and that bank failure will be a rare event?
@@ -162,7 +164,7 @@ See paper by Diamond and Rajan:
 
 Vanity Fair article on Bear Stearns
 
-> “By midafternoon the dam was breaking. One by one, repo lenders began to jump ship. As word spread of the withdrawals, still more repo lenders turned tail .... A full $30 billion or so of repo loans would not be rolled over the next morning. They might be able to replace maybe half that in the next day’s market, but that would still leave Bear $15 billion short of what it needed to make it through the day ... By four o’clock the firm’s reserves, which had been $18 billion that Monday, had dwindled to almost nothing.”
+> “By midafternoon the dam was breaking. One by one, repo lenders began to jump ship. As word spread of the withdrawals, still more repo lenders turned tail .... A full \$30 billion or so of repo loans would not be rolled over the next morning. They might be able to replace maybe half that in the next day’s market, but that would still leave Bear \$15 billion short of what it needed to make it through the day ... By four o’clock the firm’s reserves, which had been \$18 billion that Monday, had dwindled to almost nothing.”
 
 ![Bear Stearns’ Cash Holdings, February 22–March 13, 2008 (billions of dollars).](assets/part6/fig-06-03.jpg){#fig-ch06-03}
 
