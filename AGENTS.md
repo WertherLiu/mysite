@@ -8,8 +8,8 @@
 - 使用 PowerShell 7。优先在已有的无配置会话直接调用脚本，另开进程用 `pwsh -NoProfile -File scripts/site.ps1 -Action ...`。涉及网络或写入 .git 时按运行环境申请所需权限，避免反复尝试受限命令。尽量一次调用，复用检查结果。
 - “拉取”“同步 GitHub”默认运行 `./scripts/site.ps1 -Action Sync`，只取 main，检查并保留不重叠的本地编辑，快进后核对提交。无更新直接返回。主题缺失或版本变更时再更新子模块。遇到重叠、暂存改动或未推送提交先核对，禁止强制覆盖或自动清空、暂存、备份稿件。日常拉取不构建、不预览、不查部署。
 - `-Action Preview` 启动含草稿的本地预览。`-Action Check` 独立执行完整检查。仅明确要求拉取后完整检查时使用 `-Action Sync -Full`。
-- 书籍使用 `scripts/sync-book.ps1 -Source <源项目绝对路径> -BookId <稳定英文标识>`。脚本在临时副本中生成 HTML，替换该书的网站输出并保留旧文件备份。源项目路径由用户提供，不假定云端存在本地路径。
-- 本地书籍路径登记在被 Git 忽略的 `books.local.json`。已登记书籍可只传 `-BookId`；用户说“亲密关系”时使用 `intimate-relationships`，不重复询问已有源稿位置。
+- 六本书的源项目都在 `books/<BookId>` 下，由网站仓库统一跟踪。标识为 financial-accounting、industrial-organization、intimate-relationships、monetary-economics、western-literature、quarto-book-template。保留现有网址。新增章节需在对应的 _quarto.yml 登记。
+- 日常发布只提交核对过的书稿及依赖。需要在本机同步某书时用 `./scripts/sync-book.ps1 -BookId <标识>`，脚本在临时副本编译并备份旧网页。纯预览用 Quarto 在临时副本预览，避免修改 static/books。不使用快捷方式或本机路径登记表。
 - 用户说“发布某项内容”即授权在检查通过后提交和推送该项内容，无需重复确认。仅请求预览时不推送。
 - 日常发布用 `./scripts/site.ps1 -Action Publish -Paths <明确的文件或目录列表> -Message <提交说明>`。普通文章、笔记、配图视频、已有书籍正文和常规同步默认快速发布。核对目标差异、草稿、网址、素材和远端状态，脚本按需读取 Hugo 内容目录。不额外跑 Check、全站预览或重复编译书籍。
 - 新增书籍、调整主题或网站结构、修改导航与路由、迁移或删除页面等执行完整发布。脚本按路径和改动自动升级并说明原因。跨文件迁移等仅凭路径难以识别时主动加 `-Full`。完整发布只跑一次 Hugo 构建和全站链接检查。
@@ -20,7 +20,8 @@
 ## 创作目录与发布检查
 
 - 作者只需提供内容和发布目标。负责同步、按学科归档、目录与媒体检查、按需预览、提交、部署验证。推送成功可先报告提交，再核对部署和目标页面。用户明确只要求推送到 GitHub 时核对推送结果即可。
-- content/cn/study 的 mathematics、economics、finance、statistics、psychology、literature 由 notes 短代码自动列出有标题的笔记。新建分组时更新学习首页。检查全站 slug 唯一性和旧 URL。archive 保留历史原文与迁移入口，更新书籍正文时只改对应章节源文件。
-- books 下两个仓库内项目用 Quarto 和 GitHub Actions。发布后等待相应工作流完成，核对机器人输出、同步最新 main，再验证最终提交的 Cloudflare 检查及线上页面。其余项目通过本地登记表同步。不得将 .lnk、私人路径或外部源稿批量加入公开仓库。
+- content/cn/study 下的独立笔记按学科归档。economics 下按宏观、微观、计量分别放入 macroeconomics、microeconomics、econometrics。notes 短代码按完整相对目录列出有标题的笔记，新建分组时更新学习首页。
+- 已收入书籍的笔记只改 books 下的章节文件，不在 study 保留副本。保留 source-map.json 和 migration.json，Hugo 通过 book-redirects.html 生成旧网址的跳转页。检查全站 slug 和旧网址，避免新笔记占用迁移前的地址。
+- `.github/workflows/publish-books.yml` 用 Quarto 编译变更的书。由机器人维护 .github/book-builds.json、static/books 和模板下载包。发布后等待工作流完成，核对机器人输出、同步最新 main，再验证最终提交的 Cloudflare 检查及线上页面。不得提交私人路径、快捷方式、未公开讲义、编译缓存或无关附件。
 - 小素材按文章放在 static/images 和 static/videos，历史 image 链接由 Hugo 兼容。大素材用作者提供的 Cloudflare R2 公开地址，核对可访问性，不推送密钥、签名参数或大文件副本。
 - .site-work 只自动清理符合脚本检查的旧 build 输出，保留当前与最近两份；任何 book 备份均保留。

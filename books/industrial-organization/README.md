@@ -5,6 +5,6 @@
 - `quarto preview`：本地预览。
 - `quarto render --to html`：输出到 `docs/`。
 - `source-map.json`：原文章、章节及讲义节号的对应关系。
-- 自动发布仅在 Quarto 完整渲染并验证后，将 `docs/` 同步到 `static/books/industrial-organization/`，更新学习页微观经济学栏目的书籍入口，不删除或覆盖原文章。
+- GitHub Actions 在渲染和校验通过后将 `docs/` 同步到 `static/books/industrial-organization/`。书稿只维护一份，Hugo 按章节映射将原笔记网址跳转到对应章节。
 
 章内数学式采用 Quarto/Pandoc 的 `$...$` 与 `$$...$$` 定界符，MathJax 渲染；原 Hugo shortcode 交叉引用已转换为书内章节链接。插图存入 `assets/`。

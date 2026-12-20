@@ -1,0 +1,14 @@
+.quarto/
+.quarto-local/
+docs/
+*_cache/
+*_files/
+.ipynb_checkpoints/
+.venv/
+.Rproj.user/
+.Rhistory
+.RData
+.DS_Store
+**/*.quarto_ipynb
+
+/.quarto/

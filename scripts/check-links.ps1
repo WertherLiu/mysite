@@ -14,7 +14,16 @@ foreach ($page in @('index.html','en/index.html','study/index.html')) {
     foreach ($m in [regex]::Matches($html,'(?:href|src)="(/(?!/)[^"]*)"')) {
         Test-GeneratedLink $m.Groups[1].Value
     }
-    if ($page -eq 'study/index.html' -and !$html.Contains('id="数学"')) { throw 'Study index was overwritten.' }
+    if ($page -eq 'study/index.html') {
+        foreach ($subject in '数学','宏观经济学','微观经济学','计量经济学') {
+            if (!$html.Contains('id="' + $subject + '"')) { throw "Missing section: $subject" }
+        }
+        foreach ($dir in Get-ChildItem -LiteralPath (Join-Path $repo 'books') -Directory) {
+            if (!(Test-Path -LiteralPath (Join-Path $dir.FullName '_quarto.yml'))) { continue }
+            $link = "/books/$($dir.Name)/"
+            if (!$html.Contains('href="' + $link + '"')) { throw "Missing book link: $link" }
+        }
+    }
 }
 foreach ($book in @('industrial-organization','financial-accounting')) {
     $map = if ($book -eq 'industrial-organization') { 'source-map.json' } else { 'migration.json' }
@@ -23,7 +32,7 @@ foreach ($book in @('industrial-organization','financial-accounting')) {
         $chapter = "/books/$book/" + $item.chapter.Replace('.qmd','.html')
         Test-GeneratedLink $chapter
         $old = Join-Path $root "study/$($item.id)/index.html"
-        if (!(Get-Content -LiteralPath $old -Raw).Contains($chapter)) { throw "Missing chapter link in $old" }
+        if (!(Get-Content -LiteralPath $old -Raw).Contains('content="0;url=' + $chapter + '"')) { throw "Missing chapter redirect in $old" }
     }
 }
 foreach ($page in Get-ChildItem -LiteralPath $root -File -Recurse -Filter '*.html') {
@@ -31,4 +40,4 @@ foreach ($page in Get-ChildItem -LiteralPath $root -File -Recurse -Filter '*.htm
         Test-GeneratedLink $m.Groups[1].Value
     }
 }
-Write-Host 'Verified navigation, study index, archived chapter links and local media.'
+Write-Host 'Verified navigation, study index, chapter redirects and local media.'

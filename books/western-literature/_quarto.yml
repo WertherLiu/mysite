@@ -1,0 +1,42 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "从卡夫卡到昆德拉"
+  subtitle: "20世纪的小说和小说家"
+  author: "刘亚林"
+  date: today
+  search: true
+  page-navigation: true
+  sidebar:
+    logo: assets/book-logo.png
+  chapters:
+    - index.qmd
+    - chapters/Chap1.qmd
+    - chapters/Chap2.qmd
+    - chapters/Chap3.qmd
+    - chapters/Chap4.qmd
+    - chapters/Chap5.qmd
+    - chapters/Chap6.qmd
+    - chapters/Chap7.qmd
+    - chapters/Chap8.qmd
+    - chapters/Chap9.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-copy: true
+    code-fold: show
+    fig-align: center
+
+execute:
+  freeze: auto
+
+

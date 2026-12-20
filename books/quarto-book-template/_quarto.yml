@@ -1,0 +1,32 @@
+project:
+  type: book
+  output-dir: docs
+
+lang: zh
+
+book:
+  title: "书籍标题"
+  subtitle: "用一句话说明这本书的主题"
+  author: "作者姓名"
+  search: true
+  page-navigation: true
+  chapters:
+    - index.qmd
+    - chapters/01-introduction.qmd
+    - chapters/02-core-concepts.qmd
+    - chapters/03-practice.qmd
+    - chapters/references.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    code-copy: true
+
+execute:
+  enabled: false

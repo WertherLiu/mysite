@@ -8,18 +8,12 @@ param(
 
 $ErrorActionPreference = 'Stop'
 $repoRoot = Split-Path $PSScriptRoot -Parent
-$registry = $null
 if ([string]::IsNullOrWhiteSpace($Source)) {
-    $registryPath = Join-Path $repoRoot 'books.local.json'
-    if (-not (Test-Path -LiteralPath $registryPath)) { throw 'Provide -Source or register the book in books.local.json.' }
-    $registry = Get-Content -LiteralPath $registryPath -Raw | ConvertFrom-Json -AsHashtable
-    if (-not $registry.ContainsKey($BookId)) { throw "No source registered for book: $BookId" }
-    $Source = $registry[$BookId].source
-    if ([string]::IsNullOrWhiteSpace($Source)) { throw "Empty source for book: $BookId" }
+    $Source = Join-Path $repoRoot "books/$BookId"
 }
 # Source manuscripts keep relative image paths; published HTML can use an R2 prefix.
-if ([string]::IsNullOrWhiteSpace($AssetBaseUrl) -and $null -ne $registry) {
-    $AssetBaseUrl = $registry[$BookId].assetBaseUrl
+if ([string]::IsNullOrWhiteSpace($AssetBaseUrl) -and $BookId -eq 'monetary-economics') {
+    $AssetBaseUrl = 'https://assets.yalinliu.org/Books/Money/assets/'
 }
 if (-not [string]::IsNullOrWhiteSpace($AssetBaseUrl)) {
     $assetUri = [uri]$AssetBaseUrl
@@ -51,7 +45,7 @@ foreach ($entry in Get-ChildItem -LiteralPath $sourceRoot -Force) {
 }
 Push-Location $staging
 try {
-    & quarto render --to html --output-dir _publish
+    & quarto render --to html --no-execute --output-dir _publish
     if ($LASTEXITCODE -ne 0) { throw 'Quarto failed; the website book directory has not been changed.' }
 } finally {
     Pop-Location

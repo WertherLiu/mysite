@@ -8,18 +8,25 @@
 
 ## 经济学
 
+### 宏观经济学
+
 1. 2026-06-08 [Money and Banking（货币经济学课程笔记）](/books/monetary-economics/)
-2. 2026-12-15 [财务会计（Financial Accounting）](/books/financial-accounting/)
+
+{{< notes "economics/macroeconomics" >}}
 
 ### 微观经济学
 
 1. 2026-12-18 [产业组织理论（Industrial Organization）](/books/industrial-organization/)
 
-### 宏观经济学
+{{< notes "economics/microeconomics" >}}
 
-{{< notes "economics" >}}
+### 计量经济学
+
+{{< notes "economics/econometrics" >}}
 
 ## 金融学
+
+1. 2026-12-15 [财务会计（Financial Accounting）](/books/financial-accounting/)
 
 {{< notes "finance" >}}
 

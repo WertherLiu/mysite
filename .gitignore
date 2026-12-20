@@ -2,3 +2,13 @@
 /.site-work/
 /books.local.json
 /books/*.lnk
+/books/*/.agents/
+/books/*/.codex/
+/books/*/.vscode/
+/books/*/.quarto*/
+/books/*/docs/
+/books/*/_book/
+/books/*/_freeze/
+/books/*/_publish/
+/books/*/.env*
+/books/*/**/*.pdf

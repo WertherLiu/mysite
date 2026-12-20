@@ -86,6 +86,13 @@ function Test-ContentChanges([string[]]$Changed) {
     foreach ($group in ($pages | Group-Object permalink)) {
         if ($group.Count -gt 1) { throw "Duplicate URL: $($group.Name) in $($group.Group.path -join ', ')" }
     }
+    foreach ($map in 'books/industrial-organization/source-map.json','books/financial-accounting/migration.json') {
+        $entries = Get-Content -LiteralPath $map -Raw | ConvertFrom-Json
+        foreach ($entry in $entries) {
+            $legacy = "/study/$($entry.id)/"
+            if ($pages.permalink -like "*/study/$($entry.id)/") { throw "Reserved chapter URL: $legacy" }
+        }
+    }
     foreach ($path in $Changed) {
         if ($path -notmatch '^content/.+\.md$' -or !(Test-Path -LiteralPath $path)) { continue }
         $page = $pages | Where-Object { $_.path.Replace('\','/') -eq $path }

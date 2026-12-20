@@ -1,0 +1,10 @@
+{{- /* Publish legacy note URLs from the same chapter maps used by Quarto. */ -}}
+{{- $maps := dict "financial-accounting" "migration.json" "industrial-organization" "source-map.json" -}}
+{{- range $book, $map := $maps -}}
+  {{- range (os.ReadFile (printf "books/%s/%s" $book $map) | transform.Unmarshal) -}}
+    {{- $target := printf "/books/%s/%s" $book (replace .chapter ".qmd" ".html") -}}
+    {{- $html := printf `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>笔记已收入书籍</title><link rel="canonical" href="%s"><meta http-equiv="refresh" content="0;url=%s"></head><body><a href="%s">阅读书中对应章节</a></body></html>` $target $target $target -}}
+    {{- $page := resources.FromString (printf "study/%s/index.html" .id) $html -}}
+    {{- $page.Publish -}}
+  {{- end -}}
+{{- end -}}

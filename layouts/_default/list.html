@@ -1,4 +1,7 @@
 {{ partial "header.html" . }}
+{{ if and (eq .Lang "cn") (eq .RelPermalink "/study/") }}
+  {{ partial "book-redirects.html" . }}
+{{ end }}
 
 <main class="content">
 

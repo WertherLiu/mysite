@@ -1,0 +1,55 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "Money and Banking"
+  author: "刘亚林"
+  date: today
+  search: true
+  page-navigation: true
+  sidebar:
+    logo: assets/book-logo.png
+  chapters:
+    - index.qmd
+    - part: "Central Banks and the Banking System"
+      chapters:
+        - "Chap1.qmd"
+        - "Chap2.qmd"
+        - "Chap3.qmd"
+        - "Chap4.qmd"
+        - "Chap5.qmd"
+        - "Chap6.qmd"
+        - "Chap7.qmd"
+        - "Chap8.qmd"
+    - part: "Monetary Policy"
+      chapters:
+        - "Chap9.qmd"
+        - "Chap10.qmd"
+        - "Chap11.qmd"
+        - "Chap12.qmd"
+        - "Chap13.qmd"
+        - "Chap14.qmd"
+        - "Chap15.qmd"
+        - "Chap16.qmd"
+        - "Chap17.qmd"
+    - part: "Exchange Rate Regimes and the Euro"
+      chapters:
+        - "Chap18.qmd"
+        - "Chap19.qmd"
+
+bibliography: references.bib
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-copy: true
+    code-fold: show
+    fig-align: center
+
+execute:
+  freeze: auto
