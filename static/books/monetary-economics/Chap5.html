@@ -77,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -122,7 +151,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">货币经济学课程笔记</span></a>
+ <span class="menu-text">Money and Banking</span></a>
   </div>
 </li>
         <li class="sidebar-item sidebar-item-section">
@@ -307,6 +336,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#other-responses-bad-banks-insurance-equity-injections" id="toc-other-responses-bad-banks-insurance-equity-injections" class="nav-link" data-scroll-target="#other-responses-bad-banks-insurance-equity-injections"><span class="header-section-number">5.4.5</span> Other Responses: Bad Banks, Insurance, Equity Injections</a></li>
   </ul></li>
   <li><a href="#bank-resolution-in-europe" id="toc-bank-resolution-in-europe" class="nav-link" data-scroll-target="#bank-resolution-in-europe"><span class="header-section-number">5.5</span> Bank Resolution in Europe</a></li>
+  <li><a href="#worked-example-following-one-mortgage-payment" id="toc-worked-example-following-one-mortgage-payment" class="nav-link" data-scroll-target="#worked-example-following-one-mortgage-payment"><span class="header-section-number">5.6</span> Worked example: following one mortgage payment</a></li>
   </ul>
 </nav>
     </div>
@@ -332,6 +362,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<p><a href="https://yalinliu.org/books/monetary-economics-zh/Chap5.html">中文版</a> · <a href="https://yalinliu.org/en/study/">Study</a></p>
 <p>We have discussed how the banking system works and the role that banks play as financial intermediaries during “normal times.” Over the next few weeks, we are going to cover banking crisis. We will focus on how and why they happen, on how governments attempt to prevent them, and on policy options for dealing with them when they occur.</p>
 <div id="fig-ch05-01" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -749,6 +780,15 @@ Figure&nbsp;5.5: Bank stock prices by country during the global financial crisis
 <li>The power to enforce FDIC-style “purchase and assumption” deals.</li>
 </ul>
 <p>In 2017, Banco Popular of Spain was declared “failing or likely to fail”. Shareholders and subordinated bondholders lost their money. The bank was sold to another bank (Santander) for one euro. Depositors were protected and no state money is used.</p>
+</section>
+<section id="worked-example-following-one-mortgage-payment" class="level2" data-number="5.6">
+<h2 data-number="5.6" class="anchored" data-anchor-id="worked-example-following-one-mortgage-payment"><span class="header-section-number">5.6</span> Worked example: following one mortgage payment</h2>
+<p>Zhang buys a home for RMB 1 million with a 20% down payment. A 30-year amortising loan of RMB 800,000 at a nominal annual rate of 5% calls for 360 monthly payments. With <span class="math inline">\(r=0.05/12\)</span>, each payment is</p>
+<p><span class="math display">\[
+A=\frac{800{,}000r}{1-(1+r)^{-360}}\approx 4{,}294.57.
+\]</span></p>
+<p>Suppose a special purpose vehicle buys 1,000 identical loans and issues 8,000 equal pass-through claims with face value RMB 100,000 each. Ignoring fees, defaults and prepayments, Li receives <span class="math inline">\(1{,}000A/8{,}000\)</span>, or about RMB 536.82 in the first month. Roughly RMB 416.67 is interest and the remainder is a return of principal.</p>
+<p>If borrowers refinance, Li may recover principal sooner than expected just when reinvestment rates are low. If many borrowers default together, recoveries and guarantees determine the losses. Splitting the pool into many claims does not diversify away a common fall in house prices.</p>
 
 
 </section>

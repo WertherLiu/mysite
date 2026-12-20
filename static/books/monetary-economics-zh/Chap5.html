@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-Hans" xml:lang="zh-Hans"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>5&nbsp; 银行危机 – 货币经济学</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./Chap6.html" rel="next">
+<link href="./Chap4.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "没有结果",
+    "search-matching-documents-text": "匹配的文档",
+    "search-copy-link-title": "复制搜索链接",
+    "search-hide-matches-text": "隐藏其它匹配结果",
+    "search-more-match-text": "更多匹配结果",
+    "search-more-matches-text": "更多匹配结果",
+    "search-clear-button-title": "清除",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "提交",
+    "search-label": "搜索"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">跳至主要内容</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="工具栏">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="展开或折叠侧边栏导航" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Chap1.html">中央银行与银行体系</a></li><li class="breadcrumb-item"><a href="./Chap5.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">银行危机</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="搜索" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="网站">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">货币经济学</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="搜索"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">货币经济学课程笔记</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">中央银行与银行体系</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">银行与金融中介</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">流动性与偿付能力</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">中央银行与货币创造</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">美联储与欧洲央行</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap5.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">银行危机</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">银行经营中的激励问题</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">微观审慎监管</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">宏观审慎政策</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">货币政策</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">货币供给</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">货币主义</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">美联储如何设定利率</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">欧洲央行如何设定利率</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">债券、收益率与预期理论</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">期限溢价、信用风险与抵押品</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">量化宽松</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">菲利普斯曲线与通胀预期</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">实际利率与泰勒规则</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">汇率制度与欧元</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">汇率制度与欧元</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap19.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">欧元危机</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">目录</h2>
+   
+  <ul>
+  <li><a href="#挤兑传染与信贷收缩" id="toc-挤兑传染与信贷收缩" class="nav-link active" data-scroll-target="#挤兑传染与信贷收缩"><span class="header-section-number">5.1</span> 挤兑、传染与信贷收缩</a></li>
+  <li><a href="#年全球金融危机" id="toc-年全球金融危机" class="nav-link" data-scroll-target="#年全球金融危机"><span class="header-section-number">5.2</span> 2008–2009 年全球金融危机</a>
+  <ul class="collapse">
+  <li><a href="#抵押贷款支持证券" id="toc-抵押贷款支持证券" class="nav-link" data-scroll-target="#抵押贷款支持证券"><span class="header-section-number">5.2.1</span> 抵押贷款支持证券</a></li>
+  <li><a href="#经济危机的背景" id="toc-经济危机的背景" class="nav-link" data-scroll-target="#经济危机的背景"><span class="header-section-number">5.2.2</span> 经济危机的背景</a></li>
+  </ul></li>
+  <li><a href="#银行倒闭与处置" id="toc-银行倒闭与处置" class="nav-link" data-scroll-target="#银行倒闭与处置"><span class="header-section-number">5.3</span> 银行倒闭与处置</a></li>
+  <li><a href="#防范和应对银行危机" id="toc-防范和应对银行危机" class="nav-link" data-scroll-target="#防范和应对银行危机"><span class="header-section-number">5.4</span> 防范和应对银行危机</a>
+  <ul class="collapse">
+  <li><a href="#存款保险" id="toc-存款保险" class="nav-link" data-scroll-target="#存款保险"><span class="header-section-number">5.4.1</span> 存款保险</a></li>
+  <li><a href="#最后贷款人" id="toc-最后贷款人" class="nav-link" data-scroll-target="#最后贷款人"><span class="header-section-number">5.4.2</span> 最后贷款人</a></li>
+  <li><a href="#政府如何处理银行危机" id="toc-政府如何处理银行危机" class="nav-link" data-scroll-target="#政府如何处理银行危机"><span class="header-section-number">5.4.3</span> 政府如何处理银行危机？</a></li>
+  </ul></li>
+  <li><a href="#欧洲的银行处置机制" id="toc-欧洲的银行处置机制" class="nav-link" data-scroll-target="#欧洲的银行处置机制"><span class="header-section-number">5.5</span> 欧洲的银行处置机制</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Chap1.html">中央银行与银行体系</a></li><li class="breadcrumb-item"><a href="./Chap5.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">银行危机</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">银行危机</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><a href="https://yalinliu.org/books/monetary-economics/Chap5.html">English</a> · <a href="https://yalinliu.org/study/">学习目录</a></p>
+<p>在前边的内容中，我们已经讨论过在正常时期，银行体系如何运转。接下来我们将聚焦于“非正常时期”，即银行危机。讨论一系列话题包括银行危机产生原因，危害，如何应对危机……在这一节我们先学习关于银行危机的基础知识。</p>
+<section id="挤兑传染与信贷收缩" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="挤兑传染与信贷收缩"><span class="header-section-number">5.1</span> 挤兑、传染与信贷收缩</h2>
+<p>我们已经知道，银行盈利的基本模式是：银行向借款人收取较高贷款利率，同时向存款人支付较低存款利率，中间利差就是利润来源。</p>
+<p>但这一过程可能出现问题：</p>
+<ul>
+<li>借款人违约；</li>
+<li>银行投资的资产下跌；</li>
+<li>股票、债券等投资失败。</li>
+</ul>
+<p>如果银行资产价值低于它欠存款人和债权人的金额，银行就出现资不抵债。一旦公众怀疑银行破产，存款人担心拿不回钱，就会集中提款，这就是 <strong>bank run 银行挤兑</strong>。比如：</p>
+<ul>
+<li>2007 年英国 Northern Rock 出现零售银行挤兑；</li>
+<li>2013 年塞浦路斯银行倒闭，部分存款人遭受重大损失。</li>
+</ul>
+<div id="fig-ch05-01" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch05-01-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://assets.yalinliu.org/Books/Money/assets/part5/fig-05-01.jpg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch05-01-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+图&nbsp;5.1: 历史上的银行挤兑
+</figcaption>
+</figure>
+</div>
+<p>当银行挤兑发生时，银行最开始可以用流动性最强的资产偿还存款人，例如：</p>
+<ul>
+<li>现金；</li>
+<li>中央银行超额准备金；</li>
+<li>政府债券。</li>
+</ul>
+<p>但这些流动资产用完后，银行就必须出售不容易快速变现的资产，例如：</p>
+<ul>
+<li>长期客户贷款；</li>
+<li>房地产资产。</li>
+</ul>
+<p>如果银行急着卖这些非流动资产，通常只能以低价出售，这叫 <strong>fire sale 资产甩卖</strong>。结果是：银行原本可能只是被怀疑有问题，但因为被迫低价卖资产，资产价值进一步下降，真的变得更加资不抵债。所以，银行挤兑具有自我实现性质：<strong>即使谣言是假的，挤兑本身也可能让银行变成真的破产。</strong></p>
+<p>单个银行倒闭本身不一定会造成系统性危机。问题在于：一家银行倒闭后，存款人会怀疑其他银行是否也有类似风险。例如：</p>
+<ul>
+<li>如果一家银行因某类贷款亏损，其他银行是否也持有类似贷款？</li>
+<li>如果两家银行业务模式类似，公众可能认为它们风险也类似。</li>
+<li>甚至银行名字相似，也可能让公众误以为风险相同。</li>
+</ul>
+<p>因此，银行挤兑可能具有 <strong>contagion 传染性</strong>。一家银行出问题后，存款人开始从其他银行取钱，银行危机往往不是单个事件，而是一批银行一起出问题。</p>
+<p>银行危机会严重限制企业和家庭获得信贷，我们用简化的资产负债表说明：</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>资产</th>
+<th>负债与权益</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>现金和准备金</td>
+<td>存款</td>
+</tr>
+<tr class="even">
+<td>证券</td>
+<td>其他借款</td>
+</tr>
+<tr class="odd">
+<td>贷款</td>
+<td>权益资本</td>
+</tr>
+</tbody>
+</table>
+<p>根据资产负债表恒等式：贷款 = 存款 + 其他借款 + 权益资本 − 现金和准备金 − 证券</p>
+<p>因此，如果危机中：</p>
+<ul>
+<li>存款减少：如果客户不信任银行，把钱取出来放在现金中，银行可贷资金减少。</li>
+<li>其他借款减少： 债券市场和其他资金提供者不愿意再借钱给银行。</li>
+<li>银行增加现金和准备金：银行为了防范提款，会持有更多现金和准备金。</li>
+<li>银行增加可出售证券：银行即使投资，也会选择更容易卖出的证券，而不是发放长期贷款。</li>
+</ul>
+<p>那么银行不愿意发新贷款，旧贷款到期后也不再续贷，而是把钱留作现金、准备金、证券，或者用于偿还流出的存款和到期债务。这就是 <strong>credit crunch 信贷紧缩</strong>。</p>
+<p>银行是金融中介，对许多经济活动至关重要，例如：</p>
+<ul>
+<li>买房；</li>
+<li>买车；</li>
+<li>创业；</li>
+<li>企业投资。</li>
+</ul>
+<p>银行危机发生后，银行不再有效发挥金融中介功能，经济活动会受到打击。受影响特别明显的部门包括：</p>
+<ul>
+<li>房屋建设；</li>
+<li>耐用消费品；</li>
+<li>中小企业投资。</li>
+</ul>
+<p>信贷减少还会打击企业和消费者信心，进一步压低总需求。因此，银行危机经常会引发严重衰退，例如 2007/2008 全球金融危机。历史上最严重的1929年经济危机期间，银行系统也发生了严重的失灵。前美联储主席Bernanke对1929年的经济危机中银行系统的作用表述如下：</p>
+<blockquote class="blockquote">
+<p>The banking problems of 1930-33 disrupted the credit allocation process by creating large, unplanned changes in the channels of credit flow. Fear of runs led to large withdrawals of deposits, precautionary increases in reserve deposit ratios, and an increased desire by banks for very liquid or rediscountable assets. These factors, plus the actual failures, forced a contraction of the banking system’s role in the intermediation of credit.</p>
+<p>As the real costs of intermediation increased, some borrowers (especially households, farmers, and small firms) found credit to be expensive and difficult to obtain. The effects of this credit squeeze on aggregate demand helped convert the severe but not unprecedented downturn of 1929-30 into a protracted depression.</p>
+</blockquote>
+<p>现代银行危机比过去复杂，主要有三个原因。</p>
+<ol type="1">
+<li><strong>非存款融资增加</strong>。 现代银行大量依赖债券市场和银行间市场融资。存款保险可以减少零售存款挤兑，但非存款资金更容易“跑路”。</li>
+<li><strong>银行间联系更紧密</strong>。 一家银行倒闭可能直接损害其他银行，因为银行之间互相借贷。</li>
+<li><strong>金融资产与负反馈循环</strong>。 现代银行持有大量金融资产，这些资产每天按市场价格估值。危机中银行抛售资产，资产价格下跌，其他银行也要减记资产价值，导致资本进一步下降。</li>
+</ol>
+<p>所以现代银行危机更容易演化为系统性危机。现代银行越来越依赖非存款融资，原因有三个。</p>
+<ol type="1">
+<li><strong>金融市场深化</strong>。养老金基金、货币市场基金等机构可以直接购买银行债券或给银行提供短期贷款。</li>
+<li><strong>金融全球化</strong>。 在开放经济中，一国储蓄不一定等于本国投资。储蓄高、投资低的国家可以把资金借给其他国家银行。课件举例：危机前德国等经常账户顺差国向爱尔兰、葡萄牙、希腊等逆差国银行提供大量资金。</li>
+<li><strong>金融自由化/放松监管</strong>。银行资金来源和贷款对象的限制逐渐放松。</li>
+</ol>
+<p>现代银行危机很少一开始就是普通存款人排队取钱。更常见的是：</p>
+<ul>
+<li>银行间市场不愿意再借钱；</li>
+<li>债券投资者不愿续借；</li>
+<li>机构投资者迅速撤资。</li>
+</ul>
+<p>非存款融资比存款更不稳定，因为机构投资者更关注银行风险，也更容易迅速撤出资金。比如Northern Rock的案例中，表面上是存款人挤兑，但实际上在普通存款人排队前，其他资金提供者已经开始撤资。等英格兰银行宣布紧急支持后，普通存款人才意识到问题严重。</p>
+<div id="fig-ch05-02" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch05-02-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://assets.yalinliu.org/Books/Money/assets/part5/fig-05-02.jpg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch05-02-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+图&nbsp;5.2: 2007 年北岩银行门前排队的储户
+</figcaption>
+</figure>
+</div>
+<p>银行间市场本来有正面作用：</p>
+<ul>
+<li>帮助银行满足准备金要求；</li>
+<li>让存款多但贷款机会少的银行把资金借给贷款机会多但存款少的银行。</li>
+</ul>
+<p>但它也会放大系统性风险，我们看下边的这个例子：</p>
+<ul>
+<li>A、B、C 三家银行各有 1000 万欧元权益资本；</li>
+<li>A 向 B 借 2500 万欧元；</li>
+<li>B 向 C 借 1500 万欧元；</li>
+<li>A 因房地产贷款亏损 3500 万欧元，破产；</li>
+<li>B 收不回 A 的 2500 万欧元，也破产；</li>
+<li>C 收不回 B 的 1500 万欧元，也破产。</li>
+</ul>
+<p>这说明：一家银行倒闭可能通过银行间债务链条拖垮整个系统。这就是 <strong>systemic risk 系统性风险</strong>。</p>
+<p>这个例子比较极端，因为它要求第一家银行的损失足以超过整个系统资本。我们引入更现实的机制：<strong>资产价格甩卖</strong>。当银行遇到危机，需要快速卖出股票、债券等金融资产来偿还存款人或债权人时，会对资产价格产生下行压力。现代监管要求银行尽可能按照市场价格记录可交易资产，也就是 <strong>mark to market 按市值计价</strong>。所以如果一家银行抛售资产导致资产价格下跌，其他银行即使没有直接卷入，也必须下调自己资产的账面价值。结果是：</p>
+<ul>
+<li>其他银行权益资本下降；</li>
+<li>其他银行偿付能力变差；</li>
+<li>危机通过资产价格传导给整个系统。</li>
+</ul>
+<p>欧元区 2011/2012 年危机展示了银行与政府之间的新型系统性风险。机制有两个方向。</p>
+<ol type="1">
+<li>银行危机会拖累政府。 如果政府大规模救助银行，财政负担上升，市场可能怀疑政府偿债能力。爱尔兰就是典型例子。</li>
+<li>政府债务危机会拖累银行。欧元区银行大量持有本国政府债券。如果政府债务违约，例如希腊，银行资产价值就会下降，银行也可能破产。</li>
+</ol>
+<p>这形成 <strong>bank-sovereign doom loop 银行—主权死亡循环</strong>：银行弱化政府财政，政府财政弱化银行资产，二者相互强化。</p>
+</section>
+<section id="年全球金融危机" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="年全球金融危机"><span class="header-section-number">5.2</span> 2008–2009 年全球金融危机</h2>
+<section id="抵押贷款支持证券" class="level3" data-number="5.2.1">
+<h3 data-number="5.2.1" class="anchored" data-anchor-id="抵押贷款支持证券"><span class="header-section-number">5.2.1</span> 抵押贷款支持证券</h3>
+<p>在介绍2008年世界经济危机前，我们先介绍一类特殊的资产：<strong>抵押贷款支持证券</strong>（Mortgage-Backed Securities，MBS）。我们看下边这个例子：</p>
+<ol type="1">
+<li>张三买一套 100 万元的房子，首付 20 万元，贷款 80 万元，期限 30 年，名义年利率 5%，按月等额本息偿还。设月利率为 <span class="math inline">\(r=0.05/12\)</span>，每月还款额为 <span class="math display">\[
+A=\frac{800000r}{1-(1+r)^{-360}}\approx 4294.57\text{ 元}。
+\]</span></li>
+<li>银行发放 1,000 笔相同的贷款，合计 8 亿元。为提前收回资金，银行可以把贷款出售给特殊目的载体（SPV）。</li>
+<li>假设 SPV 发行 8,000 份同等权利的证券，每份面值 10 万元。忽略服务费、提前还款与违约，李四买入一份，每月分到的本息约为 <span class="math inline">\(1000A/8000=536.82\)</span> 元。其中首月利息约 416.67 元，其余是收回的本金。</li>
+</ol>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>情况</th>
+<th>对李四的影响</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>借款人正常还款</td>
+<td>按份额分得本金和利息</td>
+</tr>
+<tr class="even">
+<td>利率下降，借款人提前还款</td>
+<td>本金提前收回，可能只能以较低利率再投资</td>
+</tr>
+<tr class="odd">
+<td>许多借款人同时违约</td>
+<td>回款减少，具体损失取决于抵押品处置、担保与证券分层</td>
+</tr>
+</tbody>
+</table>
+<p>单笔贷款的违约风险可以通过分散投资减轻。全国房价一起下跌时，许多贷款却会同时恶化。2008 年危机期间，部分抵押贷款支持证券因此大幅贬值。</p>
+<p>美国住房抵押贷款市场中的几家重要机构：</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 11%">
+<col style="width: 40%">
+<col style="width: 48%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>机构</th>
+<th>全称</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>房利美</strong></td>
+<td>Fannie Mae（联邦国家抵押贷款协会）</td>
+<td>1938年成立，政府背景，发行量最大</td>
+</tr>
+<tr class="even">
+<td><strong>房地美</strong></td>
+<td>Freddie Mac（联邦住房贷款抵押公司）</td>
+<td>1970年成立，与房利美并列</td>
+</tr>
+<tr class="odd">
+<td><strong>吉利美</strong></td>
+<td>Ginnie Mae（政府国家抵押贷款协会）</td>
+<td>完全政府所有，专门针对FHA/VA贷款，信用最高</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="经济危机的背景" class="level3" data-number="5.2.2">
+<h3 data-number="5.2.2" class="anchored" data-anchor-id="经济危机的背景"><span class="header-section-number">5.2.2</span> 经济危机的背景</h3>
+<p>2000年代早期，全球处于一个 <strong>极低利率时代</strong>。低利率降低了购房贷款成本，使家庭更容易借更多钱买房。抵押贷款利率下降以后，住房需求上升，进而推动房价上涨。美国、爱尔兰、西班牙等国家都出现了房地产价格繁荣和住房建设繁荣。</p>
+<p>美国问题的特殊之处在于出现了大量 <strong>sub-prime mortgage lending</strong>，即次级抵押贷款。所谓次级贷款，是指借款人信用记录较差、还款能力较弱，但仍然获得住房贷款。正常情况下，这类贷款风险很高，银行应该谨慎发放。但在当时，银行和金融机构通过 <strong>securitisation</strong>，也就是证券化，把这些抵押贷款打包成金融证券出售给投资者。</p>
+<p>既然次贷MBS有风险，为什么银行和投资者还愿意购买？</p>
+<ol type="1">
+<li>房价上涨预期：金融机构相信房价会继续上涨。即使借款人违约，银行或投资者也认为可以收回房屋并出售，由于房价上涨，出售房屋仍能覆盖贷款本金。因此，他们承认违约概率较高，但低估了实际损失风险。</li>
+<li>分散化幻觉：他们相信 <strong>地理分散化</strong> 能够降低风险。MBS背后对应的是美国不同地区的住房贷款。过去美国确实出现过地区性房价下跌，但较少出现全国范围内房价同时下跌。因此，投资者误以为将不同地区贷款打包后，风险已经被充分分散。</li>
+<li>评级依赖：评级机构给许多MBS很高的信用评级，甚至很多由次级抵押贷款支持的证券也获得了AAA评级。AAA评级通常意味着极低违约风险，因此这些资产看起来像是安全资产。</li>
+<li>欺诈问题。许多次贷申请材料中存在收入、房产价值、自住情况、第二抵押权等方面的虚假或错误信息。也就是说，贷款基础资产本身的质量比表面上更差。</li>
+<li>宏观稳定幻觉：当时人们处在所谓 <strong>Great Moderation</strong> 的观念中。自1980年代中期以来，宏观经济波动明显下降，许多人相信经济已经进入低波动、低风险时代。因此，他们低估了宏观层面同时出现大规模违约和房价下跌的可能性。</li>
+</ol>
+<p>次级抵押贷款发放在2005年达到高峰。到2006年，随着抵押贷款利率上升，以及近期贷款质量较差的证据逐渐显现，融资繁荣结束。当融资繁荣停止时，房价已经偏离基本面。于是从2006年春季开始，美国房价先是缓慢下降，随后加速下跌。房价下跌带来两个后果：一是很多借款人无法继续还款；二是很多人进入 <strong>negative equity</strong>，即负资产状态。所谓负资产，是指房屋市场价值低于未偿还贷款本金。</p>
+<p>美国许多州存在 <strong>non-recourse mortgages</strong>，即无追索权抵押贷款。在这种制度下，借款人可以把房子交还给银行，不再继续承担贷款债务，这被形象地称为 <strong>jingle mail</strong>。如果房屋卖价低于贷款金额，损失由银行或MBS投资者承担。即使在有追索权的州，银行追讨债务的法律过程也通常缓慢且昂贵。因此，原本MBS应该依赖抵押贷款产生稳定还款现金流，但现在大量抵押贷款变成了“清算资产”的过程：服务机构收回房子，再尽可能高价出售。结果是违约潮迅速出现。</p>
+<p>到2008年，投资者开始意识到全球银行体系的风险远比之前想象的大。</p>
+<ol type="1">
+<li><strong>资产风险暴露</strong>。许多全球性银行，尤其是欧洲银行，购买了大量MBS。有些原本负责出售MBS的银行，到2008年也发现自己持有了大量自己发行或相关的产品。除此之外，很多大型银行还参与大量自营交易，也就是用自己的资产负债表进行市场投资。在市场下跌时，这些交易也可能产生巨额损失。</li>
+<li><strong>资本和融资脆弱性</strong>。大型银行普遍杠杆率很高，资本不足以吸收大规模损失。与此同时，许多银行高度依赖短期非存款融资。一旦短期融资市场不愿意继续借钱给银行，银行就会遭遇流动性危机。</li>
+</ol>
+<p>我们之前已经介绍给两类问题 <strong>solvency problem</strong> 和 <strong>liquidity problem</strong>：</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 12%">
+<col style="width: 55%">
+<col style="width: 31%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>问题类型</th>
+<th>含义</th>
+<th>在危机中的表现</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>偿付能力问题</td>
+<td>资产价值低于负债，资本被亏损侵蚀</td>
+<td>MBS损失、交易资产损失、资本不足</td>
+</tr>
+<tr class="even">
+<td>流动性问题</td>
+<td>即使资产未必完全不够，但短期内借不到钱、还不上到期债务</td>
+<td>短期批发融资撤离、非存款挤兑</td>
+</tr>
+</tbody>
+</table>
+<div id="fig-ch05-03" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch05-03-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://assets.yalinliu.org/Books/Money/assets/part5/fig-05-03.jpg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch05-03-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+图&nbsp;5.3: 危机前的资本比率与短期融资依赖
+</figcaption>
+</figure>
+</div>
+<p>2008年的危险在于，两类问题叠加：投资者担心银行资不抵债，于是不愿意继续融资；融资断裂又迫使银行抛售资产，进一步恶化偿付能力。</p>
+<p>危机的早期迹象在2007年8月已经出现。当时市场开始担心次贷MBS损失会影响不同金融机构。从2007年8月起，美联储、欧洲央行和英格兰银行都大幅增加了流动性供给操作，因为一些脆弱银行开始失去融资。当时政策主要解决的是 <strong>liquidity problem</strong>，即给银行提供流动性；但对于危机核心的 <strong>solvency problem</strong>，也就是大型国际银行是否资本不足、是否真正资不抵债，政策回应很有限。</p>
+<p>到2008年9月，美国政府认为此前的救助已经引起政治争议，并且可能树立了不好的先例，也就是市场会预期政府总会救助大型金融机构。于是，当Lehman Brothers遭遇类似Bear Stearns的非存款挤兑时，美联储和美国财政部决定不再救助。Lehman Brothers于2008年9月15日申请破产。雷曼破产后，金融市场陷入恐慌。由于市场无法判断哪些金融机构能够偿还债务、哪些不能，许多金融市场在接下来数周乃至数月中事实上陷入瘫痪。世界经济陷入了自1930年代以来最严重的衰退。衰退有三个主要驱动因素。</p>
+<ol type="1">
+<li>房价下跌。房屋价值下降后，家庭财富缩水，消费下降。过去一些家庭可以通过房屋净值再融资或房屋净值贷款获得额外资金，这种 <strong>home equity release</strong> 渠道消失了。同时，由于房价下跌，住房建设利润下降，建筑业也急剧收缩。</li>
+<li>债务危机。危机前，政府、企业和家庭都积累了较高债务。危机爆发后，这些部门不得不削减开支、降低杠杆。家庭减少消费，企业减少投资，政府可能实施财政紧缩。这些都会压低总需求。</li>
+<li>金融条件恶化。金融部门脆弱会加剧衰退。银行需要缩小资产负债表，也就是去杠杆，这导致对家庭和企业的贷款大幅下降。信贷下降又进一步压制消费和投资。</li>
+</ol>
+<p>此后，全球政策态度迅速转变。各国当局认为不能再允许更多银行倒闭，否则会造成更大破坏。美国很快通过了 <strong>Troubled Assets Relief Programme, TARP</strong>，规模为7000亿美元，用于稳定银行体系；其他国家也出台了紧急措施。</p>
+<p>把银行同业拆借利率与隔夜指数掉期利率的差距，和各国银行股价放在一起观察，可以分别看到融资市场和股权市场如何反映这次冲击。</p>
+<div id="fig-ch05-04" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch05-04-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://assets.yalinliu.org/Books/Money/assets/part5/fig-05-04.jpg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch05-04-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+图&nbsp;5.4: 全球金融危机期间的 LIBOR–OIS 利差
+</figcaption>
+</figure>
+</div>
+<div id="fig-ch05-05" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch05-05-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://assets.yalinliu.org/Books/Money/assets/part5/fig-05-05.jpg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch05-05-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+图&nbsp;5.5: 危机期间各国银行股价
+</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="银行倒闭与处置" class="level2" data-number="5.3">
+<h2 data-number="5.3" class="anchored" data-anchor-id="银行倒闭与处置"><span class="header-section-number">5.3</span> 银行倒闭与处置</h2>
+<p>监管者不能等到公众都知道银行出问题后才行动，因为那时可能已经引发恐慌和传染。提前干预有两个理由。</p>
+<ol type="1">
+<li>避免恐慌和传染。</li>
+<li>防止银行管理层 <strong>gamble for resurrection 为复活而赌博</strong>：如果银行管理层知道银行快破产，可能会选择高风险投资，希望一把翻身。因为如果成功，银行可能活下来；如果失败，损失由债权人、存款保险基金或纳税人承担。</li>
+</ol>
+<p>因此，监管者通常会要求银行：</p>
+<ul>
+<li>重新资本化；</li>
+<li>如果无法资本化，就关闭或处置银行。</li>
+</ul>
+<p>银行处置是指监管者接管资不抵债银行，并用银行资产偿还债权人的过程。由于资产不足以偿还负债，就必须决定谁承担损失。</p>
+<ol type="1">
+<li>首先，股东承担损失。银行被清算时，普通股股东通常最先归零，优先股股东也可能损失。</li>
+<li>然后是债权人与存款人。有些高级债券与存款在合同中具有同等地位，称为 <strong>pari passu 同等清偿地位</strong>。例如，如果银行资产只够支付 80% 的存款和高级债券，那么高级债券持有人每 1 美元只能拿回 80 美分。</li>
+<li><strong>Subordinated bonds 次级债券</strong> 的清偿顺序低于存款和高级债券。如果银行被清算，只有在存款人和高级债券持有人得到偿还后，次级债券持有人才能拿回钱。</li>
+</ol>
+<p>如果在清偿过程中，资产不足以覆盖存款，存款保险基金会补偿存款人。存款保险是政府承诺保障存款人资金安全。如果存款人知道自己的钱由政府担保，就不会因为恐慌而挤兑银行。美国大萧条后建立了存款保险制度，由 FDIC 管理，资金来自被保险银行缴纳的费用。即使银行倒闭，大多数存款人仍能拿回钱。注意：存款保险和 pari passu 条款是两回事。银行清算时，存款人和高级债券持有人可能同等受损；但之后政府只补偿存款人的损失，不补偿债券持有人。</p>
+<p>美国 FDIC 经常处理银行倒闭，避免银行滥用存款保险。常见处置方式有：</p>
+<ol type="1">
+<li><strong>清算银行</strong>：银行关闭，存款人收到补偿支票。</li>
+<li><strong>购买与承接 purchase and assumption</strong>：FDIC 安排另一家银行接收存款，并提供资金弥补资产不足。</li>
+<li><strong>好银行/坏银行分离</strong>：好资产和核心业务放入“好银行”，低质量资产和低等级负债放入“坏银行”。</li>
+</ol>
+</section>
+<section id="防范和应对银行危机" class="level2" data-number="5.4">
+<h2 data-number="5.4" class="anchored" data-anchor-id="防范和应对银行危机"><span class="header-section-number">5.4</span> 防范和应对银行危机</h2>
+<section id="存款保险" class="level3" data-number="5.4.1">
+<h3 data-number="5.4.1" class="anchored" data-anchor-id="存款保险"><span class="header-section-number">5.4.1</span> 存款保险</h3>
+<p>危机前，很多国家只有部分存款保险。例如爱尔兰过去只保障存款的 90%，并且最高只到 2 万欧元。问题是：部分保险不能有效阻止挤兑。因为：</p>
+<ul>
+<li>没有人愿意损失 10%；</li>
+<li>大额存款人仍有大量资金没有保险；</li>
+<li>大额存款往往占银行存款的重要部分。</li>
+</ul>
+<p>所以 2008 年危机后，很多国家提高了保险额度。美国个人账户存款保险上限提高到 25 万美元。欧洲承诺保障 10 万欧元以内存款。存款保险可以防止存款挤兑，但也带来 <strong>moral hazard 道德风险</strong>。</p>
+<ul>
+<li>如果存款人知道政府会保障存款，他们就不会认真监督银行风险。</li>
+<li>银行也可能承担更大风险，因为即使失败，政府也会补偿存款人。</li>
+</ul>
+<p>所以存款保险虽然能稳定银行体系，但如果缺乏监管，也可能鼓励银行冒险。</p>
+</section>
+<section id="最后贷款人" class="level3" data-number="5.4.2">
+<h3 data-number="5.4.2" class="anchored" data-anchor-id="最后贷款人"><span class="header-section-number">5.4.2</span> 最后贷款人</h3>
+<p>即使有存款保险，银行仍可能遇到流动性问题。中央银行的一个关键职能是 <strong>lender of last resort 最后贷款人</strong>。当银行无法从市场获得资金时，央行可以向银行贷款。Walter Bagehot 的经典原则是：</p>
+<blockquote class="blockquote">
+<p>央行为了阻止恐慌，应该向有偿付能力的机构自由放贷，但要求优质抵押品。</p>
+</blockquote>
+<p>央行应该救助暂时缺乏流动性的银行，而不是救助真正破产的银行。2008 年后，美联储和欧洲央行都提供了大量最后贷款人支持，但这些政策也引发争议。如果一家银行实际上已经破产，且抵押品质量很差，那么央行贷款实际上是在用公共资金补偿私人债权人。因此央行在危机中放贷时必须谨慎。</p>
+<p>问题在于危机中很难区分 <strong>流动性问题</strong> 和 <strong>偿付能力问题</strong>。</p>
+<ul>
+<li>流动性问题：银行资产大于负债，但短期现金不足；</li>
+<li>偿付能力问题：银行资产小于负债，已经资不抵债。</li>
+</ul>
+<p>Northern Rock 危机中，英格兰银行行长 Mervyn King 一开始不愿大量放贷，就是担心道德风险。欧元区的 ELA 紧急流动性援助也常被批评决策不透明、政治化。</p>
+</section>
+<section id="政府如何处理银行危机" class="level3" data-number="5.4.3">
+<h3 data-number="5.4.3" class="anchored" data-anchor-id="政府如何处理银行危机"><span class="header-section-number">5.4.3</span> 政府如何处理银行危机？</h3>
+<p>现代银行危机中的问题包括：</p>
+<ul>
+<li>非存款融资不稳定；</li>
+<li>银行持有大量市场化金融资产；</li>
+<li>金融系统高度互联。</li>
+</ul>
+<p>政府首先要判断：这家银行是否具有系统重要性？</p>
+<ul>
+<li>它倒闭会不会导致整个金融体系不稳定？</li>
+<li>它是不是 <strong>too big to fail 大到不能倒</strong>？</li>
+</ul>
+<p>但政府也要小心：大型银行可能不是 too big to fail，而是 <strong>too big to save 大到救不起</strong>。爱尔兰的例子说明，政府救助银行可能损害自身信用评级，甚至需要国际救助。此外，如果大银行知道政府会救它，也可能承担更多风险，形成新的道德风险。面对严重问题银行，政府有两个选择：</p>
+<ol type="1">
+<li>进行银行处置，让未保险债权人承担损失；</li>
+<li>使用公共资金偿还未保险债权人，例如债券持有人。</li>
+</ol>
+<p>政府要考虑两个因素。</p>
+<ol type="1">
+<li>系统性风险。如果让债权人损失会导致其他银行倒闭，政府可能选择保护他们。</li>
+<li>道德风险。 如果政府总是保护未保险债权人，投资者会觉得自己不用承担风险，未来更愿意把钱借给高风险银行。</li>
+</ol>
+<p>因此，政府必须在金融稳定和道德风险之间权衡。</p>
+<p>2008 年全球金融危机中，非存款融资迅速撤离银行。这些资金提供者包括：</p>
+<ul>
+<li>养老金基金；</li>
+<li>货币市场基金；</li>
+<li>其他银行；</li>
+<li>大型机构投资者。</li>
+</ul>
+<p>为了帮助银行继续融资，很多国家为银行新借款提供国家担保。爱尔兰在 2008 年 9 月 30 日采取极端做法：几乎对六大银行所有负债提供国家担保。这意味着如果银行无法偿还债券借款，爱尔兰政府代替银行偿还。后来 Anglo Irish Bank 和 Irish Nationwide 被证明深度资不抵债，最终成本约 360 亿欧元。Patrick Honohan 的报告认为：</p>
+<blockquote class="blockquote">
+<p>在当时全球金融市场极度恐慌的背景下，爱尔兰确实需要某种广泛担保，否则银行体系可能几天内崩溃。</p>
+</blockquote>
+<p>但是，担保范围过大也有严重问题。特别是：</p>
+<ul>
+<li>把长期债券也纳入担保；</li>
+<li>把部分次级债务也纳入担保；</li>
+</ul>
+<p>这些债务本来不需要立即保护，因为它们不是短期流动性压力的来源。这样做反而限制了之后的银行处置选择，并增加了国家承担损失的可能性。</p>
+<p>除担保外，政府还采取了三类政策。</p>
+<ol type="1">
+<li><strong>国家注资 recapitalisation</strong>。政府向银行投入资金，增加银行资本，通常获得银行股份。例如美国 TARP 最初想买问题资产，后来变成给大银行注入资本。</li>
+<li><strong>国家资产管理机构</strong>。政府设立机构接收银行坏资产，例如爱尔兰 NAMA。这样可以减少银行资产质量的不确定性。但如果政府从私人银行购买资产，可能需要高价购买以吸引银行参与。</li>
+<li><strong>资产保险计划</strong>。英国政府向银行提供保险，约定超过一定金额的贷款损失由政府承担。这可以减少银行不确定性，但会让纳税人承担下行风险。</li>
+</ol>
+</section>
+</section>
+<section id="欧洲的银行处置机制" class="level2" data-number="5.5">
+<h2 data-number="5.5" class="anchored" data-anchor-id="欧洲的银行处置机制"><span class="header-section-number">5.5</span> 欧洲的银行处置机制</h2>
+<p>Lehman Brothers 倒闭后，有人认为教训是：不能让银行倒闭，政府必须保护银行债权人。但爱尔兰担保说明另一面：有些银行可能 <strong>too big to save 大到救不起</strong>。随着很多政府债务水平上升，公共财政无法承受大规模银行救助。</p>
+<p>但Lehman 事件真正的问题不是让银行倒闭本身，而是市场不清楚哪些机构会被救、哪些会倒闭。因此，危机后政策重点转向：建立清晰的银行处置规则，尤其是对系统重要性金融机构进行有序处置。欧洲政策也逐渐转向：优先让私人债权人承担损失，而不是动用公共资金。</p>
+<p>2015 年 1 月 1 日，欧盟实施 <strong>Bank Recovery and Resolution Directive, BRRD</strong>。它是欧洲银行处置的统一规则框架。BRRD 的核心思想是：</p>
+<blockquote class="blockquote">
+<p>如果银行失败，损失应首先由银行股东和债权人承担，而不是由纳税人承担。</p>
+</blockquote>
+<p>这标志着欧洲从 bail-out 转向 bail-in。</p>
+<ul>
+<li><strong>bail-out</strong>：政府用公共资金救助银行；</li>
+<li><strong>bail-in</strong>：银行内部股东和债权人承担损失，债务被减记或转为股权。</li>
+</ul>
+<p>BRRD 有五个主要目标。</p>
+<p>第一，<strong>预防银行失败</strong>。 银行必须制定恢复计划，在关键指标恶化但尚未破产前启动。</p>
+<p>第二，<strong>保护金融稳定</strong>。 欧盟和国家机构可以处置银行，同时避免金融服务中断。</p>
+<p>第三，<strong>保护纳税人</strong>。 引入 bail-in 工具，减少政府救助成本。银行需要持有足够的自有资金和合格负债，即 MREL，用于吸收损失。</p>
+<p>第四，<strong>建立单一处置委员会 SRB</strong>。 这是欧元区层面的机构，可以提前干预问题银行，进行估值并实施处置工具。</p>
+<p>第五，<strong>建立单一处置基金 SRF</strong>。 资金来自银行缴费，用于支付处置成本。</p>
+<p>BRRD 规定了几种处置工具。</p>
+<p>第一，<strong>Bail-in 工具</strong>。 可以减记银行对债权人的债务，或把债务转换为股权。</p>
+<p>第二，<strong>出售业务工具</strong>。 处置机构可以把银行或部分业务出售给其他买家，不一定需要股东同意。</p>
+<p>第三，<strong>过桥银行工具</strong>。 建立临时过桥银行，维持关键功能，最多两年，等待出售给私人买家。未出售部分有序清算。</p>
+<p>第四，<strong>资产分离工具</strong>。 把资产和负债转移到独立资产管理机构，类似坏银行。</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "已复制");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "已复制");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"可滚动的代码","output":"可滚动的输出"};
+  </script>
+<nav class="page-navigation" aria-label="页面">
+  <div class="nav-page nav-page-previous">
+      <a href="./Chap4.html" class="pagination-link" aria-label="美联储与欧洲央行">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">美联储与欧洲央行</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./Chap6.html" class="pagination-link" aria-label="银行经营中的激励问题">
+        <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">银行经营中的激励问题</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

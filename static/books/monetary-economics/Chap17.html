@@ -151,7 +151,7 @@ window.Quarto = {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">货币经济学课程笔记</span></a>
+ <span class="menu-text">Money and Banking</span></a>
   </div>
 </li>
         <li class="sidebar-item sidebar-item-section">
@@ -323,6 +323,7 @@ window.Quarto = {
   <li><a href="#less-concern-about-inflation" id="toc-less-concern-about-inflation" class="nav-link" data-scroll-target="#less-concern-about-inflation"><span class="header-section-number">17.4.2</span> Less Concern About Inflation</a></li>
   </ul></li>
   <li><a href="#high-inflation-and-monetary-tightening" id="toc-high-inflation-and-monetary-tightening" class="nav-link" data-scroll-target="#high-inflation-and-monetary-tightening"><span class="header-section-number">17.5</span> High Inflation and Monetary Tightening</a></li>
+  <li><a href="#reading-the-intercept-in-a-policy-rule" id="toc-reading-the-intercept-in-a-policy-rule" class="nav-link" data-scroll-target="#reading-the-intercept-in-a-policy-rule"><span class="header-section-number">17.6</span> Reading the intercept in a policy rule</a></li>
   </ul>
 </nav>
     </div>
@@ -348,6 +349,7 @@ window.Quarto = {
 </header>
 
 
+<p><a href="https://yalinliu.org/books/monetary-economics-zh/Chap17.html">中文版</a> · <a href="https://yalinliu.org/en/study/">Study</a></p>
 <section id="real-interest-rates" class="level2" data-number="17.1">
 <h2 data-number="17.1" class="anchored" data-anchor-id="real-interest-rates"><span class="header-section-number">17.1</span> Real Interest Rates</h2>
 <p>We have described how central banks control short-term interest rates on interbank loans. We have also described how longer-term interest rates are affected by expectations about what will happen to short-term rates in the future. It is through this mechanism that central banks influence risk-free rates at all maturities.</p>
@@ -444,7 +446,6 @@ Tip
 \end{aligned}
 \]</span></p>
 <p>This rule implied that there should have been highly negative federal funds rates during the global financial crisis and again during the COVID pandemic. The lecturer updated this rule using monthly data through October 2023.</p>
-<p><em>Figure 1. Glenn Rudebusch’s Taylor Rule</em></p>
 <div id="fig-ch17-01" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ch17-01-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -456,7 +457,6 @@ Figure&nbsp;17.1: Glenn Rudebusch’s Taylor Rule
 </figure>
 </div>
 <p>Source: Rudebusch (2009).</p>
-<p><em>Figure 2. Unemployment Gap and Core Inflation: Inputs into the Rudebusch Taylor Rule</em></p>
 <div id="fig-ch17-02" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ch17-02-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -468,7 +468,6 @@ Figure&nbsp;17.2: Inputs into the Rudebusch Taylor Rule
 </figure>
 </div>
 <p>Source: Author’s calculations based on data from the St.&nbsp;Louis Fed.</p>
-<p><em>Figure 3. Updated Rudebusch Taylor Rule: Actual Federal Funds Rate and Predicted Rate</em></p>
 <div id="fig-ch17-03" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ch17-03-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -527,7 +526,6 @@ Figure&nbsp;17.3: An Update of Rudebusch’s Graph
 <li>Second, they were concerned that a global recession might be approaching, implying falling inflation.</li>
 <li>Third, the real interest rate that matters for the economy is probably not the short-term policy rate minus the current backward-looking measure of inflation. Longer-term real rates—defined as long-term rates minus expected inflation—did increase.</li>
 </ol>
-<p><em>Figure 4. Monetary Policy Rates Around the World</em></p>
 <div id="fig-ch17-04" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ch17-04-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -538,6 +536,11 @@ Figure&nbsp;17.4: Monetary Policy Rates Around the World
 </figcaption>
 </figure>
 </div>
+</section>
+<section id="reading-the-intercept-in-a-policy-rule" class="level2" data-number="17.6">
+<h2 data-number="17.6" class="anchored" data-anchor-id="reading-the-intercept-in-a-policy-rule"><span class="header-section-number">17.6</span> Reading the intercept in a policy rule</h2>
+<p>With inflation of 4% and an output gap of −1%, the original Taylor rule gives <span class="math inline">\(4+0.5(4-2)+0.5(-1)+2=6.5\)</span> percent. It contains two distinct assumptions of 2 percent, one for the inflation objective and one for the equilibrium real interest rate.</p>
+<p>Now use the Rudebusch specification from the lecture. With core inflation of 2% and no unemployment gap, its implied nominal rate is <span class="math inline">\(0.75+1.75(2)=4.25\)</span> percent. Subtracting 2% expected inflation gives an approximate real rate of 2.25%. The intercept of 0.75 is therefore not itself an estimate of the neutral real rate.</p>
 
 
 </section>

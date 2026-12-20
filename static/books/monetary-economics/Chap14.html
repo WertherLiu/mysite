@@ -151,7 +151,7 @@ window.Quarto = {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">货币经济学课程笔记</span></a>
+ <span class="menu-text">Money and Banking</span></a>
   </div>
 </li>
         <li class="sidebar-item sidebar-item-section">
@@ -344,16 +344,17 @@ window.Quarto = {
 </header>
 
 
+<p><a href="https://yalinliu.org/books/monetary-economics-zh/Chap14.html">中文版</a> · <a href="https://yalinliu.org/en/study/">Study</a></p>
 <section id="term-premia" class="level2" data-number="14.1">
 <h2 data-number="14.1" class="anchored" data-anchor-id="term-premia"><span class="header-section-number">14.1</span> Term Premia</h2>
 <p>Recall the expectations theory:</p>
 <p><span class="math display">\[
-i_{nt}=\frac{1}{n}E_t\sum_{k=0}^{n} i_{1,t+k}
+i_{nt}=\frac{1}{n}E_t\sum_{k=0}^{n-1} i_{1,t+k}
 \]</span></p>
 <p>Yield curve should only slope upwards if markets expect that short-term interest rates will be increasing. But the yield curve almost always slopes up: Markets cannot always be expecting short rates to be increasing!</p>
 <p>Alternative: Adapt the model to allow for a positive <em>term premium</em>:</p>
 <p><span class="math display">\[
-i_{nt}=\mu_n+\frac{1}{n}E_t\sum_{k=0}^{n} i_{1,t+k}
+i_{nt}=\mu_n+\frac{1}{n}E_t\sum_{k=0}^{n-1} i_{1,t+k}
 \]</span></p>
 <p>where</p>
 <p><span class="math display">\[
@@ -361,7 +362,7 @@ i_{nt}=\mu_n+\frac{1}{n}E_t\sum_{k=0}^{n} i_{1,t+k}
 \]</span></p>
 <p>Term premia may vary over time. In this case, the model is:</p>
 <p><span class="math display">\[
-i_{nt}=\mu_{nt}+\frac{1}{n}E_t\sum_{k=0}^{n} i_{1,t+k}
+i_{nt}=\mu_{nt}+\frac{1}{n}E_t\sum_{k=0}^{n-1} i_{1,t+k}
 \]</span></p>
 <section id="bond-returns" class="level3" data-number="14.1.1">
 <h3 data-number="14.1.1" class="anchored" data-anchor-id="bond-returns"><span class="header-section-number">14.1.1</span> Bond Returns</h3>
@@ -379,7 +380,7 @@ P_{t+1}=\frac{\$1{,}000}{1.03}\approx\$971.
 <p><span class="math display">\[
 P_{t+1}=\frac{\$1{,}000}{1.10}\approx\$909.
 \]</span></p>
-<p>The seller has incurred a one-year return of approximately −3.4%.</p>
+<p>The seller has incurred a one-year return of approximately −3.55%.</p>
 <p>The effect is far greater for a long-term bond. A ten-year bond purchased one year earlier for approximately $744 is now worth only about $424 when yields jump from 3% to 10%:</p>
 <p><span class="math display">\[
 P_t=\frac{\$1{,}000}{(1.03)^{10}}\approx\$744,
@@ -412,7 +413,6 @@ P_{t+1}=\frac{\$1{,}000}{(1.10)^9}\approx\$424.
 <p>This means that a downward-sloping yield curve (sometimes called <strong>an inverted yield curve</strong>) is a strong sign that financial markets think short-term rates are going to decline. This may be because financial markets think there is going to be a recession.</p>
 <p>As you can see from the next graph, the ten-year Treasury yield being close to or below the two-year yield has regularly been an indicator that there will be a recession (as indicated by the shaded recession bars).</p>
 <p>In recent years, the yield curve was inverted but a recession didn’t happen. No indicator is perfect!</p>
-<p><em>Figure 1. Difference between the 10-year and 2-year US Treasury yields, with shaded US recession periods (FRED; lecture slide 8).</em></p>
 <div id="fig-ch14-01" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ch14-01-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -501,7 +501,6 @@ R=\frac{S+p(1-c)}{1-p}.
 <li>Mortgages: The house is used as collateral and usually it’s pretty good collateral. Set schedule for repayments and people are generally very reluctant to default and lose their home.</li>
 </ol>
 <p>This suggests interest rates on credit cards should be the highest, then personal loans, then car loans, then mortgages. The chart below confirms that this is indeed the case.</p>
-<p><em>Figure 2. US interest rates on credit cards, personal loans, car loans, and 30-year fixed-rate mortgages (FRED).</em></p>
 <div id="fig-ch14-02" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ch14-02-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -518,9 +517,8 @@ Figure&nbsp;14.2: Interest Rates on Different Types of Household Borrowing
 <h2 data-number="14.5" class="anchored" data-anchor-id="corporate-bond-rates"><span class="header-section-number">14.5</span> Corporate Bond Rates</h2>
 <p>Large public corporations have their credit-worthiness rated by independent ratings agencies such as Moody’s and Standard and Poor’s. Moody’s system gives the highest-rated firms get an AAA rating while firms that are an “adequate” credit risk are given a BAA rating.</p>
 <p>Corporate bond yields tend to move in line with yields on Treasuries of similar maturities, usually around seven years. But BAA bond yields are higher than AAA rates. This reflects higher perceived default rates.</p>
-<p>Because default risk goes up and down over the cycle, the “risk spreads（风险利差：风险资产的收益率，减去无风险资产（美国国债）收益率的差额）”associated with these bonds tend to display a cyclical pattern, rising during and after recessions, when corporate default risks are high.</p>
+<p>Because default risk goes up and down over the cycle, the risk spreads (yields relative to comparable Treasuries) associated with these bonds tend to display a cyclical pattern, rising during and after recessions, when corporate default risks are high.</p>
 <p>These risk spreads spiked upwards to all-time highs during the period after the Lehmans bankruptcy in 2008. Spreads have actually fallen a bit over the past year despite fears of a possible upcoming recession.</p>
-<p><em>Figure 3. Moody’s AAA and BAA corporate bond yields compared with the 7-year US Treasury yield (FRED).</em></p>
 <div id="fig-ch14-03" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ch14-03-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -531,7 +529,6 @@ Figure&nbsp;14.3: Relationship Between Treasury and Corporate Bonds
 </figcaption>
 </figure>
 </div>
-<p><em>Figure 4. AAA and BAA corporate bond spreads over the 7-year US Treasury yield, with shaded US recession periods (FRED).</em></p>
 <div id="fig-ch14-04" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ch14-04-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">

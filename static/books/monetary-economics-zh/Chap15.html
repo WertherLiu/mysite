@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-Hans" xml:lang="zh-Hans"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>15&nbsp; 量化宽松 – 货币经济学</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./Chap16.html" rel="next">
+<link href="./Chap14.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "没有结果",
+    "search-matching-documents-text": "匹配的文档",
+    "search-copy-link-title": "复制搜索链接",
+    "search-hide-matches-text": "隐藏其它匹配结果",
+    "search-more-match-text": "更多匹配结果",
+    "search-more-matches-text": "更多匹配结果",
+    "search-clear-button-title": "清除",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "提交",
+    "search-label": "搜索"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">跳至主要内容</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="工具栏">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="展开或折叠侧边栏导航" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Chap9.html">货币政策</a></li><li class="breadcrumb-item"><a href="./Chap15.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">量化宽松</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="搜索" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="网站">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">货币经济学</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="搜索"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">货币经济学课程笔记</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">中央银行与银行体系</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">银行与金融中介</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">流动性与偿付能力</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">中央银行与货币创造</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">美联储与欧洲央行</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">银行危机</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">银行经营中的激励问题</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">微观审慎监管</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">宏观审慎政策</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">货币政策</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">货币供给</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">货币主义</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">美联储如何设定利率</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">欧洲央行如何设定利率</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">债券、收益率与预期理论</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">期限溢价、信用风险与抵押品</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap15.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">量化宽松</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">菲利普斯曲线与通胀预期</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">实际利率与泰勒规则</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">汇率制度与欧元</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">汇率制度与欧元</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap19.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">欧元危机</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">目录</h2>
+   
+  <ul>
+  <li><a href="#量化宽松如何实施" id="toc-量化宽松如何实施" class="nav-link active" data-scroll-target="#量化宽松如何实施"><span class="header-section-number">15.1</span> 量化宽松如何实施？</a>
+  <ul class="collapse">
+  <li><a href="#美联储的资产购买" id="toc-美联储的资产购买" class="nav-link" data-scroll-target="#美联储的资产购买"><span class="header-section-number">15.1.1</span> 美联储的资产购买</a></li>
+  <li><a href="#欧元体系的资产购买" id="toc-欧元体系的资产购买" class="nav-link" data-scroll-target="#欧元体系的资产购买"><span class="header-section-number">15.1.2</span> 欧元体系的资产购买</a></li>
+  </ul></li>
+  <li><a href="#央行为什么要实行量化宽松" id="toc-央行为什么要实行量化宽松" class="nav-link" data-scroll-target="#央行为什么要实行量化宽松"><span class="header-section-number">15.2</span> 央行为什么要实行量化宽松？</a>
+  <ul class="collapse">
+  <li><a href="#供求曲线与希腊债券" id="toc-供求曲线与希腊债券" class="nav-link" data-scroll-target="#供求曲线与希腊债券"><span class="header-section-number">15.2.1</span> 供求曲线与希腊债券</a></li>
+  </ul></li>
+  <li><a href="#量化宽松的争议" id="toc-量化宽松的争议" class="nav-link" data-scroll-target="#量化宽松的争议"><span class="header-section-number">15.3</span> 量化宽松的争议</a>
+  <ul class="collapse">
+  <li><a href="#准备金与银行放贷" id="toc-准备金与银行放贷" class="nav-link" data-scroll-target="#准备金与银行放贷"><span class="header-section-number">15.3.1</span> 准备金与银行放贷</a></li>
+  <li><a href="#银行利润" id="toc-银行利润" class="nav-link" data-scroll-target="#银行利润"><span class="header-section-number">15.3.2</span> 银行利润</a></li>
+  <li><a href="#财政影响" id="toc-财政影响" class="nav-link" data-scroll-target="#财政影响"><span class="header-section-number">15.3.3</span> 财政影响</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Chap9.html">货币政策</a></li><li class="breadcrumb-item"><a href="./Chap15.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">量化宽松</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">量化宽松</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><a href="https://yalinliu.org/books/monetary-economics/Chap15.html">English</a> · <a href="https://yalinliu.org/study/">学习目录</a></p>
+<section id="量化宽松如何实施" class="level2" data-number="15.1">
+<h2 data-number="15.1" class="anchored" data-anchor-id="量化宽松如何实施"><span class="header-section-number">15.1</span> 量化宽松如何实施？</h2>
+<p>我们在之前的课堂中已经提到过QE，但还未正式介绍QE。QE 这个名字虽然在公众讨论中很常见，但其实不是一个特别准确的术语，更为正式的称呼是：<strong>large scale open market operations involving asset purchases by central banks</strong>。</p>
+<p>简单说，QE 就是中央银行通过大规模购买资产，扩大自身资产负债表，同时增加商业银行在央行的准备金余额。具体过程是：</p>
+<ol type="1">
+<li>中央银行购买金融资产，例如国债、抵押贷款支持证券等；</li>
+<li>央行不是用已有资金付款，而是通过增加商业银行在央行的准备金账户余额来支付；</li>
+<li>因此央行资产端增加债券，负债端增加银行准备金。</li>
+</ol>
+<p>可以把它写成一个简化资产负债表：</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>中央银行资产</th>
+<th>中央银行负债</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>增加：购买的债券</td>
+<td>增加：商业银行准备金</td>
+</tr>
+</tbody>
+</table>
+<p>所以，QE 并不是直接“把钱发给普通人”，也不是普通财政支出，而是央行通过购买资产来创造准备金。</p>
+<section id="美联储的资产购买" class="level3" data-number="15.1.1">
+<h3 data-number="15.1.1" class="anchored" data-anchor-id="美联储的资产购买"><span class="header-section-number">15.1.1</span> 美联储的资产购买</h3>
+<p>美联储第一次实施 QE 是在 <strong>2008 年全球金融危机期间</strong>。从 2008 年末到 2010 年 6 月，美联储购买了约 <strong>2.1 万亿美元</strong>的资产，包括：</p>
+<ol type="1">
+<li>mortgage-backed securities，抵押贷款支持证券，MBS；</li>
+<li>US Treasury bonds，美国国债。</li>
+</ol>
+<p>之后，美联储又进行了几轮 QE：</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>时间</th>
+<th>背景</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2010 年 11 月至 2011 年 6 月</td>
+<td>第二轮 QE</td>
+</tr>
+<tr class="even">
+<td>2012 年 9 月至 2014 年 10 月</td>
+<td>第三轮 QE</td>
+</tr>
+<tr class="odd">
+<td>疫情期间</td>
+<td>新一轮大规模资产购买</td>
+</tr>
+</tbody>
+</table>
+<p>这些资产购买使美联储资产负债表大幅扩张。现在美联储正在逐步缩减资产持有量，但方式主要是：<strong>让到期资产自然退出，而不是主动大量卖出证券。</strong>这对应通常说的 <strong>quantitative tightening，QT，量化紧缩</strong>。</p>
+<div id="fig-ch15-01" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch15-01-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://assets.yalinliu.org/Books/Money/assets/part15/fig-15-01.jpg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch15-01-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+图&nbsp;15.1: 美联储资产构成
+</figcaption>
+</figure>
+</div>
+<div id="fig-ch15-02" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch15-02-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://assets.yalinliu.org/Books/Money/assets/part15/fig-15-02.jpg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch15-02-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+图&nbsp;15.2: 美联储购债时的货币创造
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="欧元体系的资产购买" class="level3" data-number="15.1.2">
+<h3 data-number="15.1.2" class="anchored" data-anchor-id="欧元体系的资产购买"><span class="header-section-number">15.1.2</span> 欧元体系的资产购买</h3>
+<p>与美联储不同，欧洲央行在 2008—2009 年全球金融危机和 2010—2012 年欧债危机期间没有立即实施标准意义上的 QE。欧洲央行直到 <strong>2015 年</strong>才推出 <strong>Asset Purchase Programme，APP，资产购买计划</strong>，原因是当时欧元区通胀长期低于 2% 目标。</p>
+<p>APP 的执行方式有几个特点：</p>
+<ol type="1">
+<li>ECB 自己购买 8% 的资产；</li>
+<li>各国央行按照 <strong>capital key</strong>购买剩下 92%；</li>
+<li>capital key 根据各国在欧元区的人口和 GDP 比重计算；</li>
+<li>APP 主要购买政府债券，也购买部分私人债券；</li>
+<li>各国央行主要购买本国政府发行的债券。</li>
+</ol>
+<p>疫情期间，欧元体系又推出 <strong>PEPP，Pandemic Emergency Purchase Programme，疫情紧急购买计划</strong>，从 2020 年 3 月到 2022 年 3 月购买了约 <strong>1.8 万亿欧元</strong>资产。</p>
+<p>和美联储一样，欧元体系现在也主要通过让资产到期自然退出，而不是主动大量抛售。</p>
+<div id="fig-ch15-03" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch15-03-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://assets.yalinliu.org/Books/Money/assets/part15/fig-15-03.jpg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch15-03-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+图&nbsp;15.3: 欧元体系资产构成
+</figcaption>
+</figure>
+</div>
+<div id="fig-ch15-04" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch15-04-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://assets.yalinliu.org/Books/Money/assets/part15/fig-15-04.jpg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch15-04-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+图&nbsp;15.4: 欧元体系负债构成
+</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="央行为什么要实行量化宽松" class="level2" data-number="15.2">
+<h2 data-number="15.2" class="anchored" data-anchor-id="央行为什么要实行量化宽松"><span class="header-section-number">15.2</span> 央行为什么要实行量化宽松？</h2>
+<p>中央银行实施 QE 是为了降低重要金融市场中的长期收益率。这些市场包括：</p>
+<ol type="1">
+<li>政府债券市场；</li>
+<li>抵押贷款支持证券市场；</li>
+<li>其他长期金融资产市场。</li>
+</ol>
+<p>央行希望通过降低这些基准利率，进一步影响其他借贷利率，例如：</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>被影响的利率</th>
+<th>影响机制</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>房贷利率</td>
+<td>长期国债和 MBS 收益率下降</td>
+</tr>
+<tr class="even">
+<td>企业债利率</td>
+<td>长期基准利率下降</td>
+</tr>
+<tr class="odd">
+<td>消费信贷利率</td>
+<td>金融条件整体放松</td>
+</tr>
+<tr class="even">
+<td>股价和资产价格</td>
+<td>折现率下降，资产价格上升</td>
+</tr>
+</tbody>
+</table>
+<p>因此，QE 的目的不是单纯增加银行准备金，而是当短期政策利率已经接近零甚至为负时，通过降低长期利率、提高资产价格、改善金融条件来刺激经济支出。</p>
+<p>这背后的理论基础在于传统模型中，长期风险贷款利率可以写成： <span class="math display">\[
+i_{N,t}^{\mathrm{risky}} = i_{N,t}^{\mathrm{safe}} + \text{信用利差}
+\]</span> 也就是：</p>
+<blockquote class="blockquote">
+<p>长期风险贷款利率 = 长期无风险利率 + 风险溢价。</p>
+</blockquote>
+<p>其中：</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>部分</th>
+<th>决定因素</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>长期无风险利率</td>
+<td>对未来短期利率的预期</td>
+</tr>
+<tr class="even">
+<td>风险溢价</td>
+<td>违约风险、抵押品质量等</td>
+</tr>
+</tbody>
+</table>
+<p>按照这个框架，如果短期利率已经很低，央行可以通过 <strong>forward guidance，前瞻指引</strong>告诉市场：未来很长时间都会维持低利率，从而压低长期无风险利率。</p>
+<p>但是现实中还有其他影响长期利率的渠道，这就是 QE 要发挥作用的地方。如果按照公式，债券收益率似乎完全由无风险利率和风险溢价决定。公式的成立依赖于很多假设，比如消费者的同质化。但现实中，投资者并不完全相同。</p>
+<p>假设某只债券收益率从 3% 降到 2%，也就是债券价格上升。此时需求可能下降，原因有两个：</p>
+<ol type="1">
+<li>投资者风险偏好不同：有些投资者在收益率为 3% 时觉得风险收益比可以接受；但当收益率降到 2% 时，他们觉得补偿不足，不愿意继续持有。</li>
+<li>投资者对违约风险的判断不同。一些投资者在 3% 收益率下认为这只债券相对于无风险债券有吸引力；但在 2% 收益率下，他们可能觉得它不再划算。</li>
+</ol>
+<p>所以，债券也存在需求曲线：</p>
+<blockquote class="blockquote">
+<p>债券价格越高，收益率越低，投资者需求越少。</p>
+</blockquote>
+<p>这是后面分析 QE 的基础。如果某种债券的供给固定，而需求曲线向下倾斜，那么市场均衡价格由供给和需求决定。</p>
+<p>央行购买某种债券会产生两种等价理解：</p>
+<ol type="1">
+<li>总需求曲线右移：央行成为额外买方，增加对该债券的需求。需求上升导致债券价格上升，收益率下降。</li>
+<li>私人部门可持有供给减少：央行买走一部分债券后，私人部门可交易、可持有的债券数量减少，相当于私人部门面对的供给曲线向左移动。结果同样是价格上升、收益率下降。</li>
+</ol>
+<p>虽然现实中的债券价格不是简单由两条曲线交点机械决定，而是由市场交易员和经纪人在连续交易中撮合买卖形成的。但供求逻辑仍然成立：</p>
+<blockquote class="blockquote">
+<p>当买入需求很强时，价格会上升，收益率会下降。</p>
+</blockquote>
+<p>现实中很难找到“干净”的 QE 效果案例。原因是 QE 之后利率下降，可能有两个原因：</p>
+<ol type="1">
+<li>央行实际购买债券造成供求变化；</li>
+<li>QE 也向市场释放信号：未来政策利率会长期维持低位。</li>
+</ol>
+<p>所以，需要找到一种能区分这两种机制的案例。引用 Christoph Trebesch 和 Jeromin Zettelmeyer 的研究，研究欧洲央行在 2010 年 5 月购买希腊政府债券的影响。</p>
+<p>研究关注：</p>
+<ol type="1">
+<li>2010 年 5 月 7 日到 5 月 17 日之间希腊债券收益率变化；</li>
+<li>有些债券被 ECB 购买；</li>
+<li>有些债券没有被 ECB 购买；</li>
+<li>比较两类债券收益率变化。</li>
+</ol>
+<p>结论是：</p>
+<blockquote class="blockquote">
+<p>只有被 ECB 购买的债券收益率明显下降，而且 ECB 买得越多，收益率下降越多。</p>
+</blockquote>
+<p>这支持了 QE 的资产购买渠道，而不仅仅是前瞻指引渠道。由于无法确定哪一种机制在发挥作用，Ben Bernanke 曾开玩笑说：</p>
+<blockquote class="blockquote">
+<p>QE 的问题是，它在实践中有效，但在理论中无效。</p>
+</blockquote>
+<p>课件引用 Bernanke 2020 年美国经济学会主席演讲中总结的证据。根据 Ihrig et al.&nbsp;的研究：</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 34%">
+<col style="width: 65%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>政策</th>
+<th>估计效果</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>QE1</td>
+<td>使 10 年期 term premium 下降 34 个基点</td>
+</tr>
+<tr class="even">
+<td>Maturity Extension Program</td>
+<td>使期限溢价进一步下降 28 个基点</td>
+</tr>
+<tr class="odd">
+<td>QE3</td>
+<td>公告时进一步降低期限溢价 31 个基点，之后还继续下降</td>
+</tr>
+</tbody>
+</table>
+<p>QE 确实能降低长期利率，但需要非常大规模的资产购买，才能带来相对有限的利率下降。美联储创造约 <strong>3.5 万亿美元</strong>资金购买长期债券，长期收益率下降不到 1 个百分点。</p>
+<section id="供求曲线与希腊债券" class="level3" data-number="15.2.1">
+<h3 data-number="15.2.1" class="anchored" data-anchor-id="供求曲线与希腊债券"><span class="header-section-number">15.2.1</span> 供求曲线与希腊债券</h3>
+<p>依次观察需求曲线、市场均衡和央行购债后的变化。若票息和本金不变，交易价格上升就意味着到期收益率下降。</p>
+<div id="fig-ch15-05" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch15-05-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://assets.yalinliu.org/Books/Money/assets/part15/fig-15-05.jpg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch15-05-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+图&nbsp;15.5: 债券需求曲线
+</figcaption>
+</figure>
+</div>
+<div id="fig-ch15-06" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch15-06-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://assets.yalinliu.org/Books/Money/assets/part15/fig-15-06.jpg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch15-06-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+图&nbsp;15.6: 债券市场供求与均衡价格
+</figcaption>
+</figure>
+</div>
+<div id="fig-ch15-07" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch15-07-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://assets.yalinliu.org/Books/Money/assets/part15/fig-15-07.jpg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch15-07-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+图&nbsp;15.7: 购债如何推高价格、压低收益率
+</figcaption>
+</figure>
+</div>
+<p>比较欧洲央行买入和未买入的希腊债券，有助于区分特定证券的供求变化与整个市场的利率预期变化。</p>
+<div id="fig-ch15-08" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch15-08-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://assets.yalinliu.org/Books/Money/assets/part15/fig-15-08.jpg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch15-08-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+图&nbsp;15.8: 欧洲央行购债与希腊国债收益率
+</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="量化宽松的争议" class="level2" data-number="15.3">
+<h2 data-number="15.3" class="anchored" data-anchor-id="量化宽松的争议"><span class="header-section-number">15.3</span> 量化宽松的争议</h2>
+<p>公众讨论中经常出现对QE的误解。</p>
+<section id="准备金与银行放贷" class="level3" data-number="15.3.1">
+<h3 data-number="15.3.1" class="anchored" data-anchor-id="准备金与银行放贷"><span class="header-section-number">15.3.1</span> 准备金与银行放贷</h3>
+</section>
+<section id="银行利润" class="level3" data-number="15.3.2">
+<h3 data-number="15.3.2" class="anchored" data-anchor-id="银行利润"><span class="header-section-number">15.3.2</span> 银行利润</h3>
+</section>
+<section id="财政影响" class="level3" data-number="15.3.3">
+<h3 data-number="15.3.3" class="anchored" data-anchor-id="财政影响"><span class="header-section-number">15.3.3</span> 财政影响</h3>
+<p>今天QE也带来了许多负面作用。QE 发生时，全球很多国家的政策利率接近零。中央银行大量购买国债、MBS 等长期资产。这些债券是在低利率时期买入的，所以它们的收益率通常很低。</p>
+<p>现在政策利率上升了，央行通常要按照政策利率向商业银行准备金支付利息。而准备金规模又非常大，那么央行每年支付给商业银行的利息成本会变得很高。因而过去 QE 买入的低收益债券，与现在高利率环境下需要支付利息的准备金之间，出现了收益—成本倒挂。</p>
+<p>央行过去通常是赚钱的。它持有资产获得利息收入，扣除成本之后形成利润，然后把利润上缴财政部或中央政府。但现在<strong>政府少了一笔来自央行的利润收入</strong>。从合并政府部门角度看，这相当于财政成本上升。</p>
+<p>解决方案在于，央行不一定要对所有准备金都支付同样的政策利率。它可以只对一部分边际准备金支付较高利率，而对另一部分超额准备金支付较低利率，甚至不支付利息。</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "已复制");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "已复制");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"可滚动的代码","output":"可滚动的输出"};
+  </script>
+<nav class="page-navigation" aria-label="页面">
+  <div class="nav-page nav-page-previous">
+      <a href="./Chap14.html" class="pagination-link" aria-label="期限溢价、信用风险与抵押品">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">期限溢价、信用风险与抵押品</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./Chap16.html" class="pagination-link" aria-label="菲利普斯曲线与通胀预期">
+        <span class="nav-page-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">菲利普斯曲线与通胀预期</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

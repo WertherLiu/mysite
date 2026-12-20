@@ -76,3 +76,9 @@ figcaption,
   padding: 1rem;
   text-align: center;
 }
+
+/* Reading layout for wide balance sheets and long derivations. */
+#quarto-document-content > p:first-of-type { font-size: .92rem; }
+#quarto-document-content .math.display { overflow-x: auto; padding-block: .25rem; }
+#quarto-document-content figure img { height: auto; max-width: 100%; }
+#quarto-document-content table { font-variant-numeric: tabular-nums; }

@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-Hans" xml:lang="zh-Hans"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>17&nbsp; 实际利率与泰勒规则 – 货币经济学</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./Chap18.html" rel="next">
+<link href="./Chap16.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "没有结果",
+    "search-matching-documents-text": "匹配的文档",
+    "search-copy-link-title": "复制搜索链接",
+    "search-hide-matches-text": "隐藏其它匹配结果",
+    "search-more-match-text": "更多匹配结果",
+    "search-more-matches-text": "更多匹配结果",
+    "search-clear-button-title": "清除",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "提交",
+    "search-label": "搜索"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">跳至主要内容</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="工具栏">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="展开或折叠侧边栏导航" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Chap9.html">货币政策</a></li><li class="breadcrumb-item"><a href="./Chap17.html"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">实际利率与泰勒规则</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="搜索" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="网站">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">货币经济学</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="搜索"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">货币经济学课程笔记</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">中央银行与银行体系</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">银行与金融中介</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">流动性与偿付能力</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">中央银行与货币创造</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">美联储与欧洲央行</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">银行危机</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">银行经营中的激励问题</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">微观审慎监管</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">宏观审慎政策</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">货币政策</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">货币供给</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">货币主义</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">美联储如何设定利率</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">欧洲央行如何设定利率</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">债券、收益率与预期理论</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">期限溢价、信用风险与抵押品</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">量化宽松</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">菲利普斯曲线与通胀预期</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap17.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">实际利率与泰勒规则</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">汇率制度与欧元</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">汇率制度与欧元</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Chap19.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">欧元危机</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">目录</h2>
+   
+  <ul>
+  <li><a href="#实际利率" id="toc-实际利率" class="nav-link active" data-scroll-target="#实际利率"><span class="header-section-number">17.1</span> 实际利率</a>
+  <ul class="collapse">
+  <li><a href="#投资决策中的机会成本" id="toc-投资决策中的机会成本" class="nav-link" data-scroll-target="#投资决策中的机会成本"><span class="header-section-number">17.1.1</span> 投资决策中的机会成本</a></li>
+  </ul></li>
+  <li><a href="#泰勒规则" id="toc-泰勒规则" class="nav-link" data-scroll-target="#泰勒规则"><span class="header-section-number">17.2</span> 泰勒规则</a></li>
+  <li><a href="#泰勒原则与政策误判" id="toc-泰勒原则与政策误判" class="nav-link" data-scroll-target="#泰勒原则与政策误判"><span class="header-section-number">17.3</span> 泰勒原则与政策误判</a></li>
+  <li><a href="#用失业缺口估算规则利率" id="toc-用失业缺口估算规则利率" class="nav-link" data-scroll-target="#用失业缺口估算规则利率"><span class="header-section-number">17.4</span> 用失业缺口估算规则利率</a></li>
+  <li><a href="#实际利率与零利率下限" id="toc-实际利率与零利率下限" class="nav-link" data-scroll-target="#实际利率与零利率下限"><span class="header-section-number">17.5</span> 实际利率与零利率下限</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Chap9.html">货币政策</a></li><li class="breadcrumb-item"><a href="./Chap17.html"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">实际利率与泰勒规则</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">实际利率与泰勒规则</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><a href="https://yalinliu.org/books/monetary-economics/Chap17.html">English</a> · <a href="https://yalinliu.org/study/">学习目录</a></p>
+<section id="实际利率" class="level2" data-number="17.1">
+<h2 data-number="17.1" class="anchored" data-anchor-id="实际利率"><span class="header-section-number">17.1</span> 实际利率</h2>
+<p>回顾前面课程的逻辑：</p>
+<p>中央银行首先控制的是<strong>短期银行间利率</strong>，比如美国的联邦基金利率。然后，长期利率会受到市场对未来短期利率的预期影响。因此，央行可以通过当前政策和预期管理影响不同期限的无风险利率。</p>
+<p>但是现实中的私人部门贷款利率还包括：</p>
+<ul>
+<li>违约风险；</li>
+<li>抵押品条件；</li>
+<li>信用风险溢价。</li>
+</ul>
+<p>这些私人部门利率会影响实际经济活动。一般来说，<strong>高利率会抑制支出</strong>，因为借钱更贵、储蓄更有吸引力。</p>
+<p>但问题是：什么叫“高利率”？例如 10% 的利率一定高吗？不一定，因为这取决于通货膨胀率。如果通胀也很高，10% 的名义利率未必意味着真实借贷成本很高。实际利率大致等于：</p>
+<p><span class="math inline">\(实际利率 = 名义利率 - 通货膨胀率\)</span></p>
+<p>例如：</p>
+<ul>
+<li>名义利率为 10%，通胀率为 10%，实际利率为 0%；</li>
+<li>名义利率为 10%，通胀率为 5%，按减法近似，实际利率为 5%。精确值为 <span class="math inline">\(1.10/1.05-1\approx 4.76\%\)</span>。</li>
+</ul>
+<p>这一页的重点是实际利率对<strong>消费与储蓄选择</strong>的影响。</p>
+<p>当一个人决定今天消费还是把钱存起来明天消费时，他关心的是：今天放弃的消费，未来能换来多少实际购买力。</p>
+<p>如果实际利率为负，说明虽然存款名义上增加了，但物价上涨得更快，未来购买力反而下降。例如名义利率为 5%，通胀率为 10%，实际利率约为 -5%，储蓄的真实价值下降。</p>
+<p>所以结论是：</p>
+<ul>
+<li><p><strong>低实际利率</strong>鼓励今天消费，抑制储蓄；</p></li>
+<li><p><strong>高实际利率</strong>鼓励储蓄，抑制当前消费。</p></li>
+</ul>
+<section id="投资决策中的机会成本" class="level3" data-number="17.1.1">
+<h3 data-number="17.1.1" class="anchored" data-anchor-id="投资决策中的机会成本"><span class="header-section-number">17.1.1</span> 投资决策中的机会成本</h3>
+<p>假设企业考虑购买一台资本设备，名义利率为 10%。企业会从两个角度考虑：</p>
+<p>第一，如果企业需要借钱购买设备，那么它要判断这台设备带来的新增利润是否足以覆盖本金和利息。</p>
+<p>第二，如果企业本身有闲置资金，它也要比较：把钱用于购买机器是否比存在银行赚利息更划算。</p>
+<p>无论哪种情况，利率越高，企业投资的机会成本越高，企业越不愿意购买设备。</p>
+<p>这里同样要考虑通胀。如果通胀率是 10%，企业未来收入和利润可能也会上涨，那么 10% 的借贷利率未必很高。但如果物价下跌，即通缩，10% 的借贷利率就非常高，因为企业未来收入可能下降，而债务负担仍然固定。</p>
+<p>结论是：</p>
+<ul>
+<li><strong>低实际利率</strong>鼓励企业投资；</li>
+<li><strong>高实际利率</strong>抑制企业投资。</li>
+</ul>
+</section>
+</section>
+<section id="泰勒规则" class="level2" data-number="17.2">
+<h2 data-number="17.2" class="anchored" data-anchor-id="泰勒规则"><span class="header-section-number">17.2</span> 泰勒规则</h2>
+<p>泰勒规则试图回答一个非常实际的问题：</p>
+<blockquote class="blockquote">
+<p>中央银行应该如何决定某一时点的政策利率水平？</p>
+</blockquote>
+<p>前面课程已经讲过：</p>
+<ul>
+<li>中央银行如何影响利率；</li>
+<li>预期增强型菲利普斯曲线；</li>
+<li>利率、通胀和产出之间的关系。</li>
+</ul>
+<p>但是这些内容还没有直接回答操作层面的问题：</p>
+<p><strong>央行到底应该把政策利率设为多少？</strong></p>
+<p>于是课件引入了著名的 <strong>Taylor Rule</strong>。这是 Stanford 经济学家 John Taylor 在 1993 年提出的货币政策规则。</p>
+<p>今天讨论货币政策时，泰勒规则经常被用作一个基准。它不一定是央行机械执行的公式，但可以作为判断政策是否过松或过紧的参照。原始泰勒规则： <span class="math display">\[
+i_t=\pi_t+0.5(\pi_t-2)+0.5\,\text{产出缺口}+2
+\]</span> 用文字解释：</p>
+<p>联邦基金利率等于：</p>
+<ol type="1">
+<li>当前通胀率；</li>
+<li>加上通胀率偏离 2% 目标的调整项；</li>
+<li>加上实际 GDP 偏离趋势 GDP 的调整项；</li>
+<li>再加上 2%。</li>
+</ol>
+<p>其中，<span class="math inline">\(Inflation\ Rate - 2\%\)</span> 表示通胀偏离目标的程度。这里默认美联储的通胀目标是 2%。</p>
+<p><span class="math inline">\(Output\ Gap\)</span> 是产出缺口，表示实际 GDP 与趋势 GDP 或潜在 GDP 的差距。如果实际产出高于趋势，说明经济可能过热，未来通胀压力较大；如果实际产出低于趋势，说明经济疲软，未来通胀压力较小。</p>
+<p>例子：</p>
+<p>如果通胀率为 4%，产出缺口为 -1%，则：</p>
+<p><span class="math inline">\(4 + 0.5(4 - 2) + 0.5(-1) + 2 = 6.5\)</span></p>
+<p>所以泰勒规则建议联邦基金利率设为 6.5%。</p>
+<p>泰勒规则的一个关键性质：当通胀上升时，政策利率应当上升得更多。</p>
+<p>根据泰勒规则：</p>
+<ul>
+<li>通胀率上升 1 个百分点；</li>
+<li>联邦基金利率应上升 1.5 个百分点。</li>
+</ul>
+<p>为什么是 1.5？因为公式中有两部分会受到通胀影响：</p>
+<ol type="1">
+<li>公式开头的 <span class="math inline">\(Inflation\ Rate\)</span> 本身增加 1；</li>
+<li><span class="math inline">\(0.5(Inflation\ Rate - 2\%)\)</span> 又增加 0.5。</li>
+</ol>
+<p>所以总共增加 1.5。</p>
+<p>这意味着当通胀上升时，名义利率上升幅度超过通胀上升幅度，因此<strong>实际利率会上升</strong>。</p>
+<p>这就是著名的 <strong>Taylor Principle，泰勒原则</strong>：</p>
+<blockquote class="blockquote">
+<p>当通胀上升时，央行应将名义政策利率提高得比通胀上升幅度更大，从而提高实际利率，抑制需求和通胀。</p>
+</blockquote>
+</section>
+<section id="泰勒原则与政策误判" class="level2" data-number="17.3">
+<h2 data-number="17.3" class="anchored" data-anchor-id="泰勒原则与政策误判"><span class="header-section-number">17.3</span> 泰勒原则与政策误判</h2>
+<p>讨论 1970 年代美国高通胀的历史经验。</p>
+<p>很多研究认为，美国 1970 年代的“大通胀”部分原因在于美联储没有遵守泰勒原则。当通胀上升时，美联储没有足够提高名义利率，导致实际利率反而下降。</p>
+<p>实际利率下降会刺激消费和投资，进一步推高总需求，从而加剧通胀。</p>
+<p>课件还提到，历史研究指出，在 Paul Volcker 成为美联储主席之前，美联储内部对实际利率概念的讨论很少。1979 年以后，美联储对通胀的反应明显增强。</p>
+<p>但这一页也指出泰勒规则存在一个实际困难：它需要估计产出缺口。</p>
+<p>问题在于，潜在产出或趋势 GDP 很难实时准确估计。1970 年代美联储可能误以为经济增长放缓只是暂时的，实际上是长期趋势增长率下降。这导致他们低估了经济过热和通胀压力。</p>
+<p>所以泰勒规则的一个缺点是：</p>
+<blockquote class="blockquote">
+<p>它依赖于难以准确估计的产出缺口。</p>
+</blockquote>
+<p>泰勒规则中的两个 2% 不是同一个含义。</p>
+<p>泰勒规则中第一个 2% 出现在：</p>
+<p><span class="math inline">\(Inflation\ Rate - 2\%\)</span></p>
+<p>这里的 2% 是<strong>通胀目标</strong>。</p>
+<p>第二个 2% 是公式最后的 <span class="math inline">\(+2\%\)</span>。它代表的是 Taylor 假设下的<strong>长期均衡实际利率</strong>。</p>
+<p>如果：</p>
+<ul>
+<li>通胀率等于目标值 2%；</li>
+<li>产出缺口为 0；</li>
+</ul>
+<p>那么联邦基金利率为：</p>
+<p><span class="math inline">\(2 + 0.5(2 - 2) + 0.5(0) + 2 = 4\)</span></p>
+<p>名义利率是 4%，通胀率是 2%，所以实际利率为：</p>
+<p><span class="math inline">\(4 - 2 = 2\)</span></p>
+<p>因此，原始泰勒规则隐含的长期平均实际利率是 2%。</p>
+</section>
+<section id="用失业缺口估算规则利率" class="level2" data-number="17.4">
+<h2 data-number="17.4" class="anchored" data-anchor-id="用失业缺口估算规则利率"><span class="header-section-number">17.4</span> 用失业缺口估算规则利率</h2>
+<p>Rudebusch 在 2009 年构造了一个更符合 1988—2008 年美联储行为的规则。他做了两个重要调整：</p>
+<p>第一，用<strong>核心消费者价格通胀</strong>衡量通胀，而不是普通通胀。</p>
+<p>第二，用<strong>失业缺口</strong>代替产出缺口。</p>
+<p>失业缺口定义为：</p>
+<p><span class="math inline">\(u_t-u_t^*=\text{实际失业率}-\text{自然失业率}\)</span></p>
+<p>下式中的利率和通胀率以百分数表示，失业缺口以百分点表示。</p>
+<p>自然失业率使用美国国会预算办公室 CBO 的估计。</p>
+<p>Rudebusch 得到的规则是：</p>
+<p><span class="math display">\[
+i_t=0.75+1.75\,\pi_t^{\mathrm{core}}-1.71(u_t-u_t^*)
+\]</span></p>
+<p>解释：</p>
+<ul>
+<li>核心通胀越高，建议政策利率越高；</li>
+<li>失业缺口越高，即失业率高于自然失业率，经济越疲软，建议政策利率越低；</li>
+<li>如果失业率低于自然失业率，失业缺口为负，公式中的负号会使政策利率上升。</li>
+</ul>
+<div id="fig-ch17-01" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch17-01-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://assets.yalinliu.org/Books/Money/assets/part17/fig-17-01.jpg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch17-01-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+图&nbsp;17.1: 鲁德布施版本的泰勒规则
+</figcaption>
+</figure>
+</div>
+<div id="fig-ch17-02" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch17-02-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://assets.yalinliu.org/Books/Money/assets/part17/fig-17-02.jpg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch17-02-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+图&nbsp;17.2: 鲁德布施规则的输入变量
+</figcaption>
+</figure>
+</div>
+<p>这一规则在全球金融危机和 Covid 疫情期间会建议非常负的联邦基金利率。</p>
+<p>讨论 Zero Bound，即零利率下限。</p>
+<p>美联储从未将联邦基金利率降到 0 以下。因此，在金融危机和疫情期间，当泰勒规则建议负利率时，美联储无法通过传统政策利率完全执行规则。</p>
+<p>课件指出：</p>
+<ul>
+<li>金融危机后，泰勒规则建议的联邦基金利率直到 2014 年初仍为负；</li>
+<li>疫情期间，规则甚至建议利率降到 -12%。</li>
+</ul>
+<p>这看起来说明零利率下限严重限制了美联储。</p>
+<p>但课件也提醒：情况可能没有那么简单。Eric Swanson 的研究指出，即使政策利率保持在 0，美联储仍然可以通过：</p>
+<ul>
+<li>量化宽松；</li>
+<li>前瞻指引；</li>
+</ul>
+<p>来影响长期利率。而长期利率对实际经济活动可能更重要。</p>
+<p>所以零利率下限确实限制短期政策利率，但并不意味着央行完全失去刺激经济的能力。</p>
+<p>疫情之前几年，美联储已经明显偏离泰勒规则。</p>
+<div id="fig-ch17-03" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch17-03-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://assets.yalinliu.org/Books/Money/assets/part17/fig-17-03.jpg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch17-03-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+图&nbsp;17.3: 更新后的规则利率与实际利率
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="实际利率与零利率下限" class="level2" data-number="17.5">
+<h2 data-number="17.5" class="anchored" data-anchor-id="实际利率与零利率下限"><span class="header-section-number">17.5</span> 实际利率与零利率下限</h2>
+<p>根据泰勒规则，推荐政策利率在 2013 年底左右已经转为正值，但美联储直到 2016 年才把利率提高到 0 以上。</p>
+<p>此外，2019 年美联储开始降息，但泰勒规则当时建议应保持较高且稳定的利率。</p>
+<p>课件提出两个原因解释美联储为何偏离泰勒规则：</p>
+<ol type="1">
+<li><strong>长期实际利率下降</strong>；</li>
+<li><strong>对通胀的担忧下降</strong>。</li>
+</ol>
+<p>这两个原因是后面两页的重点。这一页讨论第一个原因：长期实际利率下降。</p>
+<p>根据 Rudebusch 规则：</p>
+<p><span class="math display">\[
+i_t=0.75+1.75\,\pi_t^{\mathrm{core}}-1.71(u_t-u_t^*)
+\]</span></p>
+<p>如果核心通胀为 2%，失业缺口为 0，那么名义联邦基金利率为：</p>
+<p><span class="math inline">\(0.75 + 1.75 \times 2 = 4.25\)</span></p>
+<p>实际利率为：</p>
+<p><span class="math inline">\(4.25 - 2 = 2.25\)</span></p>
+<p>所以这个规则隐含的长期实际利率是 2.25%。</p>
+<p>但近年来，美联储官员认为长期实际利率已经明显下降。FOMC 的长期预测显示：</p>
+<ul>
+<li>2012 年 1 月，长期实际联邦基金利率中位数估计为 2.25%；</li>
+<li>近年来，这一估计大约为 0.5%。</li>
+</ul>
+<p>这意味着美联储认为均衡利率比过去低了大约 1.75 个百分点。</p>
+<p>原因可能包括：</p>
+<ul>
+<li>人口老龄化；</li>
+<li>储蓄偏高；</li>
+<li>投资需求偏弱；</li>
+<li>生产率增长放缓。</li>
+</ul>
+<p>因此，如果长期均衡实际利率下降，传统泰勒规则可能会系统性建议过高的利率。</p>
+<p>讨论第二个原因：央行曾经对通胀风险变得不那么担心。</p>
+<p>传统泰勒规则中，对失业率或产出缺口的反应基于菲利普斯曲线逻辑：</p>
+<blockquote class="blockquote">
+<p>失业率低或产出高于潜在水平，会带来未来通胀压力。</p>
+</blockquote>
+<p>但疫情之前多年，很多发达经济体出现了一个现象：</p>
+<ul>
+<li>失业率很低；</li>
+<li>但通胀率仍然很低。</li>
+</ul>
+<p>于是一些人认为“菲利普斯曲线已经死亡”，即低失业不再明显导致高通胀。</p>
+<p>到 2020 年，美联储明确表示，只要通胀保持温和，就不急于因为低失业而加息。</p>
+<p>Powell 在 2020 年 8 月表示，强劲就业本身不会引发担忧，除非伴随不受欢迎的通胀上升迹象。</p>
+<p>这意味着美联储从“预防性加息”转向更强调“看到通胀实际出现后再行动”。</p>
+<p>转向 2021 年之后的高通胀时期。</p>
+<p>在多年低通胀之后，2021 年起，发达经济体普遍出现高通胀，一些国家 2022 年通胀率超过 10%。</p>
+<p>通胀上升的原因包括：</p>
+<ol type="1">
+<li>疫情期间扩张性财政和货币政策刺激了总需求；</li>
+<li>乌克兰战争推高能源和食品价格；</li>
+<li>供应链冲击和供给约束。</li>
+</ol>
+<p>中央银行随后开始加息，但加息幅度通常低于泰勒规则建议的幅度。</p>
+<p>课件解释央行为何没有更大幅度加息：</p>
+<p>第一，央行认为战争和供给冲击导致的通胀可能会较快缓解。</p>
+<p>第二，央行担心全球经济衰退即将到来，而衰退会压低通胀。</p>
+<p>第三，真正影响经济的实际利率不一定是“短期政策利率减去当前通胀”。当前通胀是向后看的，而市场更关心长期实际利率，即：</p>
+<p><span class="math inline">\(长期名义利率 - 预期通胀率\)</span></p>
+<p>如果长期实际利率已经上升，那么即使短期政策利率没有完全按照泰勒规则大幅上升，货币政策也可能已经明显收紧。</p>
+<div id="fig-ch17-04" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch17-04-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://assets.yalinliu.org/Books/Money/assets/part17/fig-17-04.jpg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch17-04-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+图&nbsp;17.4: 各国政策利率
+</figcaption>
+</figure>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "已复制");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "已复制");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"可滚动的代码","output":"可滚动的输出"};
+  </script>
+<nav class="page-navigation" aria-label="页面">
+  <div class="nav-page nav-page-previous">
+      <a href="./Chap16.html" class="pagination-link" aria-label="菲利普斯曲线与通胀预期">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">菲利普斯曲线与通胀预期</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./Chap18.html" class="pagination-link" aria-label="汇率制度与欧元">
+        <span class="nav-page-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">汇率制度与欧元</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
