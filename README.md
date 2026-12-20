@@ -38,8 +38,8 @@
 
 以下流程交给 Codex。使用 PowerShell 7、Hugo、Git、GitHub CLI 和 Quarto。
 
-- scripts/site.ps1 的 Sync 会在干净的 main 上快进同步，并核对主题子模块。遇到本地改动或分支分叉时先核对差异。
+- 使用 `pwsh -NoProfile -File scripts/site.ps1 -Action Sync` 快进同步 main，保留不重叠的本地编辑，按需更新主题，跳过构建。需要同步并完整检查时加 `-Full`。
 - Check 执行正式构建并检查导航、历史章节入口和本地图片视频。成功后保留当前和两份近期构建。Preview 在本地启动含草稿的预览。
-- Publish 只接收核对过的路径和提交说明。推送后检查 GitHub Actions、对应提交的 Cloudflare Pages 状态及正式页面。机器人提交生成的书籍后，再同步本地 main。
+- Publish 只接收核对过的路径和提交说明。日常文章、素材和已有书籍更新走快速检查。新增书籍、修改结构或主题、迁移页面等自动执行完整检查，也可显式加 `-Full`。发布网站时核对对应提交的 Cloudflare Pages 状态及目标页面。若触发书籍工作流，等待 GitHub Actions 完成并同步机器人输出后验证最终提交。
 - 两本仓库内书籍由 GitHub Actions 编译。新增章节要在 _quarto.yml 登记。原始章节映射用于验证旧链接。
 - 另外四个项目由 books.local.json 定位。scripts/book-shortcuts.ps1 可在 Windows 重建入口，scripts/sync-book.ps1 -BookId 标识 可在副本中编译并备份旧网页。快捷方式和登记表不随 Git 上传，独立源稿仍需单独备份。
