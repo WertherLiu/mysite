@@ -10,7 +10,7 @@
 
 ### 宏观经济学
 
-1. 2026-06-08 [Money and Banking（货币经济学课程笔记）](/books/monetary-economics/)
+1. 2026-06-08 [货币经济学（中文版）](/books/monetary-economics-zh/) · [Money and Banking (English)](/books/monetary-economics/)
 
 {{< notes "economics/macroeconomics" >}}
 
