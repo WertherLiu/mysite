@@ -53,3 +53,54 @@
   color: inherit;
   background: transparent;
 }
+
+.study-navigation {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 1.5rem;
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #d9dee3;
+  font-size: 0.95em;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.study-navigation a {
+  grid-row: 1;
+  align-self: start;
+  text-decoration: none;
+}
+
+.study-navigation a:hover {
+  text-decoration: underline;
+}
+
+.study-navigation span {
+  display: block;
+  font-size: 0.9em;
+  color: #56616c;
+  margin-bottom: 0.25rem;
+}
+
+.study-navigation .study-index {
+  grid-column: 2;
+  text-align: center;
+}
+
+.study-navigation [rel="next"] {
+  grid-column: 3;
+  text-align: right;
+}
+
+@media (max-width: 640px) {
+  .study-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .study-navigation a {
+    width: 100%;
+  }
+}

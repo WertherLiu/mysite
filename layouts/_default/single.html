@@ -35,6 +35,9 @@ Table of Contents:
 
 </div>
 
+{{ if eq .Section "study" }}
+  {{ partial "study-navigation.html" . }}
+{{ else }}
 <div class="pagination">
   {{ with .PrevInSection }}
   <a class="prev" href="{{ .Permalink }}">← Prev: {{ .Title }}</a>
@@ -43,6 +46,7 @@ Table of Contents:
   <a class="next" href="{{ .Permalink }}">Next: {{ .Title }} →</a>
   {{ end }}
 </div>
+{{ end }}
 
 </main>
 

@@ -1,0 +1,43 @@
+{{- $index := .FirstSection -}}
+{{- $peers := where $index.RegularPagesRecursive "File.Dir" .File.Dir -}}
+{{- $previous := false -}}
+{{- $next := false -}}
+{{- $heading := "" -}}
+{{- $anchor := "" -}}
+{{- $found := false -}}
+{{- $cn := eq .Lang "cn" -}}
+
+{{- /* Follow the hand-written index order and use Hugo's rendered heading IDs.
+      Only links to notes in this exact directory can become neighbors. */ -}}
+{{- range findRESubmatch `<h[2-6] id="([^"]+)">([^<]+)</h[2-6]>|<a href="([^"]+)"` $index.Content -}}
+  {{- if index . 1 -}}
+    {{- if $found }}{{ break }}{{ end -}}
+    {{- $heading = index . 2 | htmlUnescape -}}
+    {{- $anchor = index . 1 -}}
+    {{- $previous = false -}}
+  {{- else -}}
+    {{- $url := index . 3 -}}
+    {{- if eq $url $.RelPermalink -}}
+      {{- $found = true -}}
+    {{- else if $found -}}
+      {{- with where $peers "RelPermalink" $url }}{{ $next = index . 0 }}{{ end -}}
+      {{- if $next }}{{ break }}{{ end -}}
+    {{- else -}}
+      {{- with where $peers "RelPermalink" $url }}{{ $previous = index . 0 }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+<nav class="study-navigation" aria-label="{{ if $cn }}学习笔记导航{{ else }}Study navigation{{ end }}">
+  {{ if and $found $previous }}
+    <a rel="prev" href="{{ $previous.RelPermalink }}"><span>← {{ if $cn }}上一篇{{ else }}Previous{{ end }}</span>{{ $previous.Title }}</a>
+  {{ end }}
+  {{ if and $found $anchor }}
+    <a class="study-index" href="{{ $index.RelPermalink }}#{{ $anchor }}">{{ if $cn }}返回{{ $heading }}目录{{ else }}Back to {{ $heading }}{{ end }}</a>
+  {{ else }}
+    <a class="study-index" href="{{ $index.RelPermalink }}">{{ if $cn }}返回学习目录{{ else }}Back to Study{{ end }}</a>
+  {{ end }}
+  {{ with $next }}
+    <a rel="next" href="{{ .RelPermalink }}"><span>{{ if $cn }}下一篇{{ else }}Next{{ end }} →</span>{{ .Title }}</a>
+  {{ end }}
+</nav>
