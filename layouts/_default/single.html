@@ -10,7 +10,7 @@
 
 {{ if .Params.toc }}
 <aside class="toc">
-Table of Contents:
+{{ i18n "tableOfContents" }}
 {{ .TableOfContents }}
 </aside>
 {{ end }}
@@ -27,9 +27,9 @@ Table of Contents:
   {{ end }}
 {{ end }}
 <p style="color:#777;">
-  {{ if eq .Lang "cn" }}最后更新{{ else }}Last updated{{ end }} {{ .Lastmod.Format "2006-01-02" }}
+  {{ i18n "lastUpdated" }} {{ .Lastmod.Format "2006-01-02" }}
   {{ if .Site.Params.GithubRepo }}
-    • <a href="{{ .Site.Params.GithubRepo }}/blob/main/content/{{ .Lang }}/{{ replace .File.Path "\\" "/" }}" target="_blank" rel="noopener">{{ if eq .Lang "cn" }}查看源稿{{ else }}View source{{ end }}</a>
+    • <a href="{{ .Site.Params.GithubRepo }}/blob/main/content/{{ .Lang }}/{{ replace .File.Path "\\" "/" }}" target="_blank" rel="noopener">{{ i18n "viewSource" }}</a>
   {{ end }}
 </p>
 
@@ -40,10 +40,10 @@ Table of Contents:
 {{ else }}
 <div class="pagination">
   {{ with .PrevInSection }}
-  <a class="prev" href="{{ .Permalink }}">← Prev: {{ .Title }}</a>
+  <a class="prev" href="{{ .Permalink }}">← {{ i18n "previousPost" }}{{ .Title }}</a>
   {{ end }}
   {{ with .NextInSection }}
-  <a class="next" href="{{ .Permalink }}">Next: {{ .Title }} →</a>
+  <a class="next" href="{{ .Permalink }}">{{ i18n "nextPost" }}{{ .Title }} →</a>
   {{ end }}
 </div>
 {{ end }}

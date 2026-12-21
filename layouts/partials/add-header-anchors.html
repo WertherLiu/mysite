@@ -1,0 +1,2 @@
+{{- $link := printf `<a href="#${2}" class="header-anchor" aria-label="%s"> # </a>` (i18n "headingLink" | htmlEscape) -}}
+{{- . | replaceRE `(<h[1-6] id="([^"]+)".+)(</h[1-6]>)` (print "${1}" $link "${3}") | safeHTML -}}

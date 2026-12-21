@@ -5,12 +5,12 @@
     <img src="{{ $logo }}"
          width="{{ .Site.Params.logo.width }}"
          height="{{ .Site.Params.logo.height }}"
-         alt="{{ .Site.Params.logo.alt }}">
+         alt="{{ i18n "logoAlt" }}">
     {{ else }}
     <img src="{{ print "media/" $logo | relURL }}"
          width="{{ .Site.Params.logo.width }}"
          height="{{ .Site.Params.logo.height }}"
-         alt="{{ .Site.Params.logo.alt }}">
+         alt="{{ i18n "logoAlt" }}">
     {{ end }}
     <span class="nav-title">{{ .Site.Title }}</span>
   </a>

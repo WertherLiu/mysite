@@ -11,7 +11,7 @@
         data-emit-metadata="0"
         data-input-position="top"
         data-theme="light"
-        data-lang="en"
+        data-lang="{{ if eq .Lang "cn" }}zh-CN{{ else }}en{{ end }}"
         data-loading="lazy"
         crossorigin="anonymous"
         async>
