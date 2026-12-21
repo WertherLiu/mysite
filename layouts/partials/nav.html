@@ -18,7 +18,7 @@
   <div class="nav-right">
     <ul class="nav-links">
       {{ range .Site.Menus.main }}
-        <li><a href="{{ if .Params.shared }}{{ .URL | relURL }}{{ else }}{{ .URL | relLangURL }}{{ end }}">{{ .Name }}</a></li>
+        <li><a href="{{ .URL | relLangURL }}">{{ .Name }}</a></li>
       {{ end }}
     </ul>
 
@@ -28,9 +28,11 @@
         <i class="fa fa-language" style="font-size:20px;"></i> {{ .Site.Language.LanguageName }} <i class="fa fa-caret-down"></i>
       </button>
       <div id="language-menu" class="language-menu">
-        {{ range .Site.Languages }}
-          {{ if ne .Lang $.Site.Language.Lang }}
-            <a href="{{ .Lang | relURL }}">{{ .LanguageName }}</a>
+        {{ range .Site.Sites }}
+          {{ if ne .Language.Lang $.Site.Language.Lang }}
+            {{ $target := .Home }}
+            {{ range where $.Translations "Lang" .Language.Lang }}{{ $target = . }}{{ end }}
+            <a href="{{ $target.RelPermalink }}">{{ .Language.LanguageName }}</a>
           {{ end }}
         {{ end }}
       </div>

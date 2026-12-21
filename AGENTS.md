@@ -20,7 +20,9 @@
 ## 创作目录与发布检查
 
 - 作者只需提供内容和发布目标。负责同步、按学科归档、目录与媒体检查、按需预览、提交、部署验证。推送成功可先报告提交，再核对部署和目标页面。用户明确只要求推送到 GitHub 时核对推送结果即可。
-- content/cn/study 下的独立笔记按学科归档。economics 下按宏观、微观、计量分别放入 macroeconomics、microeconomics、econometrics。notes 短代码按完整相对目录列出有标题的笔记，新建分组时更新学习首页。
+- 独立笔记按语言和学科归档在 content/cn/study 或 content/en/study。economics 下按宏观、微观、计量分别放入 macroeconomics、microeconomics、econometrics。
+- 两个 study/_index.md 都用纯 Markdown 手写目录。发布、改名、迁移或撤下笔记和书籍时，同步维护对应语言的目录。新增学科时补标题，同一学科用一个连续编号列表，默认书籍在前、笔记按日期倒序，保留作者指定的排序。使用实际发布日期、标题和公开网址，核对每篇已发布笔记恰好收录一次，检查链接，排除草稿。
+- 中文目录列《货币经济学》中文版（/books/monetary-economics-zh/），英文目录列 Money and Banking（/books/monetary-economics/）。英文学习页目前只收录这本书，未经作者指定不迁移其他作品。书稿仍在 books 下维护。
 - 已收入书籍的笔记只改 books 下的章节文件，不在 study 保留副本。保留 source-map.json 和 migration.json，Hugo 通过 book-redirects.html 生成旧网址的跳转页。检查全站 slug 和旧网址，避免新笔记占用迁移前的地址。
 - `.github/workflows/publish-books.yml` 用 Quarto 编译变更的书。由机器人维护 .github/book-builds.json、static/books 和模板下载包。发布后等待工作流完成，核对机器人输出、同步最新 main，再验证最终提交的 Cloudflare 检查及线上页面。不得提交私人路径、快捷方式、未公开讲义、编译缓存或无关附件。
 - 小素材按文章放在 static/images 和 static/videos，历史 image 链接由 Hugo 兼容。大素材用作者提供的 Cloudflare R2 公开地址，核对可访问性，不推送密钥、签名参数或大文件副本。

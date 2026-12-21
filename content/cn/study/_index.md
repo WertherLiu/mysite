@@ -1,46 +1,38 @@
 ## 数学
 
-{{< notes "mathematics" >}}
+1. 2025-12-26 [迭代期望定律（LIE）](/study/lie/)
 
 ## 统计学
-
-{{< notes "statistics" >}}
 
 ## 经济学
 
 ### 宏观经济学
 
-1. 2026-06-08 [货币经济学（中文版）](/books/monetary-economics-zh/) · [Money and Banking (English)](/books/monetary-economics/)
-
-{{< notes "economics/macroeconomics" >}}
+1. 2026-06-08 [货币经济学](/books/monetary-economics-zh/)
+2. 2026-03-10 [IS-LM曲线](/study/is_lm/)
 
 ### 微观经济学
 
 1. 2026-12-18 [产业组织理论（Industrial Organization）](/books/industrial-organization/)
 
-{{< notes "economics/microeconomics" >}}
-
 ### 计量经济学
-
-{{< notes "economics/econometrics" >}}
 
 ## 金融学
 
 1. 2026-12-15 [财务会计（Financial Accounting）](/books/financial-accounting/)
-
-{{< notes "finance" >}}
+2. 2026-12-17 [梅尔文资本做空游戏驿站：卖空约束、保证金与逼空](/study/melvin-capital-gamestop-short-squeeze/)
+3. 2026-12-17 [套利限制（Limits to Arbitrage）：对冲与基本面风险](/study/limits-to-arbitrage/)
+4. 2026-12-13 [股票技术分析中的阻力区、支撑区与多头信号](/study/support-resistance-bullish-signals/)
+5. 2026-12-13 [股票技术分析中的倒碗与三角旗](/study/chart-patterns-rounding-top-pennant/)
+6. 2026-12-13 [为什么技术分析可能失效？利润最大化与有效市场假说](/study/technical-analysis-market-efficiency/)
 
 ## 心理学
 
 1. 2025-12-26 [亲密关系](/books/intimate-relationships/)
 
-{{< notes "psychology" >}}
-
 ## 文学
 
 1. 2026-10-03 [从卡夫卡到昆德拉](/books/western-literature/)
-
-{{< notes "literature" >}}
 
 ## 书籍模板
 

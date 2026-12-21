@@ -113,15 +113,9 @@ footnotereturnlinkcontents = "↩"
       weight = 4
 
     [[languages.en.menu.main]]
-      name = "Tutorial"
+      name = "Study"
       url = "/study/"
       weight = 5
-
-    [[languages.en.menu.main]]
-      name = "Book"
-      url = "/books/intimate-relationships/"
-      weight = 6
-      params = { shared = true }
 
   [languages.cn]
     languageName = "中文"
