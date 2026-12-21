@@ -17,7 +17,7 @@ Master's student in Western Economics
 Dual-degree program in Economics and Mathematics
 
 - Undergraduate thesis — *Fiscal Decentralization and Modernization in the Late Qing Dynasty*
-- Advisor — [Sijie Hu](https://www.hkihss.hku.hk/en/people/sijie-hu/)
+- Advisor — [Sijie Hu](https://ihss.hku.hk/portfolio/sijie-hu/)
 
 **University College Dublin, Ireland** · Fall 2022\
 Exchange student, [UCD School of Economics](https://www.ucd.ie/economics/), College of Social Sciences and Law
