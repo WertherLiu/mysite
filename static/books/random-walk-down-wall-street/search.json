@@ -1,0 +1,217 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "漫步华尔街",
+    "section": "",
+    "text": "前言\n本书是 Burton G. Malkiel 的 A Random Walk Down Wall Street（《漫步华尔街》）的个人读书笔记，以原著 50 周年纪念版为阅读基础。\n我希望通过这本笔记，系统梳理金融市场的运行逻辑：股票的价值从何而来，市场价格是否可以预测，风险与预期收益之间有什么关系，以及投资者面对不确定性时如何理解资产配置与投资决策。阅读过程中遇到的经济学直觉、金融概念、理论模型与现实案例，将逐步整理至相应章节。",
+    "crumbs": [
+      "前言"
+    ]
+  },
+  {
+    "objectID": "index.html#阅读路线",
+    "href": "index.html#阅读路线",
+    "title": "漫步华尔街",
+    "section": "阅读路线",
+    "text": "阅读路线\n\n第一篇：股票及其价值。 理解股票估值的不同思路，通过历史上的资产泡沫认识市场价格与价值的关系。\n第二篇：专业投资者如何分析市场。 比较技术分析与基本面分析，理解随机漫步理论和有效市场假说。\n第三篇：现代投资理论与组合构建。 学习现代投资组合理论、资产定价、行为金融学及多种组合构建方法。\n第四篇：投资者的实践指南。 梳理投资工具、长期收益、生命周期资产配置和基金投资等问题。",
+    "crumbs": [
+      "前言"
+    ]
+  },
+  {
+    "objectID": "index.html#目录",
+    "href": "index.html#目录",
+    "title": "漫步华尔街",
+    "section": "目录",
+    "text": "目录\n\n第一篇 股票及其价值\n\n投资价值与随机漫步\n群体狂热与历史泡沫\n20 世纪后半叶的投机泡沫\n21 世纪初以来的资产泡沫\n\n\n\n第二篇 专业投资者如何分析市场\n\n技术分析与基本面分析\n技术分析与随机漫步理论\n基本面分析与有效市场假说\n\n\n\n第三篇 现代投资理论与组合构建\n\n现代投资组合理论\n风险、收益与资产定价\n行为金融学\n智能贝塔、风险平价与 ESG 投资\n\n\n\n第四篇 投资者的实践指南\n\n个人投资的基础知识\n股票与债券的收益及其预测\n生命周期投资与资产配置\n指数基金、选股与专业投资管理",
+    "crumbs": [
+      "前言"
+    ]
+  },
+  {
+    "objectID": "index.html#关于本书",
+    "href": "index.html#关于本书",
+    "title": "漫步华尔街",
+    "section": "关于本书",
+    "text": "关于本书\n本书按原著四个部分、十五章的顺序组织。现阶段先建立目录与章节框架，后续逐步补充中文学习笔记、概念解释、公式推导及思考。本文为个人学习记录，并非原著的全文转载或翻译。",
+    "crumbs": [
+      "前言"
+    ]
+  },
+  {
+    "objectID": "index.html#参考书目",
+    "href": "index.html#参考书目",
+    "title": "漫步华尔街",
+    "section": "参考书目",
+    "text": "参考书目\nMalkiel, Burton G. A Random Walk Down Wall Street. 50th Anniversary Edition. W. W. Norton & Company, 2023.\n返回个人网站学习栏目",
+    "crumbs": [
+      "前言"
+    ]
+  },
+  {
+    "objectID": "chapters/01-investing-and-random-walk.html",
+    "href": "chapters/01-investing-and-random-walk.html",
+    "title": "1  投资价值与随机漫步",
+    "section": "",
+    "text": "本章读书笔记待整理。",
+    "crumbs": [
+      "第一篇 股票及其价值",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>投资价值与随机漫步</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-madness-of-crowds.html",
+    "href": "chapters/02-madness-of-crowds.html",
+    "title": "2  群体狂热与历史泡沫",
+    "section": "",
+    "text": "本章读书笔记待整理。",
+    "crumbs": [
+      "第一篇 股票及其价值",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>群体狂热与历史泡沫</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-speculative-bubbles.html",
+    "href": "chapters/03-speculative-bubbles.html",
+    "title": "3  20 世纪后半叶的投机泡沫",
+    "section": "",
+    "text": "本章读书笔记待整理。",
+    "crumbs": [
+      "第一篇 股票及其价值",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>20 世纪后半叶的投机泡沫</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-bubbles-in-the-2000s.html",
+    "href": "chapters/04-bubbles-in-the-2000s.html",
+    "title": "4  21 世纪初以来的资产泡沫",
+    "section": "",
+    "text": "本章读书笔记待整理。",
+    "crumbs": [
+      "第一篇 股票及其价值",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>21 世纪初以来的资产泡沫</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-technical-and-fundamental-analysis.html",
+    "href": "chapters/05-technical-and-fundamental-analysis.html",
+    "title": "5  技术分析与基本面分析",
+    "section": "",
+    "text": "本章读书笔记待整理。",
+    "crumbs": [
+      "第二篇 专业投资者如何分析市场",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>技术分析与基本面分析</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-technical-analysis-and-random-walk.html",
+    "href": "chapters/06-technical-analysis-and-random-walk.html",
+    "title": "6  技术分析与随机漫步理论",
+    "section": "",
+    "text": "本章读书笔记待整理。",
+    "crumbs": [
+      "第二篇 专业投资者如何分析市场",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>技术分析与随机漫步理论</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-efficient-market-hypothesis.html",
+    "href": "chapters/07-efficient-market-hypothesis.html",
+    "title": "7  基本面分析与有效市场假说",
+    "section": "",
+    "text": "本章读书笔记待整理。",
+    "crumbs": [
+      "第二篇 专业投资者如何分析市场",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>基本面分析与有效市场假说</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-modern-portfolio-theory.html",
+    "href": "chapters/08-modern-portfolio-theory.html",
+    "title": "8  现代投资组合理论",
+    "section": "",
+    "text": "本章读书笔记待整理。",
+    "crumbs": [
+      "第三篇 现代投资理论与组合构建",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>现代投资组合理论</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-risk-and-return.html",
+    "href": "chapters/09-risk-and-return.html",
+    "title": "9  风险、收益与资产定价",
+    "section": "",
+    "text": "本章读书笔记待整理。",
+    "crumbs": [
+      "第三篇 现代投资理论与组合构建",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>风险、收益与资产定价</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-behavioral-finance.html",
+    "href": "chapters/10-behavioral-finance.html",
+    "title": "10  行为金融学",
+    "section": "",
+    "text": "本章读书笔记待整理。",
+    "crumbs": [
+      "第三篇 现代投资理论与组合构建",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>行为金融学</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-portfolio-construction.html",
+    "href": "chapters/11-portfolio-construction.html",
+    "title": "11  智能贝塔、风险平价与 ESG 投资",
+    "section": "",
+    "text": "本章读书笔记待整理。",
+    "crumbs": [
+      "第三篇 现代投资理论与组合构建",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>智能贝塔、风险平价与 ESG 投资</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-investment-fitness.html",
+    "href": "chapters/12-investment-fitness.html",
+    "title": "12  个人投资的基础知识",
+    "section": "",
+    "text": "本章读书笔记待整理。",
+    "crumbs": [
+      "第四篇 投资者的实践指南",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>个人投资的基础知识</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/13-projecting-returns.html",
+    "href": "chapters/13-projecting-returns.html",
+    "title": "13  股票与债券的收益及其预测",
+    "section": "",
+    "text": "本章读书笔记待整理。",
+    "crumbs": [
+      "第四篇 投资者的实践指南",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>股票与债券的收益及其预测</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/14-life-cycle-investing.html",
+    "href": "chapters/14-life-cycle-investing.html",
+    "title": "14  生命周期投资与资产配置",
+    "section": "",
+    "text": "本章读书笔记待整理。",
+    "crumbs": [
+      "第四篇 投资者的实践指南",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>生命周期投资与资产配置</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/15-investment-strategies.html",
+    "href": "chapters/15-investment-strategies.html",
+    "title": "15  指数基金、选股与专业投资管理",
+    "section": "",
+    "text": "本章读书笔记待整理。",
+    "crumbs": [
+      "第四篇 投资者的实践指南",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>指数基金、选股与专业投资管理</span>"
+    ]
+  }
+]
