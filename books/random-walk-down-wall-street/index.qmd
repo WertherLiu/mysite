@@ -1,0 +1,51 @@
+# 前言 {.unnumbered}
+
+本书是 Burton G. Malkiel 的 *A Random Walk Down Wall Street*（《漫步华尔街》）的个人读书笔记，以原著 50 周年纪念版为阅读基础。
+
+我希望通过这本笔记，系统梳理金融市场的运行逻辑：股票的价值从何而来，市场价格是否可以预测，风险与预期收益之间有什么关系，以及投资者面对不确定性时如何理解资产配置与投资决策。阅读过程中遇到的经济学直觉、金融概念、理论模型与现实案例，将逐步整理至相应章节。
+
+## 阅读路线
+
+- **第一篇：股票及其价值。** 理解股票估值的不同思路，通过历史上的资产泡沫认识市场价格与价值的关系。
+- **第二篇：专业投资者如何分析市场。** 比较技术分析与基本面分析，理解随机漫步理论和有效市场假说。
+- **第三篇：现代投资理论与组合构建。** 学习现代投资组合理论、资产定价、行为金融学及多种组合构建方法。
+- **第四篇：投资者的实践指南。** 梳理投资工具、长期收益、生命周期资产配置和基金投资等问题。
+
+## 目录
+
+### 第一篇 股票及其价值
+
+1. [投资价值与随机漫步](chapters/01-investing-and-random-walk.qmd)
+2. [群体狂热与历史泡沫](chapters/02-madness-of-crowds.qmd)
+3. [20 世纪后半叶的投机泡沫](chapters/03-speculative-bubbles.qmd)
+4. [21 世纪初以来的资产泡沫](chapters/04-bubbles-in-the-2000s.qmd)
+
+### 第二篇 专业投资者如何分析市场
+
+5. [技术分析与基本面分析](chapters/05-technical-and-fundamental-analysis.qmd)
+6. [技术分析与随机漫步理论](chapters/06-technical-analysis-and-random-walk.qmd)
+7. [基本面分析与有效市场假说](chapters/07-efficient-market-hypothesis.qmd)
+
+### 第三篇 现代投资理论与组合构建
+
+8. [现代投资组合理论](chapters/08-modern-portfolio-theory.qmd)
+9. [风险、收益与资产定价](chapters/09-risk-and-return.qmd)
+10. [行为金融学](chapters/10-behavioral-finance.qmd)
+11. [智能贝塔、风险平价与 ESG 投资](chapters/11-portfolio-construction.qmd)
+
+### 第四篇 投资者的实践指南
+
+12. [个人投资的基础知识](chapters/12-investment-fitness.qmd)
+13. [股票与债券的收益及其预测](chapters/13-projecting-returns.qmd)
+14. [生命周期投资与资产配置](chapters/14-life-cycle-investing.qmd)
+15. [指数基金、选股与专业投资管理](chapters/15-investment-strategies.qmd)
+
+## 关于本书
+
+本书按原著四个部分、十五章的顺序组织。现阶段先建立目录与章节框架，后续逐步补充中文学习笔记、概念解释、公式推导及思考。本文为个人学习记录，并非原著的全文转载或翻译。
+
+## 参考书目
+
+Malkiel, Burton G. *A Random Walk Down Wall Street*. 50th Anniversary Edition. W. W. Norton & Company, 2023.
+
+[返回个人网站学习栏目](https://yalinliu.org/study/)

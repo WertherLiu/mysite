@@ -1,0 +1,50 @@
+project:
+  type: book
+  output-dir: docs
+
+lang: zh
+
+book:
+  title: "漫步华尔街"
+  subtitle: "A Random Walk Down Wall Street｜读书笔记"
+  author: "刘亚林"
+  search: true
+  page-navigation: true
+  chapters:
+    - index.qmd
+    - part: "第一篇 股票及其价值"
+      chapters:
+        - chapters/01-investing-and-random-walk.qmd
+        - chapters/02-madness-of-crowds.qmd
+        - chapters/03-speculative-bubbles.qmd
+        - chapters/04-bubbles-in-the-2000s.qmd
+    - part: "第二篇 专业投资者如何分析市场"
+      chapters:
+        - chapters/05-technical-and-fundamental-analysis.qmd
+        - chapters/06-technical-analysis-and-random-walk.qmd
+        - chapters/07-efficient-market-hypothesis.qmd
+    - part: "第三篇 现代投资理论与组合构建"
+      chapters:
+        - chapters/08-modern-portfolio-theory.qmd
+        - chapters/09-risk-and-return.qmd
+        - chapters/10-behavioral-finance.qmd
+        - chapters/11-portfolio-construction.qmd
+    - part: "第四篇 投资者的实践指南"
+      chapters:
+        - chapters/12-investment-fitness.qmd
+        - chapters/13-projecting-returns.qmd
+        - chapters/14-life-cycle-investing.qmd
+        - chapters/15-investment-strategies.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    code-copy: true
+    html-math-method: mathjax
+
+execute:
+  enabled: false
