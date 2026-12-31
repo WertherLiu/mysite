@@ -1,6 +1,7 @@
 project:
   type: book
   output-dir: docs
+  post-render: _version-css.ts
 
 lang: zh
 
