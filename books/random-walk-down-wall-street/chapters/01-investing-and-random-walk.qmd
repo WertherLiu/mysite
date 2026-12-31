@@ -1,3 +1,71 @@
 # 投资价值与随机漫步
 
-*本章读书笔记待整理。*
+> What is a cynic? A man who knows the price of everything, and the value of nothing.
+>
+> [— Oscar Wilde, *Lady Windermere’s Fan*]{.epigraph-source}
+
+很多人说，如今面对华尔街专业人士，个人投资者几乎没有什么战而胜之的机会。持有这种观点的人特别指出，专业投资策略中会使用复杂的衍生工具和高频交易。他们会看到媒体报道会计欺诈、巨型收购以及财力雄厚的对冲基金如何兴风作浪之类的新闻。在他们看来，在当今市场上，个人投资者再也没有容身之地。然而，事实胜于雄辩。你可以做得和专家一样好，或许还可以更加出色。
+
+## 什么是随机漫步？
+
+随机漫步(random walk)，是指将来的步骤或方向无法根据历史进行预测。这一术语应用到股市，是指股票价格的短期波动无法预测。投资咨询服务、公司盈利预测、图表形态分析全无用处。在华尔街，“随机漫步”这个术语是一个贬义词，是学术界创造出来并用以高声谩骂那些专业预言者的。
+
+市场专业人士为了对抗学术界的猛烈抨击，用两种武器来武装自己。这两种武器被称为基本面分析和技术分析。学术界为了应对市场专业人士使用的这两种武器，便以弱式有效市场、半强式有效市场、强式有效市场这三种版本，将随机漫步理论模糊化，同时创立了属于自己的被称为新投资技术的理论。这种新理论包括一个名为β的概念，“聪明的β”就包含在其中，我对此颇不以为然，准备重重地踩它两脚。
+
+## 投资的理论基础
+
+我将投资视为一种购买资产的方式，其目的是获得可以合理预期的收入（股利、利息或租金），或者在较长时期里获得资产增值。投资与投机的区别，通常就在于对投资回报期的定义和投资回报的可预期性。投机者买入股票，希望在接下来几天或几周内获得一笔短期收益；投资者买入股票，希望股票在未来会产生可靠的现金流回报，在几年或几十年里带来资本利得。
+
+即便通货膨胀相当温和，日积月累，也会侵蚀我们的购买力。看看一块巧克力和一份报纸的价格就知道了。
+
+**表 1-1　通货膨胀如何侵蚀购买力**
+
+| 项目 | 1962 年均值 | 2021 年均值 | 累计涨幅 | 年均复合涨幅 |
+| :--- | ---: | ---: | ---: | ---: |
+| 消费者价格指数 | 30.2 | 273 | 804.0% | 3.8% |
+| 好时巧克力棒 | 0.05 | 1.00 | 1,900.0% | 5.2% |
+| 《纽约时报》 | 0.05 | 3.00 | 5,900.0% | 7.2% |
+| 一等邮件邮资 | 0.04 | 0.55 | 1,275.0% | 4.5% |
+| 汽油（每加仑） | 0.31 | 3.18 | 925.8% | 4.0% |
+| 麦当劳双层汉堡 | 0.28 | 4.79 | 1,611.0% | 4.9% |
+| 雪佛兰汽车 | 2,529.00 | 27,500.00 | 987.4% | 4.1% |
+| 冷藏冷冻冰箱 | 470.00 | 1,498.00 | 218.7% | 2.0% |
+
+除消费者价格指数外，价格单位均为美元。汉堡的起始价格取自 1963 年。
+
+投资需要下功夫。不过，投资本身也很有趣。与投资界的众人进行智慧较量，并因此获得资产增值的回报，岂不快哉？看到回报以高于薪酬增长的速度不断积累，不亦乐乎？而且，了解关于产品和服务的新理念以及金融投资方面的创新，也是颇为刺激的。成功的投资者通常都是全面发展的个体，他们将天生的好奇心和对运用智慧的兴趣融入赚钱的努力之中。
+
+投资就是一种成功与否取决于预测未来之能力的活动。传统上，投资界的专业人士一直使用以下两种方法中的一种来给资产估值：坚实基础理论(firm-foundation theory)与空中楼阁理论(castle-in-the-air theory)。
+
+### 坚实基础理论（Firm-Foundation Theory）
+
+The firm-foundation theory argues that each investment instrument, be it a common stock or a piece of real estate, has a firm anchor of something called intrinsic value, which can be determined by careful analysis of present conditions and future prospects. When market prices fall below (rise above)this firm foundation of intrinsic value, a buying (selling)opportunity arises, because this fluctuation will eventually be corrected—or so the theory goes. Investing then becomes a dull but straightforward matter of comparing something’s actual price with its firm foundation of value.
+
+In The Theory of Investment Value, Williams presented a formula for determining the intrinsic value of stock. Williams based his approach on dividend income. In a fiendishly clever attempt to keep things from being simple, he introduced the concept of “discounting.” Discounting basically involves looking at income backwards. Rather than seeing how much money you will have nextyear (say $1.05 if you put $1 in an investment yielding 5 percent), you look at money expected in the future and see how much less it is worth currently (thus, next year’s $1 is worth today only about 95¢, which could be invested at 5 percent to produce approximately $1 at that time).
+
+Williams actually was serious about this. He went on to argue that the intrinsic value of a stock was equal to the present (or discounted) value of all its future dividends. Investors were advised to “discount” the value of moneys received later. Because so few people understood it, the term caught on and “discounting” now enjoys popular usage among investment people. It received a further boost under the aegis of Professor Irving Fisher of Yale, a distinguished economist and investor.
+
+The logic of the firm-foundation theory is quite respectable and can be illustrated with common stocks. The theory stresses that a stock’s value ought to be based on the stream of earnings a firm will be able to distribute in the future in the form of dividends or stock buybacks. It stands to reason that the greater the present dividends and their rate of increase, the greater the value of the stock; thus, differences in growth rates are a major factor in stock valuation. Now the slippery little factor of future expectations sneaks in. Security analysts must estimate not only long-term growth rates but also how long they can be maintained. When the market gets overly enthusiastic about how far into the future growth can continue, it is popularly held on Wall Street that stocks are discounting not only the future but perhaps even the hereafter. The point is that the firm-foundation theory relies on some tricky forecasts of the extent and duration of future growth. The foundation of intrinsic value may thus be less dependable than is claimed.
+
+The firm-foundation theory is not confined to economists alone. Thanks to a very influential book, Benjamin Graham and David Dodd’s Security Analysis, a whole generation of Wall Street security analysts was converted to the fold. Sound investment management, the practicing analysts learned, simply consisted of buying securities whose prices were temporarily below intrinsic value and selling ones whose prices were temporarily too high. It was that easy. Perhaps the most successful disciple of the Graham and Dodd approach was a canny midwesterner named Warren Buffett, often called “the sage of Omaha.” Buffett compiled a legendary investment record, allegedly following the approach of the firm-foundation theory.
+
+### 空中楼阁理论（Castle-in-the-Air Theory）
+
+The castle-in-the-air theory of investing concentrates on psychic values. John Maynard Keynes, a famous economist and successful investor, enunciated the theory most lucidly in 1936. It was his opinion that professional investors prefer to devote their energies not to estimating intrinsic values, but rather to analyzing how the crowd of investors is likely to behave in the future and how during periods of optimism they tend to build their hopes into castles in the air. The successful investor tries to beat the gun by estimating what investment situations are most susceptible to public castle-building and then buying before the crowd.
+
+According to Keynes, the firm-foundation theory involves too much work and is of doubtful value. In his book The General Theory of Employment, Interest and Money, Keynes devoted an entire chapter to the stock market and to the importance of investor expectations.
+
+With regard to stocks, Keynes noted that no one knows for sure what will influence future earnings’ prospects and dividend payments. As a result, he said, most people are “largely concerned, not with making superior long-term forecasts (for) an investment over its whole life, but with foreseeing changes in the conventional basis of valuation a short time ahead of the general public.” Keynes, in other words, applied psychological principles rather than financial evaluation to the study of the stock market. He wrote, “It is not sensible to pay 25 for an investment of which you believe the prospective yield to justify a value of 30, if you also believe that the market will value it at 20 three months hence.”
+
+Keynes described the playing of the stock market in terms readily understandable by his fellow Englishmen: It is analogous to entering a newspaper beauty-judging contest in which one must select the six prettiest faces out of a hundred photographs, with the prize going to the person whose selections most nearly conform to those of the group as a whole.
+
+The smart player recognizes that personal criteria of beauty are irrelevant in determining the contest winner. A better strategy is to select those faces the other players are likely to fancy. This logic tends to snowball. After all, the other participants are likely to play the game with at least as keen a perception. Thus, the optimal strategy is not to pick those faces the player thinks are prettiest, or those the other players are likely to fancy, but rather to predict what the average opinion is likely to be about what the average opinion will be, or to proceed even further along this sequence. So much for British beauty contests.
+
+The newspaper-contest analogy represents the ultimate form of the castle-in-the-air theory of price determination. An investment is worth a certain price to a buyer because she expects to sell it to someone else at a higher price. The investment, in other words, holds itself up by its own bootstraps. The new buyer in turn anticipates that future buyers will assign a still higher value.
+
+In this kind of world, a sucker is born every minute—and he exists to buy your investments at a higher price than you paid for them. Any price will do as long as others may be willing to pay more. There is no reason, only mass psychology. All the smart investor has to do is to beat the gun —get in at the very beginning. This theory might less charitably be called the “greater fool” theory. It’s OK to pay three times what something is worth if later on you can find some innocent to pay five times what it’s worth.
+
+The castle-in-the-air theory has many advocates, in both the financial and the academic communities. The Nobel laureate Robert Shiller, in his book Irrational Exuberance, argues that the mania in Internet and high-tech stocks during the late 1990s can be explained only in terms of mass psychology. At universities, so-called behavioral theories of the stock market, stressing crowd psychology, gained favor during the early 2000s. The psychologist Daniel Kahneman won the Nobel Prize in Economics in 2002 for his seminal contributions to the field of “behavioral finance.” Earlier, Oskar Morgenstern was a leading champion, arguing that the search for intrinsic value in stocks is a search for the will-o’-the-wisp. He believed that every investor should post the following Latin maxim above his desk:
+
+> Res tantum valet quantum vendi potest.
+> (A thing is worth only what someone else will pay for it.)

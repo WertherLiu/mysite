@@ -1,8 +1,6 @@
 # 前言 {.unnumbered}
 
-本书是 Burton G. Malkiel 的 *A Random Walk Down Wall Street*（《漫步华尔街》）的个人读书笔记，以原著 50 周年纪念版为阅读基础。
-
-我希望通过这本笔记，系统梳理金融市场的运行逻辑：股票的价值从何而来，市场价格是否可以预测，风险与预期收益之间有什么关系，以及投资者面对不确定性时如何理解资产配置与投资决策。阅读过程中遇到的经济学直觉、金融概念、理论模型与现实案例，将逐步整理至相应章节。
+本书是 Burton G. Malkiel 的 *A Random Walk Down Wall Street*（《漫步华尔街》）的个人读书笔记，以原著 50 周年纪念版(第13版)为阅读基础。
 
 ## 阅读路线
 
@@ -11,38 +9,39 @@
 - **第三篇：现代投资理论与组合构建。** 学习现代投资组合理论、资产定价、行为金融学及多种组合构建方法。
 - **第四篇：投资者的实践指南。** 梳理投资工具、长期收益、生命周期资产配置和基金投资等问题。
 
-## 目录
+## 内容简介
 
-### 第一篇 股票及其价值
+Today there is broad acceptance of the idea that index investing is an optimal investment strategy. Currently, more than half the money invested in equity mutual funds is in index funds. And trillions more are invested in indexed exchange-traded funds (ETFs; index funds that trade in public securities markets). But at the beginning, the idea that investors should buy index funds was ridiculed as foolish and imprudent.
 
-1. [投资价值与随机漫步](chapters/01-investing-and-random-walk.qmd)
-2. [群体狂热与历史泡沫](chapters/02-madness-of-crowds.qmd)
-3. [20 世纪后半叶的投机泡沫](chapters/03-speculative-bubbles.qmd)
-4. [21 世纪初以来的资产泡沫](chapters/04-bubbles-in-the-2000s.qmd)
+The theory behind the view that indexing is the best way to invest the core of your portfolio goes by the fancy title “the efficient market hypothesis,” or EMH for short.
 
-### 第二篇 专业投资者如何分析市场
+Two fundamental tenets make up the efficient market hypothesis. EMH first asserts that public information gets reflected in stock prices without delay. In this book, readers will find considerable support for the idea that our markets reflect new information without delay and are highly efficient. Information that should beneficially (or adversely) affect the future price of any financial instrument will be reflected in the asset’s price today. If a pharmaceutical company now selling at $20 per share receives approval for a new drug that will give the company a value of $40 per share tomorrow, the stock price will move to $40 right away, not slowly over time. Because any purchase of the stock at a price below $40 will yield an immediate profit, we can expect market participants to bid the price up to $40 without delay.
 
-5. [技术分析与基本面分析](chapters/05-technical-and-fundamental-analysis.qmd)
-6. [技术分析与随机漫步理论](chapters/06-technical-analysis-and-random-walk.qmd)
-7. [基本面分析与有效市场假说](chapters/07-efficient-market-hypothesis.qmd)
+It is, of course, possible that the full effect of the new information is not immediately obvious to market participants. Some participants may vastly underestimate the significance of the drug, but others may greatly overestimate it. Therefore,markets could underreact or overreact to news. The COVID-19 pandemic presents an excellent example of how investor sentiment and the difficulty of predicting the extent and severity of the resulting economic disruption can intensify market volatility. But it is far from clear that systematic underreaction or overreaction to news presents an opportunity for stock-market investors to earn extraordinary profits.
 
-### 第三篇 现代投资理论与组合构建
+It is this aspect of EMH that implies a second—and in my view, the most fundamental—tenet of the hypothesis. In an efficient market, there are no possibilities for earning extraordinary gains without taking on extraordinary risks. In an efficient market, competition will ensure that opportunities for extraordinary risk-adjusted gain will not persist.
 
-8. [现代投资组合理论](chapters/08-modern-portfolio-theory.qmd)
-9. [风险、收益与资产定价](chapters/09-risk-and-return.qmd)
-10. [行为金融学](chapters/10-behavioral-finance.qmd)
-11. [智能贝塔、风险平价与 ESG 投资](chapters/11-portfolio-construction.qmd)
+EMH does not imply that prices will always be “correct” or that all market participants are always rational. There is abundant evidence that many (perhaps even most) market participants are far from rational and suffer from systematic biases in their processing of information and their trading proclivities. But even if price setting was always determined by rational investors, prices (which depend on imperfect forecasts) can never be “correct.” They are “wrong” all the time. EMH implies that we can never be sure whether they are too high or too low.
 
-### 第四篇 投资者的实践指南
+And any profits attributable to judgments that are more accurate than the market consensus will not represent opportunities for extraordinary returns without taking on far more risk than would be involved in the purchase of a broad-based index fund.
 
-12. [个人投资的基础知识](chapters/12-investment-fitness.qmd)
-13. [股票与债券的收益及其预测](chapters/13-projecting-returns.qmd)
-14. [生命周期投资与资产配置](chapters/14-life-cycle-investing.qmd)
-15. [指数基金、选股与专业投资管理](chapters/15-investment-strategies.qmd)
+And while some investors made excess returns over certain periods by making judgments that were more accurate than the market consensus, such profits did not represent unexploited arbitrage possibilities for riskless extraordinary returns. Such transactions were extremely risky, and many others who bet against the market experienced financial ruin. Even some hedge funds that bet against GameStop, as it was rising to the stratosphere, suffered bankrupting losses.
 
-## 关于本书
+The idea that markets are able to process new information with reasonable speed and without delay is associated with the view that stock prices move over time similarly to a random walk. The term “random walk” is a mathematical concept that implies the next number in a sequence of numbers is independent of the previous number in the series and is unforecastable. The term was apparently first used in an exchange of correspondence that appeared in the journal Nature in 1905. The subject of the correspondence was the optimal search procedure for finding a drunkard who had been left in the middle of a field. The answer was quite complex, but the place to start was simply the place where the drunkard had been left, because if he did move, he would presumably stagger in a random, unpredictable fashion.
 
-本书按原著四个部分、十五章的顺序组织。现阶段先建立目录与章节框架，后续逐步补充中文学习笔记、概念解释、公式推导及思考。本文为个人学习记录，并非原著的全文转载或翻译。
+Similarly, if stock-market prices fully incorporate the information and expectations of all market participants, then price changes must be random. Prices will, of course, change as new information is revealed to the market, but true news is random—it cannot be forecast from past events. Thus, in an informationally efficient market, price changes are unforecastable. Random price movements do not imply that the stock market is capricious. Randomness indicates a well-functioning and efficient market rather than an irrational one.
+
+Of course, it is possible that the stock market could fail fully to reflect some news event. And price changes from day to day could depart from randomness in some instances. Therefore, it is probably useful to think of the stock market in terms of “relative” rather than absolute efficiency. Similarly, it is unrealistic to require our financial markets to be perfectly efficient in order to accept EMH. But I believe that markets do an excellent job in incorporating information into stock prices and that our stock markets are remarkably efficient.
+
+The occasional craziness of market prices makes a belief in EMH (even in relative efficiency) hard for many people to accept. But even nonbelievers should embrace index funds as optimal portfolio investments. Index funds should continue to outperform actively managed funds even if markets are inefficient.
+
+Consider the following syllogism. It is indisputable that all the stocks in any market must be held by someone. All the stocks in the U.S. market are held by either individuals or institutions.Thus, investors as a whole will earn a gross return equal to whatever return the stock market delivers. Index funds as a group, by holding all the stocks in the entire market, will also earn the market return. But then it must follow that all other investors, who actively manage their portfolios, will also earn the gross market return because the shares available to them will be a portion of the entire market portfolio.
+
+In my view, the most compelling evidence that our stock markets are extremely efficient is that they are extraordinarily hard to beat. If market prices were generally determined by irrational investors, and if it were easy to identify predictable patterns in security returns or exploitable errors in security prices, then professional managers should be able to beat the market. Later in the book, I will show you the full evidence of how badly active managers do.
+
+Direct measures of the actual returns earned by professionals, who are compensated with strong incentives to outperform, represent the most compelling evidence of market efficiency. As the well-known Wall Street maxim puts it: When you are sure you have the keys to beating the market, they change the locks.
+
+
 
 ## 参考书目
 

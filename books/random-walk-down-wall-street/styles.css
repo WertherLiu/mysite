@@ -22,6 +22,15 @@ body {
   padding: 0.5rem 1rem;
 }
 
+.content blockquote .epigraph-source {
+  display: block;
+  text-align: right;
+  font-size: 0.9em;
+  font-style: normal;
+  color: #52677a;
+  text-wrap: pretty;
+}
+
 .chapter-number,
 .header-section-number {
   color: var(--book-accent);
