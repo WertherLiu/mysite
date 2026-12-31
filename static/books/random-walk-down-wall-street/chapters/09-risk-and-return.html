@@ -77,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../styles.css">
 </head>
@@ -206,7 +235,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/11-portfolio-construction.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">智能贝塔、风险平价与 ESG 投资</span></span></a>
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">构建投资组合的新方法</span></span></a>
   </div>
 </li>
       </ul>
@@ -248,8 +277,18 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">目录</h2>
+   
+  <ul class="collapse">
+  <li><a href="#风险拆分与-beta-的定义" id="toc-风险拆分与-beta-的定义" class="nav-link active" data-scroll-target="#风险拆分与-beta-的定义"><span class="header-section-number">9.1</span> 风险拆分与 <span class="math inline">\(\beta\)</span> 的定义</a></li>
+  <li><a href="#capm-模型" id="toc-capm-模型" class="nav-link" data-scroll-target="#capm-模型"><span class="header-section-number">9.2</span> CAPM 模型</a></li>
+  <li><a href="#apt-理论" id="toc-apt-理论" class="nav-link" data-scroll-target="#apt-理论"><span class="header-section-number">9.3</span> APT 理论</a></li>
+  <li><a href="#法玛-弗伦奇三因素模型" id="toc-法玛-弗伦奇三因素模型" class="nav-link" data-scroll-target="#法玛-弗伦奇三因素模型"><span class="header-section-number">9.4</span> 法玛-弗伦奇三因素模型</a></li>
+  <li><a href="#小结" id="toc-小结" class="nav-link" data-scroll-target="#小结"><span class="header-section-number">9.5</span> 小结</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -273,9 +312,170 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><em>本章读书笔记待整理。</em></p>
+<blockquote class="blockquote">
+<p>Theories that are right only 50 percent of the time are less economical than coin-flipping.</p>
+<p><span class="epigraph-source">— George J. Stigler, <em>The Theory of Price</em></span></p>
+</blockquote>
+<p>在投资实践中，多样化只会降低部分风险，而不是所有风险。三位学者—斯坦福大学前教授威廉·夏普(William Sharpe)、已故金融学家约翰·林特纳(John Lintner)和费希尔·布莱克(Fischer Black)，将学术智慧聚焦于确定证券风险中哪些风险可以通过多样化消除、哪些风险不能消除。他们的研究成果便是著名的资本资产定价模型。夏普因对此工作有突出贡献，于1990年和马科维茨共同荣膺诺贝尔经济学奖。</p>
+<p>资本资产定价模型背后的基本逻辑是承担多样化可以分散掉的风险，不会获得任何溢价收益。因此，为了从投资组合中获取更高的长期平均收益，你得相应提高组合中多样化不能分散掉的风险的水平。根据这一理论，聪明的投资者通过运用一种被称为β的风险测量工具来调整投资组合，就可以战胜市场。</p>
+<section id="风险拆分与-beta-的定义" class="level2" data-number="9.1">
+<h2 data-number="9.1" class="anchored" data-anchor-id="风险拆分与-beta-的定义"><span class="header-section-number">9.1</span> 风险拆分与 <span class="math inline">\(\beta\)</span> 的定义</h2>
+<p>在总风险或总变动性中有一部分可以被称为证券的系统风险，这种风险的产生源于两点：首先，一般说来，变动性是股票价格所具有的基本特征；其次，所有股票的价格会随大市起伏，至少在某种程度上是如此。股票收益中余下的变动性则被称为非系统风险，这种风险源于特定公司的特有因素，如罢工、发现新产品，等等。</p>
+<p>系统风险，也被称为市场风险，记录单只股票（或投资组合）对市场整体波动的反应。有些股票和投资组合对市场变动非常敏感，而有些则更为稳定。这种因市场变动而具有的相对波动性或敏感性，可以根据过去的数据估算出来。算出的结果就用众所周知的希腊字母β来表示。</p>
+<p>计算β值，实质上就是将单只股票（或投资组合）的价格变动与市场整体的变动做一个比较。计算开始时，先将一个涵盖范围广泛的市场指数的β值设定为1。如果某只股票的β值为2，那么平均而言，这只股票的波动幅度就是市场的两倍。如果市场上涨10％，那么这只股票往往上涨20％。要是这只股票的β值为0.5，那么当市场上涨或下跌10％时，它往往上涨或下跌5％。专业人士常把β值高的股票称为激进型投资品，而给β值低的股票贴上保守型标签。</p>
+<p>现在，有件重要事情你必须心里有数，就是系统风险不能通过多样化来消除。正因为所有股票都或多或少地沿着同一个方向变动，即它们的变动性中很大一部分是系统性的，所以即便是多样化投资组合，也有风险。的确，即使你通过购买整体股市指数（其β值定义为1）来进行全面多样化，你的收益率仍然具有相当大的变动性（风险性），因为市场整体也会大幅波动。</p>
+<p>非系统风险（亦称特有风险），是由特定公司的特有因素所引起的股票价格（进而引起股票收益）的变动。签订新的大额合同、找到新的矿源、劳资纠纷、会计欺诈、发现公司财务人员贪污公款等，凡此种种特有因素，都会使公司的股价独立于市场而发生变动。与这种变动相关的风险，才是多样化可以降低的风险。投资组合的全部要义在于，只要股票价格不总是同向变动，任何一只股票的收益变动往往会被其他股票的互补性收益变动所冲抵。</p>
+<p>图 9-1与图 8-1相似，说明了多样化与总风险之间的重要关系。假设我们为自己的投资组合随机选择股票，并且平均而言这些股票与市场整体具有完全相同的波动性（投资组合中所有股票的平均β值等于1）。图 9-1表明，当我们添入越来越多的股票时，投资组合的总风险便会下降，尤其是在开始添加的时候。</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/f204-01.jpg" class="img-fluid figure-img"></p>
+<figcaption>图 9-1　持股数量增加时，非系统风险逐渐减小，系统风险仍然存在</figcaption>
+</figure>
+</div>
+<p>当我们为投资组合选定30只股票时，大量非系统风险被消除了，而再进一步多样化，进一步降低风险的成效便很小。当投资组合中有60只广泛多样化的股票时，非系统风险基本上全被消除，同时，我们的投资组合（β值为1）实际上与市场同起同伏。当然，用平均β值为1.5的股票，我们也可以做同样的实验。我们将再次发现多样化会迅速降低非系统风险，但是，投资组合中余下的系统风险会更大。用平均β值为1.5的60只或更多只股票构建一个投资组合，其波动性会比市场高出50％。</p>
+<p>总风险中的非系统风险，通过充分适当的多样化，能够轻而易举地加以消除。因此，我们没有理由认为，投资者由于承担了非系统风险而会获得额外补偿。投资者从承担的所有风险中获得补偿的，仅为多样化无力消除的系统风险部分。所以，资本资产定价模型说的是，任何股票（或投资组合）的收益（和风险溢价）总是与β相关，即与多样化无法分散掉的系统风险相关。</p>
+</section>
+<section id="capm-模型" class="level2" data-number="9.2">
+<h2 data-number="9.2" class="anchored" data-anchor-id="capm-模型"><span class="header-section-number">9.2</span> CAPM 模型</h2>
+<p>新投资技术的不同之处在于如何定义和测量风险。资本资产定价模型问世以前，人们认为每只股票的收益随着该股票内在总风险的变动而变动，还认为股票收益随股票所产生收益的变动性或标准差的变动而变动。新的投资技术理论则认为，每只股票的总风险并非相关因素。就超额收益而言，只有系统风险这部分才是至关重要的。</p>
+<p>假设有两组股票，每组各 60 只。单看其中的每只股票，第一组都更冒险。把它们分别组成充分分散的投资组合，情形又如何？</p>
+<p><strong>表 9-1　系统风险相同的两组股票</strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">单只股票的风险</th>
+<th style="text-align: right;">第一组</th>
+<th style="text-align: right;">第二组</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">系统风险（β）</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">非系统风险</td>
+<td style="text-align: right;">高</td>
+<td style="text-align: right;">低</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">总风险</td>
+<td style="text-align: right;">高</td>
+<td style="text-align: right;">低</td>
+</tr>
+</tbody>
+</table>
+<p>资本资产定价模型（此后便称为CAPM，因为我们的经济学家爱用字母缩略词），其证明过程可以简要概括为：倘若投资者因承担非系统风险便获得了额外收益（风险溢价），那么结果就是，由具有大量非系统风险的股票构成的多样化投资组合，较由具有较少非系统风险的股票构成的风险水平相同的投资组合，会带来更大收益。投资者会争相抓住这个能够获取更高收益的机会，推高股价竞购非系统风险大的股票，同时抛售β值相等、非系统风险更小的股票。这一过程将会持续下去，一直到具有相同β值的股票的预期收益相等、投资者再也不能因承担非系统风险而获得任何风险溢价时为止。其他任何结果都将与有效市场的存在不相符。</p>
+<p>如果无风险利率为 10%，市场组合的预期收益率为 15%，每增加一个单位的 β，模型给出的预期收益率便提高 5 个百分点。</p>
+<p><strong>表 9-2　用 1 美元本金构造不同 β 的组合</strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">目标 β</th>
+<th style="text-align: right;">无风险资产（美元）</th>
+<th style="text-align: right;">市场组合（美元）</th>
+<th style="text-align: right;">预期收益率</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">0</td>
+<td style="text-align: right;">1.00</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">0.5</td>
+<td style="text-align: right;">0.50</td>
+<td style="text-align: right;">0.50</td>
+<td style="text-align: right;">12.5%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">1.00</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1.5</td>
+<td style="text-align: right;">−0.50</td>
+<td style="text-align: right;">1.50</td>
+<td style="text-align: right;">17.5%</td>
+</tr>
+</tbody>
+</table>
+<p>最后一行假定可以按 10% 的利率借入 0.50 美元，连同本金一起投入市场组合。</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/f209-01.jpg" class="img-fluid figure-img"></p>
+<figcaption>图 9-2　资本资产定价模型中的证券市场线</figcaption>
+</figure>
+</div>
+<section id="实证检验" class="level3" data-number="9.2.1">
+<h3 data-number="9.2.1" class="anchored" data-anchor-id="实证检验"><span class="header-section-number">9.2.1</span> 实证检验</h3>
+<p>目前β当作一种方法，拿来评价投资组合经理的业绩。如果实现的收益率超过了根据投资组合β值预测的收益率，投资组合经理便被认为创造了超额收益（正阿尔法）。市场上有大量资金寻找可以带来最大阿尔法的投资组合经理。对于市场如何运行，任何人都可以提出自己的理论。资本资产定价模型不过是众多理论当中的一个罢了。真正重要的问题是，它管用吗？</p>
+<p>在1992年公布的一份研究报告中，尤金·法玛(Eugene Fama)和肯尼斯·弗伦奇(Kenneth French)根据1963～1990年的β值，将所有有交易的股票进行了十分位划分。第一个十分位包含β值最低的10％股票，第十个十分位包含β值最高的10％股票。如图 9-3所示，研究结果令人吃惊，在这些十分位投资组合收益率与其β值之间，实质上不存在任何关系。我在共同基金的投资组合收益率与其β值之间的关系上，也发现了相似的结果。在股票或投资组合收益率与其风险测量值β之间，确实不存在什么关系。</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/f212-01.jpg" class="img-fluid figure-img"></p>
+<figcaption>图 9-3　法玛和弗伦奇研究中十组股票的 β 与月均收益率</figcaption>
+</figure>
+</div>
+<p>因为法玛和弗伦奇的研究涵盖了近30年的时间，涉及范围非常广泛，所以他们下结论认为，收益与β之间的关系本质上是非常淡薄的。β这一资本资产定价模型中至关重要的分析工具，在把握风险与收益的关系上，并不是一个有用的测量工具。</p>
+<p>首先，风险本身就很重要。因此，用来测量相对波动性的β，至少还是抓住了我们通常所认为的风险的某些方面。再者，通过对过去的数据进行统计分析获得的投资组合β值，在预测未来相对波动性方面，确实表现相当不错。</p>
+<p>其次，正如加州大学洛杉矶分校的理查德·罗尔(Richard Roll)所言，我们必须牢记在心，测量β要想获得精确值是十分困难的（实际上可能无法办到）。标普500指数并不是“市场”。整个股票市场还包括成千上万只其他美国股票，也包括更多外国股票。而且，整个市场中还有债券、房地产、大宗商品以及其他各种资产，比如包括我们每个人都拥有的最为重要的一种资产—由教育、工作和人生经验构筑的人力资本。你用不同的方法衡量“市场”，决定了你可能得到很不一样的β值。明尼苏达大学两位经济学家拉维·乔根纳森(Lavi Jagannathan)和王震宇(Zhenyu Wang)发现，如果市场指数（我们通过它来测量β值）被重新界定成包括人力资本，并且β被允许随经济周期性波动而变动，那么对资本资产定价模型以及β作为收益预测工具的支持就非常强了。</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/f214-01.jpg" class="img-fluid figure-img"></p>
+<figcaption>图 9-4　现代投资组合理论的缩写 MPT，念快了听起来像 empty（空的）</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="apt-理论" class="level2" data-number="9.3">
+<h2 data-number="9.3" class="anchored" data-anchor-id="apt-理论"><span class="header-section-number">9.3</span> APT 理论</h2>
+<p>斯蒂芬·罗斯(Stephen Ross)是风险测量领域的先驱之一，他发展了一套关于资本市场定价的理论，该理论被称为套利定价理论(APT)。</p>
+<p>但是，对特定股票和投资组合来说，影响其风险的系统性因素过于复杂，β的测量值可能无法对这些因素加以反映—股价变动往往与市场变动或多或少有所偏离。因为任何特定的股票指数都不能完全代表市场整体，所以这种偏离尤其会发生。因此，β可能无法反映若干重要的影响风险的系统性因素。</p>
+<p>这再一次说明了在股票收益与经济变量之间存在着重要的系统性关系，而单靠简单的β来测量，经济变量可能无法充分反映出来。</p>
+<p>以上几个系统风险变量对证券收益的影响，已用统计方法加以检验，检验显示影响或多或少是存在的。除了运用传统的β测量法之外，还可以运用若干系统风险变量如对国民收入、利率、通货膨胀率变动的敏感性对风险进行测量，可以比资本资产定价模型更好地解释不同证券之间的收益差异。当然，资本资产定价模型中β测量法遇到的问题，有一些也让套利定价风险测量法深受困扰。</p>
+</section>
+<section id="法玛-弗伦奇三因素模型" class="level2" data-number="9.4">
+<h2 data-number="9.4" class="anchored" data-anchor-id="法玛-弗伦奇三因素模型"><span class="header-section-number">9.4</span> 法玛-弗伦奇三因素模型</h2>
+<p>尤金·法玛和肯尼斯·弗伦奇为了思考风险问题，提出一个类似套利定价理论的三因素模型（见表 9-3）。他们除了使用β之外，还使用两个因素来描述风险。这两个因素源自他们所做的实证工作，那些实证工作显示收益与公司规模（以市值衡量）相关，也与市净率相关。法玛和弗伦奇认为，相对而言，规模较小的公司更有风险。一个可能的解释是，这类公司在经济衰退期间要撑持下去，会更加不易，因而对于GDP的波动，可能会有更多系统风险。法玛和弗伦奇还认为，市净率低的股票在某种程度上会有“财务困难”。</p>
+<p><strong>表 9-3　法玛–弗伦奇三因素模型</strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">因素</th>
+<th style="text-align: right;">原书采用的衡量指标</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">市场</td>
+<td style="text-align: right;">相对于市场组合的 β</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">规模</td>
+<td style="text-align: right;">公司股票总市值</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">价值</td>
+<td style="text-align: right;">市净率，即股票市值与账面价值之比</td>
+</tr>
+</tbody>
+</table>
+<p>法玛-弗伦奇三因素模型产生了一组范围更广的因素，可用来解释不同股票之间的收益差异，或许还可用来构建投资策略。例如，持续存在利润的盈利能力强的公司，往往在未来是经营成功的公司。与“盈利能力”因素相关联的，是所谓的“公司品质”因素，包括盈利稳定、经营杠杆率和财务杠杆率很低。尽管盈利能力和公司品质都不能视为衡量风险的标准，但这两个因素均能有力地预测阶段性股票收益。另一个非常有用的因素是股价运行势能，即价格表现相对较强的股票继续产生良好收益的趋势。虽然有人还建议加入其他一些因素，但是，几乎所有多样化投资组合的收益差异，都可以用以上描述的因素加以解释。现在，多因素分析模型已被广泛使用，以衡量投资表现和设计“聪明的β”投资组合，对此我们将在第11章进行讨论。</p>
+</section>
+<section id="小结" class="level2" data-number="9.5">
+<h2 data-number="9.5" class="anchored" data-anchor-id="小结"><span class="header-section-number">9.5</span> 小结</h2>
+<p>股票市场看来是一个有效系统，可以非常迅速地根据新信息进行调整。无论是研究股价过去走势的技术分析，还是研究单个公司和宏观经济前景这些基本信息的基本面分析，似乎都不能产生持久收益。如此看来，要获得更高长期投资收益，唯一出路就是承担更多风险。</p>
+<p>遗憾的是，并不存在完美的风险测量方法。资本资产定价模型采用的β测量法，从表面上看挺不错，是一种简单且容易理解的测量市场敏感度的方法。但很可惜，β也有缺陷。在20世纪各个长期时段里，β与收益率之间的关系实际上和资本资产定价模型理论上所显示的并不相符。而且，单只股票的β值在长时间里也不稳定，对据以测量β值的市场指数非常敏感。</p>
+<p>我在此已给出理由说明，任何单一测量方法都不太可能充分恰当地捕捉各种系统风险因素对单只股票和投资组合产生的影响。股票收益对整个股票市场的波动、对利率和通货膨胀率的变动、对国民收入的变动，毫无疑问还有对其他经济因素如汇率的波动，都很可能会非常敏感。一些证据显示，市净率较低、公司规模较小的股票会带来更高收益。其他因素，如盈利能力和股价趋势，看上去也会发挥一定作用。神奇而完美的风险测量方法依然不为我们所掌握。</p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

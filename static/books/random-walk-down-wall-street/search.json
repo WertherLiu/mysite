@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "漫步华尔街",
     "section": "",
-    "text": "前言\n本书是 Burton G. Malkiel 的 A Random Walk Down Wall Street（《漫步华尔街》）的个人读书笔记，以原著 50 周年纪念版为阅读基础。\n我希望通过这本笔记，系统梳理金融市场的运行逻辑：股票的价值从何而来，市场价格是否可以预测，风险与预期收益之间有什么关系，以及投资者面对不确定性时如何理解资产配置与投资决策。阅读过程中遇到的经济学直觉、金融概念、理论模型与现实案例，将逐步整理至相应章节。",
+    "text": "前言\n本书是 Burton G. Malkiel 的 A Random Walk Down Wall Street（《漫步华尔街》）的个人读书笔记，以原著 50 周年纪念版(第13版)为阅读基础。",
     "crumbs": [
       "前言"
     ]
@@ -20,21 +20,11 @@
     ]
   },
   {
-    "objectID": "index.html#目录",
-    "href": "index.html#目录",
+    "objectID": "index.html#内容简介",
+    "href": "index.html#内容简介",
     "title": "漫步华尔街",
-    "section": "目录",
-    "text": "目录\n\n第一篇 股票及其价值\n\n投资价值与随机漫步\n群体狂热与历史泡沫\n20 世纪后半叶的投机泡沫\n21 世纪初以来的资产泡沫\n\n\n\n第二篇 专业投资者如何分析市场\n\n技术分析与基本面分析\n技术分析与随机漫步理论\n基本面分析与有效市场假说\n\n\n\n第三篇 现代投资理论与组合构建\n\n现代投资组合理论\n风险、收益与资产定价\n行为金融学\n智能贝塔、风险平价与 ESG 投资\n\n\n\n第四篇 投资者的实践指南\n\n个人投资的基础知识\n股票与债券的收益及其预测\n生命周期投资与资产配置\n指数基金、选股与专业投资管理",
-    "crumbs": [
-      "前言"
-    ]
-  },
-  {
-    "objectID": "index.html#关于本书",
-    "href": "index.html#关于本书",
-    "title": "漫步华尔街",
-    "section": "关于本书",
-    "text": "关于本书\n本书按原著四个部分、十五章的顺序组织。现阶段先建立目录与章节框架，后续逐步补充中文学习笔记、概念解释、公式推导及思考。本文为个人学习记录，并非原著的全文转载或翻译。",
+    "section": "内容简介",
+    "text": "内容简介\nToday there is broad acceptance of the idea that index investing is an optimal investment strategy. Currently, more than half the money invested in equity mutual funds is in index funds. And trillions more are invested in indexed exchange-traded funds (ETFs; index funds that trade in public securities markets). But at the beginning, the idea that investors should buy index funds was ridiculed as foolish and imprudent.\nThe theory behind the view that indexing is the best way to invest the core of your portfolio goes by the fancy title “the efficient market hypothesis,” or EMH for short.\nTwo fundamental tenets make up the efficient market hypothesis. EMH first asserts that public information gets reflected in stock prices without delay. In this book, readers will find considerable support for the idea that our markets reflect new information without delay and are highly efficient. Information that should beneficially (or adversely) affect the future price of any financial instrument will be reflected in the asset’s price today. If a pharmaceutical company now selling at $20 per share receives approval for a new drug that will give the company a value of $40 per share tomorrow, the stock price will move to $40 right away, not slowly over time. Because any purchase of the stock at a price below $40 will yield an immediate profit, we can expect market participants to bid the price up to $40 without delay.\nIt is, of course, possible that the full effect of the new information is not immediately obvious to market participants. Some participants may vastly underestimate the significance of the drug, but others may greatly overestimate it. Therefore,markets could underreact or overreact to news. The COVID-19 pandemic presents an excellent example of how investor sentiment and the difficulty of predicting the extent and severity of the resulting economic disruption can intensify market volatility. But it is far from clear that systematic underreaction or overreaction to news presents an opportunity for stock-market investors to earn extraordinary profits.\nIt is this aspect of EMH that implies a second—and in my view, the most fundamental—tenet of the hypothesis. In an efficient market, there are no possibilities for earning extraordinary gains without taking on extraordinary risks. In an efficient market, competition will ensure that opportunities for extraordinary risk-adjusted gain will not persist.\nEMH does not imply that prices will always be “correct” or that all market participants are always rational. There is abundant evidence that many (perhaps even most) market participants are far from rational and suffer from systematic biases in their processing of information and their trading proclivities. But even if price setting was always determined by rational investors, prices (which depend on imperfect forecasts) can never be “correct.” They are “wrong” all the time. EMH implies that we can never be sure whether they are too high or too low.\nAnd any profits attributable to judgments that are more accurate than the market consensus will not represent opportunities for extraordinary returns without taking on far more risk than would be involved in the purchase of a broad-based index fund.\nAnd while some investors made excess returns over certain periods by making judgments that were more accurate than the market consensus, such profits did not represent unexploited arbitrage possibilities for riskless extraordinary returns. Such transactions were extremely risky, and many others who bet against the market experienced financial ruin. Even some hedge funds that bet against GameStop, as it was rising to the stratosphere, suffered bankrupting losses.\nThe idea that markets are able to process new information with reasonable speed and without delay is associated with the view that stock prices move over time similarly to a random walk. The term “random walk” is a mathematical concept that implies the next number in a sequence of numbers is independent of the previous number in the series and is unforecastable. The term was apparently first used in an exchange of correspondence that appeared in the journal Nature in 1905. The subject of the correspondence was the optimal search procedure for finding a drunkard who had been left in the middle of a field. The answer was quite complex, but the place to start was simply the place where the drunkard had been left, because if he did move, he would presumably stagger in a random, unpredictable fashion.\nSimilarly, if stock-market prices fully incorporate the information and expectations of all market participants, then price changes must be random. Prices will, of course, change as new information is revealed to the market, but true news is random—it cannot be forecast from past events. Thus, in an informationally efficient market, price changes are unforecastable. Random price movements do not imply that the stock market is capricious. Randomness indicates a well-functioning and efficient market rather than an irrational one.\nOf course, it is possible that the stock market could fail fully to reflect some news event. And price changes from day to day could depart from randomness in some instances. Therefore, it is probably useful to think of the stock market in terms of “relative” rather than absolute efficiency. Similarly, it is unrealistic to require our financial markets to be perfectly efficient in order to accept EMH. But I believe that markets do an excellent job in incorporating information into stock prices and that our stock markets are remarkably efficient.\nThe occasional craziness of market prices makes a belief in EMH (even in relative efficiency) hard for many people to accept. But even nonbelievers should embrace index funds as optimal portfolio investments. Index funds should continue to outperform actively managed funds even if markets are inefficient.\nConsider the following syllogism. It is indisputable that all the stocks in any market must be held by someone. All the stocks in the U.S. market are held by either individuals or institutions.Thus, investors as a whole will earn a gross return equal to whatever return the stock market delivers. Index funds as a group, by holding all the stocks in the entire market, will also earn the market return. But then it must follow that all other investors, who actively manage their portfolios, will also earn the gross market return because the shares available to them will be a portion of the entire market portfolio.\nIn my view, the most compelling evidence that our stock markets are extremely efficient is that they are extraordinarily hard to beat. If market prices were generally determined by irrational investors, and if it were easy to identify predictable patterns in security returns or exploitable errors in security prices, then professional managers should be able to beat the market. Later in the book, I will show you the full evidence of how badly active managers do.\nDirect measures of the actual returns earned by professionals, who are compensated with strong incentives to outperform, represent the most compelling evidence of market efficiency. As the well-known Wall Street maxim puts it: When you are sure you have the keys to beating the market, they change the locks.",
     "crumbs": [
       "前言"
     ]
@@ -54,7 +44,18 @@
     "href": "chapters/01-investing-and-random-walk.html",
     "title": "1  投资价值与随机漫步",
     "section": "",
-    "text": "本章读书笔记待整理。",
+    "text": "1.1 什么是随机漫步？\n很多人说，如今面对华尔街专业人士，个人投资者几乎没有什么战而胜之的机会。持有这种观点的人特别指出，专业投资策略中会使用复杂的衍生工具和高频交易。他们会看到媒体报道会计欺诈、巨型收购以及财力雄厚的对冲基金如何兴风作浪之类的新闻。在他们看来，在当今市场上，个人投资者再也没有容身之地。然而，事实胜于雄辩。你可以做得和专家一样好，或许还可以更加出色。\n随机漫步(random walk)，是指将来的步骤或方向无法根据历史进行预测。这一术语应用到股市，是指股票价格的短期波动无法预测。投资咨询服务、公司盈利预测、图表形态分析全无用处。在华尔街，“随机漫步”这个术语是一个贬义词，是学术界创造出来并用以高声谩骂那些专业预言者的。\n市场专业人士为了对抗学术界的猛烈抨击，用两种武器来武装自己。这两种武器被称为基本面分析和技术分析。学术界为了应对市场专业人士使用的这两种武器，便以弱式有效市场、半强式有效市场、强式有效市场这三种版本，将随机漫步理论模糊化，同时创立了属于自己的被称为新投资技术的理论。这种新理论包括一个名为β的概念，“聪明的β”就包含在其中，我对此颇不以为然，准备重重地踩它两脚。",
+    "crumbs": [
+      "第一篇 股票及其价值",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>投资价值与随机漫步</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-investing-and-random-walk.html#投资的理论基础",
+    "href": "chapters/01-investing-and-random-walk.html#投资的理论基础",
+    "title": "1  投资价值与随机漫步",
+    "section": "1.2 投资的理论基础",
+    "text": "1.2 投资的理论基础\n我将投资视为一种购买资产的方式，其目的是获得可以合理预期的收入（股利、利息或租金），或者在较长时期里获得资产增值。投资与投机的区别，通常就在于对投资回报期的定义和投资回报的可预期性。投机者买入股票，希望在接下来几天或几周内获得一笔短期收益；投资者买入股票，希望股票在未来会产生可靠的现金流回报，在几年或几十年里带来资本利得。\n即便通货膨胀相当温和，日积月累，也会侵蚀我们的购买力。看看一块巧克力和一份报纸的价格就知道了。\n表 1-1　通货膨胀如何侵蚀购买力\n\n\n\n项目\n1962 年均值\n2021 年均值\n累计涨幅\n年均复合涨幅\n\n\n\n\n消费者价格指数\n30.2\n273\n804.0%\n3.8%\n\n\n好时巧克力棒\n0.05\n1.00\n1,900.0%\n5.2%\n\n\n《纽约时报》\n0.05\n3.00\n5,900.0%\n7.2%\n\n\n一等邮件邮资\n0.04\n0.55\n1,275.0%\n4.5%\n\n\n汽油（每加仑）\n0.31\n3.18\n925.8%\n4.0%\n\n\n麦当劳双层汉堡\n0.28\n4.79\n1,611.0%\n4.9%\n\n\n雪佛兰汽车\n2,529.00\n27,500.00\n987.4%\n4.1%\n\n\n冷藏冷冻冰箱\n470.00\n1,498.00\n218.7%\n2.0%\n\n\n\n除消费者价格指数外，价格单位均为美元。汉堡的起始价格取自 1963 年。\n投资需要下功夫。不过，投资本身也很有趣。与投资界的众人进行智慧较量，并因此获得资产增值的回报，岂不快哉？看到回报以高于薪酬增长的速度不断积累，不亦乐乎？而且，了解关于产品和服务的新理念以及金融投资方面的创新，也是颇为刺激的。成功的投资者通常都是全面发展的个体，他们将天生的好奇心和对运用智慧的兴趣融入赚钱的努力之中。\n投资就是一种成功与否取决于预测未来之能力的活动。传统上，投资界的专业人士一直使用以下两种方法中的一种来给资产估值：坚实基础理论(firm-foundation theory)与空中楼阁理论(castle-in-the-air theory)。\n\n1.2.1 坚实基础理论（Firm-Foundation Theory）\nThe firm-foundation theory argues that each investment instrument, be it a common stock or a piece of real estate, has a firm anchor of something called intrinsic value, which can be determined by careful analysis of present conditions and future prospects. When market prices fall below (rise above)this firm foundation of intrinsic value, a buying (selling)opportunity arises, because this fluctuation will eventually be corrected—or so the theory goes. Investing then becomes a dull but straightforward matter of comparing something’s actual price with its firm foundation of value.\nIn The Theory of Investment Value, Williams presented a formula for determining the intrinsic value of stock. Williams based his approach on dividend income. In a fiendishly clever attempt to keep things from being simple, he introduced the concept of “discounting.” Discounting basically involves looking at income backwards. Rather than seeing how much money you will have nextyear (say $1.05 if you put $1 in an investment yielding 5 percent), you look at money expected in the future and see how much less it is worth currently (thus, next year’s $1 is worth today only about 95¢, which could be invested at 5 percent to produce approximately $1 at that time).\nWilliams actually was serious about this. He went on to argue that the intrinsic value of a stock was equal to the present (or discounted) value of all its future dividends. Investors were advised to “discount” the value of moneys received later. Because so few people understood it, the term caught on and “discounting” now enjoys popular usage among investment people. It received a further boost under the aegis of Professor Irving Fisher of Yale, a distinguished economist and investor.\nThe logic of the firm-foundation theory is quite respectable and can be illustrated with common stocks. The theory stresses that a stock’s value ought to be based on the stream of earnings a firm will be able to distribute in the future in the form of dividends or stock buybacks. It stands to reason that the greater the present dividends and their rate of increase, the greater the value of the stock; thus, differences in growth rates are a major factor in stock valuation. Now the slippery little factor of future expectations sneaks in. Security analysts must estimate not only long-term growth rates but also how long they can be maintained. When the market gets overly enthusiastic about how far into the future growth can continue, it is popularly held on Wall Street that stocks are discounting not only the future but perhaps even the hereafter. The point is that the firm-foundation theory relies on some tricky forecasts of the extent and duration of future growth. The foundation of intrinsic value may thus be less dependable than is claimed.\nThe firm-foundation theory is not confined to economists alone. Thanks to a very influential book, Benjamin Graham and David Dodd’s Security Analysis, a whole generation of Wall Street security analysts was converted to the fold. Sound investment management, the practicing analysts learned, simply consisted of buying securities whose prices were temporarily below intrinsic value and selling ones whose prices were temporarily too high. It was that easy. Perhaps the most successful disciple of the Graham and Dodd approach was a canny midwesterner named Warren Buffett, often called “the sage of Omaha.” Buffett compiled a legendary investment record, allegedly following the approach of the firm-foundation theory.\n\n\n1.2.2 空中楼阁理论（Castle-in-the-Air Theory）\nThe castle-in-the-air theory of investing concentrates on psychic values. John Maynard Keynes, a famous economist and successful investor, enunciated the theory most lucidly in 1936. It was his opinion that professional investors prefer to devote their energies not to estimating intrinsic values, but rather to analyzing how the crowd of investors is likely to behave in the future and how during periods of optimism they tend to build their hopes into castles in the air. The successful investor tries to beat the gun by estimating what investment situations are most susceptible to public castle-building and then buying before the crowd.\nAccording to Keynes, the firm-foundation theory involves too much work and is of doubtful value. In his book The General Theory of Employment, Interest and Money, Keynes devoted an entire chapter to the stock market and to the importance of investor expectations.\nWith regard to stocks, Keynes noted that no one knows for sure what will influence future earnings’ prospects and dividend payments. As a result, he said, most people are “largely concerned, not with making superior long-term forecasts (for) an investment over its whole life, but with foreseeing changes in the conventional basis of valuation a short time ahead of the general public.” Keynes, in other words, applied psychological principles rather than financial evaluation to the study of the stock market. He wrote, “It is not sensible to pay 25 for an investment of which you believe the prospective yield to justify a value of 30, if you also believe that the market will value it at 20 three months hence.”\nKeynes described the playing of the stock market in terms readily understandable by his fellow Englishmen: It is analogous to entering a newspaper beauty-judging contest in which one must select the six prettiest faces out of a hundred photographs, with the prize going to the person whose selections most nearly conform to those of the group as a whole.\nThe smart player recognizes that personal criteria of beauty are irrelevant in determining the contest winner. A better strategy is to select those faces the other players are likely to fancy. This logic tends to snowball. After all, the other participants are likely to play the game with at least as keen a perception. Thus, the optimal strategy is not to pick those faces the player thinks are prettiest, or those the other players are likely to fancy, but rather to predict what the average opinion is likely to be about what the average opinion will be, or to proceed even further along this sequence. So much for British beauty contests.\nThe newspaper-contest analogy represents the ultimate form of the castle-in-the-air theory of price determination. An investment is worth a certain price to a buyer because she expects to sell it to someone else at a higher price. The investment, in other words, holds itself up by its own bootstraps. The new buyer in turn anticipates that future buyers will assign a still higher value.\nIn this kind of world, a sucker is born every minute—and he exists to buy your investments at a higher price than you paid for them. Any price will do as long as others may be willing to pay more. There is no reason, only mass psychology. All the smart investor has to do is to beat the gun —get in at the very beginning. This theory might less charitably be called the “greater fool” theory. It’s OK to pay three times what something is worth if later on you can find some innocent to pay five times what it’s worth.\nThe castle-in-the-air theory has many advocates, in both the financial and the academic communities. The Nobel laureate Robert Shiller, in his book Irrational Exuberance, argues that the mania in Internet and high-tech stocks during the late 1990s can be explained only in terms of mass psychology. At universities, so-called behavioral theories of the stock market, stressing crowd psychology, gained favor during the early 2000s. The psychologist Daniel Kahneman won the Nobel Prize in Economics in 2002 for his seminal contributions to the field of “behavioral finance.” Earlier, Oskar Morgenstern was a leading champion, arguing that the search for intrinsic value in stocks is a search for the will-o’-the-wisp. He believed that every investor should post the following Latin maxim above his desk:\n\nRes tantum valet quantum vendi potest. (A thing is worth only what someone else will pay for it.)",
     "crumbs": [
       "第一篇 股票及其价值",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>投资价值与随机漫步</span>"
@@ -65,7 +66,29 @@
     "href": "chapters/02-madness-of-crowds.html",
     "title": "2  群体狂热与历史泡沫",
     "section": "",
-    "text": "本章读书笔记待整理。",
+    "text": "2.1 郁金香狂热\n在历史上，每出现一次壮观的经济热潮，一个最基本的特征便是贪婪的欲望一时间会恣意泛滥。在疯狂追逐金钱的过程中，市场参与者将价值的坚实基础抛诸脑后，转而沉迷靠不住却又令人兴奋不已的臆想，以为自己也能建成空中楼阁，从而在短时间内大发横财。这种想法在历史上曾风靡了一些国家。在每一次狂潮中，都有一些人在一些时间里赚了钱，但最终只有寥寥可数的少数人毫发未损地全身而退。古斯塔夫·勒庞(Gustave Le Bon)1895年写了一部论述大众心理的经典著作，他在书中说道：“在群体中，积聚的是愚蠢，而不是让人明智的常识。”\n一只郁金香球茎市价 100 荷兰盾，花 20 荷兰盾买一份看涨期权，就能按 100 荷兰盾的价格买入这只球茎。假如市价涨到 200 荷兰盾，行权后立即转卖，扣除期权费，净赚 80 荷兰盾。直接买球茎的收益率是 100%，买期权却能赚到本金的四倍。当然，要是到期时市价不超过 100 荷兰盾，买期权的 20 荷兰盾也就全赔了。\n到了 1637 年 2 月，球茎价格跌得比先前涨得还快。显然，正如一切投机狂潮中都会发生的那样，价格最终升得过高，以致有人认定应该谨慎行事，于是卖出自己的球茎。很快，其他人也跟着卖出球茎。像雪球滚下山坡一样，球茎贬值的速度越来越快，刹那间，恐慌攫取了所有人的心。",
+    "crumbs": [
+      "第一篇 股票及其价值",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>群体狂热与历史泡沫</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-madness-of-crowds.html#南海泡沫",
+    "href": "chapters/02-madness-of-crowds.html#南海泡沫",
+    "title": "2  群体狂热与历史泡沫",
+    "section": "2.2 南海泡沫",
+    "text": "2.2 南海泡沫\n\n南海公司筹划将政府债务转为公司股票。事先知道这一计划的人悄悄买进每份卖价低至55英镑的政府借据，然后在南海公司注册成立时交给南海公司，按借据面额换成价值100英镑的南海公司股票。\n约翰·卡斯韦尔在《南海泡沫》中这样形容南海公司的董事约翰·布伦特：“他继续过着这样的生活，左手拿着招股说明书，右手捧着祈祷书，从不让右手知道左手的所作所为”。\n这些泡沫公司的投资者并非都相信自己所认购公司的发行方案切实可行。人们“太心知肚明了”，不至于那么天真。然而，他们信奉“博傻”理论，相信价格总会上涨，相信买家总会找到，相信自己总会赚钱。因此，多数投资者认为自己的行为最理性，他们期待着“在上市交易后”，也就是在股票首次发行后的交易市场上卖出股票，获利了结。\n然而，随着南海公司在1720年8月被刺出一个不可修复的小孔，滔天洪水也就滚滚而来。这个小孔是由南海公司的董事和高管亲手刺出的。他们意识到市场上的股价与公司的实际前景之间已无任何关联，便在当年夏天将手中的股票抛售一空。\n\n当时甚至有人把形形色色的泡沫公司画成了一副扑克牌。下面这张牌讽刺的是帕克尔的机枪，牌上的打油诗说，真正受伤的只有股东。\n\n\n\n图 2-1　南海泡沫时期的讽刺扑克牌\n\n\n\nA rare invention to destroy the crowd,\nOf fools at home instead of foes abroad:\nFear not my friends, this terrible machine,\nThey’re only wounded that have shares therein.\n\n\n\n\n图 2-2　南海公司股价（1717—1722 年，英镑）",
+    "crumbs": [
+      "第一篇 股票及其价值",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>群体狂热与历史泡沫</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-madness-of-crowds.html#年的华尔街股灾",
+    "href": "chapters/02-madness-of-crowds.html#年的华尔街股灾",
+    "title": "2  群体狂热与历史泡沫",
+    "section": "2.3 1929 年的华尔街股灾",
+    "text": "2.3 1929 年的华尔街股灾\n\n所有这些交易都记录在遍布全国的自动报价机的纸带上，交投活跃的假象就传递给了成千上万涌入全国各地证券营业部的盯纸带者。这种由所谓的虚卖(wash sales)所营造的交投活跃的气氛，给人以重大利好即将出现的印象。\n\n表 2-1　股灾前 18 个月的涨幅\n\n\n\n公司\n1928-03-03 开盘价\n1929-09-03 最高价\n涨幅\n\n\n\n\n美国电话电报\n179½\n335⅝\n87.0%\n\n\n伯利恒钢铁\n56⅞\n140⅜\n146.8%\n\n\n通用电气\n128¾\n396¼\n207.8%\n\n\n蒙哥马利沃德\n132¾\n466½\n251.4%\n\n\n国民收银机\n50¾\n127½\n151.2%\n\n\n美国无线电\n94½\n505\n434.5%\n\n\n\n两表股价均以美元计。原书分别按 1928 年 3 月 3 日和 1929 年 9 月 3 日之后的拆股和配股权价值调整，因此同一天的高价可能不同。 - 内在价值理论的先驱者之一、耶鲁大学的欧文·费雪教授亮出了不久便成不朽的观点，他说股市已到达一个看似“永不跌落的高位平台”。 - 投机狂潮已然死寂，数十亿美元的股票市值连同数百万人的梦想一起灰飞烟灭。股市崩盘之后，历史上最具灾难性的经济大萧条便接踵而至。\n表 2-2　股灾后，同一批股票跌到了哪里？\n\n\n\n公司\n1929-09-03 最高价\n1929-11-13 最低价\n1932 年最低价\n\n\n\n\n美国电话电报\n304\n197¼\n70¼\n\n\n伯利恒钢铁\n140⅜\n78¼\n7¼\n\n\n通用电气\n396¼\n168⅛\n8½\n\n\n蒙哥马利沃德\n137⅞\n49¼\n3½\n\n\n国民收银机\n127½\n59\n6¼\n\n\n美国无线电\n101\n28\n2½\n\n\n\n\n尽管如此，历史教导我们股价急剧上涨之后，很少会出现股价逐步回归相对稳定状态的情形。即便经济繁荣持续到20世纪30年代，20年代末的股价上涨也绝对难以为继。\n自1930年至今的大部分时间里，封闭式基金都按其资产价值10％～20％的折扣进行交易。然而，1929年1月到8月，一般的封闭式基金都按50％的溢价交易。\n正是非理性的投机热情驱使这些基金的交易价远远超过了基金所持证券的市场价值。",
     "crumbs": [
       "第一篇 股票及其价值",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>群体狂热与历史泡沫</span>"
@@ -76,7 +99,62 @@
     "href": "chapters/03-speculative-bubbles.html",
     "title": "3  20 世纪后半叶的投机泡沫",
     "section": "",
-    "text": "本章读书笔记待整理。",
+    "text": "3.1 20世纪60年代的狂飙突进\n在每一场运动中，专业机构都积极竞购股票，之所以如此，并非因为它们觉得根据坚实基础理论所购股票的价值被低估了，而是因为它们预计会有更傻的傻瓜以更高的价格从它们手中接过股票。这些投机运动与现今股市颇为相关，所以我想，你会发现这次机构之行尤为有用。\n马尔基尔在 1959 年踏入华尔街。接下来的十年里，他看到了两种制造“增长”的办法。一种是给公司起个沾着电子技术光的名字，另一种是用高价股票收购低市盈率的公司。",
+    "crumbs": [
+      "第一篇 股票及其价值",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>20 世纪后半叶的投机泡沫</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-speculative-bubbles.html#世纪60年代的狂飙突进",
+    "href": "chapters/03-speculative-bubbles.html#世纪60年代的狂飙突进",
+    "title": "3  20 世纪后半叶的投机泡沫",
+    "section": "",
+    "text": "3.1.1 增长股与电子股（Tronics）热潮\n这一轮行情的核心燃料是人们对“增长（Growth）”近乎宗教般的迷信。\n\nSpeculators have the idea that anything they buy “will double overnight. The horrible thing is, it has happened.\n\n\n龙头估值透支： 1959年前后，IBM、德州仪器等增长股的市盈率一度超过80倍；但仅过一年，它们的估值就回落至20–30倍区间。在狂热期，质疑高估值几乎被视为“异端”，市场默认总会有下家愿意出更高价。\n新股泛滥与“电子化改名”： 1959–1962年间新股发行量创下当时的历史纪录，出现了所谓的 tronics boom。许多公司即便主业与电子毫无关系，也会在名称里塞进“电子”或太空时代词汇来蹭溢价（例如主营上门推销唱片的 American Music Guild 改名 Space-Tone 上市后，发行价2美元、数周内冲上14美元）。\n监管边界与退潮： 证券交易委员会（SEC）并非缺席，但只要招股书按规定披露了风险（即便写明“无资产、无盈利、短期无法分红”），法律上就无法替投资者挡住非理性下单；SEC 能打击的是欺诈与操纵，而1962年的回调则让多数投机标的在随后十年里走向衰败甚至归零。\n\n\nWARNING: THIS COMPANY HAS NO ASSETS OR EARNINGS AND WILL BE UNABLE TO PAY DIVIDENDS IN THE FORESEEABLE FUTURE. THE SHARES ARE HIGHLY RISKY.\n\n\n风险提示：本公司无任何资产，无任何盈利，在可预见的将来亦不能支付股利。本公司股票具有高度风险性。\n\n表 3-1　新股从发行到退潮的报价（美元）\n\n\n\n\n\n\n\n\n\n\n\n公司\n发行日\n发行价\n首日买价\n1961 年最高买价\n1962 年最低买价\n\n\n\n\nBoonton Electronic\n1961-03-06\n5½\n12¼\n24½\n1⅝\n\n\nGeophysics\n1960-12-08\n14\n27\n58\n9\n\n\nHydro-Space Technology\n1960-07-19\n3\n7\n7\n1\n\n\nMother’s Cookie\n1961-03-08\n15\n23\n25\n7\n\n\n\nBoonton 的报价单位为一股股票加一份认股权证。\n\n\n3.1.2 企业集团（Conglomerate）并购潮\n如果在公司的名称中无法觅得增长的影子，那么几乎可以肯定，会有人另想办法将增长创造出来。到20世纪60年代中期，富有创造力的创业家的做法表明，增长可以通过协同效应(synergism)创造出来。当时反垄断法限制同业巨头横向并购，跨行业收购却较少受到司法部阻拦，于是催生了打着“协同效应（Synergism，即 $2+2=5$）”旗号的企业集团。\n从表面上看，合并之后，集团企业实现的销售收入和盈利增长会高于单个独立实体可能实现的增长。事实上，20世纪60年代集团企业浪潮更重要的推动因素，是收购公司的过程本身就能制造每股盈利的增长。集团企业的管理人员拥有的往往是资本运作方面的专长，欠缺的是提高被收购公司盈利能力所需要的经营才干。他们不用费什么力气，稍稍施展一下障眼法，便能将根本就没有合并潜力的一群公司凑合在一起，制造出稳定增长的每股盈利。下面这个例子展示了这种骗人的把戏是如何耍成的。\n假设1965年有三家互不增长的公司，利润常年停留在各自水平：\n\nAble Circuit Smasher（电子公司）： 净利润 100 万美元，股本 200,000 股，EPS 为 $5.00；因沾上电子光环，市场给 20 倍 PE，股价 $100。\nBaker Candy（糖果公司）： 净利润 100 万美元，股本 200,000 股，EPS 为 $5.00；传统行业只给 10 倍 PE，股价 $50。\nCharlie Company（军工硬件公司）： 净利润 100 万美元，股本 100,000 股，EPS 为 $10.00；风险较高只给 10 倍 PE，股价 $100。\n\n\n3.1.2.1 第一步换股\n1965–1966年，Able 提出按 2 股 Able 换 3 股 Baker 的条件收购 Baker：\n\nBaker 股东交出 200,000 股（按原价 $50 算市值 1,000 万美元），换回约 133,333 股新发行的 Able 股票（按 $100 算市值约 1,333 万美元），表面上占了便宜且暂缓缴税。\n合并后公司更名为 Synergon, Inc.，总股本变为 200,000 + 133,333 = 333,333 股，合计净利润 200 万美元，因此 EPS 升至 $6.00（2,000,000 / 333,333）。\n市场随后把“增长故事”套在 Synergon 上，维持 20 倍 PE，股价便从 $100 涨到 $120。\n\n\n\n3.1.2.2 第二步换股\n1967年，Synergon 用自家涨到 $120 的股票，按 1:1 换股收购 $100 的 Charlie：\n\n新增 100,000 股后，总股本达到 433,333 股，合计净利润 300 万美元，EPS 进一步升至 $6.92。\n在 20 倍 PE 假设下，对应股价推算约 $138.4。\n\n表 3-2　两次换股对每股盈利的影响（金额单位为美元）\n\n\n\n年份及公司\n净利润\n股数\n每股盈利\n市盈率\n股价\n\n\n\n\n1965 年 Able\n1,000,000\n200,000\n5.00\n20\n100\n\n\n1965 年 Baker\n1,000,000\n200,000\n5.00\n10\n50\n\n\n1966 年 Synergon\n2,000,000\n333,333\n6.00\n20\n120\n\n\n1966 年 Charlie\n1,000,000\n100,000\n10.00\n10\n100\n\n\n1967 年 Synergon\n3,000,000\n433,333\n6.92\n20\n138.40\n\n\n\n只看收购方，每股盈利从 5 美元升到 6 美元，再升到 6.92 美元。\n三家公司本身都零增长，但并购方利用自身较高的市盈率发行新股去换取低市盈率公司的股票。合并后账面每股收益（EPS）从 $5.00 升至 $6.00，再进一步到 $6.92，市场若继续给予高倍数，股价便形成类似“连锁信”的正反馈。协同公司收购的公司越多，每股盈利增长的速度就会越快，股票也因此看起来更有吸引力，从而证明了高倍市盈率适得其所。这里的本质是估值套利，不是经营改善\n现实中如 Automatic Sprinkler（后更名 A-T-O，1963–1968年靠并购推动营收暴增超1400%，股价一度冲高）、Litton Industries、Teledyne 等在巅峰期均获得40–55倍以上的高估值；管理层则用“矩阵”“核心支点”“材料技术部”等黑话粉饰传统业务。\n1968年1月利顿工业（Litton）预告季度盈利低于预期，打破了“永续高增长”幻想；随后 FTC 调查、SEC 与会计界收紧并购披露、反垄断施压共同抽干了并购溢价。一旦收购方失去估值优势，靠换股“炼金”便难以为继。\n表 3-3　企业集团的股价与市盈率\n\n\n\n\n\n\n\n\n\n\n公司\n1967 年高价（美元）\n当时市盈率\n1969 年低价（美元）\n当时市盈率\n\n\n\n\nAutomatic Sprinkler（A-T-O）\n73⅝\n51.0\n10⅞\n13.4\n\n\nLitton Industries\n120¼\n44.1\n55\n14.4\n\n\nTeledyne\n71½\n55.8\n28¼\n14.2\n\n\n\nTeledyne 的高价已按后来的拆股调整。\n这段历史还有一个有趣的脚注。在21世纪最初十几年间，“去集团化”(deconglomeration)开始流行起来。将子公司剥离出去，使之成为独立的公司，一般情况下，股价都获得了上涨的嘉奖。两个不同公司的合并市值，通常会高于最初的集团企业市值。",
+    "crumbs": [
+      "第一篇 股票及其价值",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>20 世纪后半叶的投机泡沫</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-speculative-bubbles.html#世纪-70-年代的漂亮五十the-nifty-fifty",
+    "href": "chapters/03-speculative-bubbles.html#世纪-70-年代的漂亮五十the-nifty-fifty",
+    "title": "3  20 世纪后半叶的投机泡沫",
+    "section": "3.2 20 世纪 70 年代的“漂亮五十”（The Nifty Fifty）",
+    "text": "3.2 20 世纪 70 年代的“漂亮五十”（The Nifty Fifty）\n经历了60年代电子股与并购泡沫的教训后，华尔街专业人士宣称回归“稳健原则”，把目光转向约四五十家顶级大盘成长股（如 IBM、Xerox、Avon Products、Kodak、McDonald’s、Polaroid、Disney 等）。这种股票都是“大盘股”，市值很大，这意味着一家机构投资者可以重仓买入这种股票，而不会使股价产生大幅波动。\n多数专业人士认识到，选定恰当时机买入股票虽然不是不可能，但也并非易事，所以这种股票在他们看来就很有意义。因此，买入时的价格暂时过高，又有什么关系？事实已证明这些股票都是成长股，现在支付的过高价格迟早会被证明是合理的。此外，这种股票好比传家宝，永远不会被卖掉，因而也被称为“一次性抉择股”。你只需做一次买入的抉择，从此，你的投资组合管理问题就一劳永逸地解决了。\n包装精美的愚蠢可以听起来很智慧。\n\nStupidity well packaged can sound like wisdom.\n\n对基金经理而言，重仓 IBM 这类“体面蓝筹”具有很强的免责效应——亏了也不容易被同行质疑不审慎；养老金、保险公司和银行信托由此蜂拥而上，忽视了任何庞然大物都难以长期支撑 80–90 倍市盈率的数学现实。 基本面优秀的企业依然可能因过度定价而在很长一段时间内跑输或亏钱。\n表 3-4　“漂亮五十”中六家公司的市盈率变化\n\n\n\n公司\n1972 年\n1980 年\n\n\n\n\n索尼\n92\n17\n\n\n宝丽来\n90\n16\n\n\n麦当劳\n83\n9\n\n\n国际香精香料\n81\n12\n\n\n迪士尼\n76\n11\n\n\n惠普\n65\n18",
+    "crumbs": [
+      "第一篇 股票及其价值",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>20 世纪后半叶的投机泡沫</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-speculative-bubbles.html#咆哮的80年代",
+    "href": "chapters/03-speculative-bubbles.html#咆哮的80年代",
+    "title": "3  20 世纪后半叶的投机泡沫",
+    "section": "3.3 咆哮的80年代",
+    "text": "3.3 咆哮的80年代\n\n3.3.1 1983年的高科技新股热潮\n1983年上半年的高科技新股热潮，与60年代的“电子股狂热”如出一辙，只是把热门标签换成了生物技术（biotechnology）*和*微电子（microelectronics）。1983年一年内的新股发行总值，甚至超过了此前整个十年的总和。\n这轮狂热里，不少发行项目对基本面或商业可行性的敷衍程度颇具讽刺意味：\n\nAndrobot： 宣称计划量产个人机器人，后来的 IPO 计划未能顺利落地。\nStuff Your Face, Inc.： 仅拥有三家餐厅的新泽西连锁餐饮概念。\nFine Art Acquisitions Ltd.： 主打艺术复制品与版画经销，招股书披露的核心资产之一竟是一组波姬·小丝（Brooke Shields）11岁时的裸照（因母亲反对未售出、归还原作者）；公司后来更名并最终在1993年债务违约。\n\n刺破泡沫的导火索： 拳王阿里背书的 Muhammad Ali Arcades International 计划以每股加两份认股权证打包价 1 美分发行（相当于内部人此前成本的 333 倍）；但当投资者发现连阿里本人都没买自家公司股票后，市场猛然惊醒。随后小盘股和首次公开募股（IPO）市场整体暴跌了约 90%，不少高风险发行计划（包括 Ali Arcades 和 Androbot）最终未能成功上市。\n\n\n3.3.2 ZZZZ Best 案\n巴里·明考（Barry Minkow）15岁在自家车库创办地毯清洁公司 ZZZZ Best，18岁便成为百万富翁，开红色法拉利、上《奥普拉》节目、出书并宣称要把公司打造成“地毯清洁界的通用汽车”。这家清洁公司的市盈率甚至超过 100倍 。\n1987年泡沫骤然破裂——所谓的高速增长全靠虚假合同、伪造信用卡账单以及一场巨大的庞氏骗局支撑：左手从一批投资者手中骗取资金，右手又将资金转付给另一批投资者，如此循环不已。公司还涉嫌替黑手党洗钱，明考本人则侵吞了数百万美元公司资金。\n1989年明考因57项欺诈罪名成立被判25年监禁（并须赔偿2600万美元）；服刑54个月出狱后，他转型为牧师、出书并担任 FBI 反欺诈顾问，但并未真正改过——2011年他又因证券欺诈获刑5年，2014年又承认挪用教会300万美元公款。",
+    "crumbs": [
+      "第一篇 股票及其价值",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>20 世纪后半叶的投机泡沫</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-speculative-bubbles.html#日本股市泡沫",
+    "href": "chapters/03-speculative-bubbles.html#日本股市泡沫",
+    "title": "3  20 世纪后半叶的投机泡沫",
+    "section": "3.4 日本股市泡沫",
+    "text": "3.4 日本股市泡沫\n把日本股票的价格同每股账面价值放在一起看，20 世纪 80 年代末的狂热便一目了然。短短几年间，市场愿意为同样一元账面价值付出的价钱翻了一番，随后又跌回原来的水平。\n\n\n\n图 3-1　日本股市的市净率（1980—2000 年）",
+    "crumbs": [
+      "第一篇 股票及其价值",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>20 世纪后半叶的投机泡沫</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-speculative-bubbles.html#历史教训",
+    "href": "chapters/03-speculative-bubbles.html#历史教训",
+    "title": "3  20 世纪后半叶的投机泡沫",
+    "section": "3.5 历史教训",
+    "text": "3.5 历史教训\n\nThe lessons of market history are clear. Styles and fashions in investors’ evaluations of securities can and often do play a critical role in the pricing of securities. The stock market at times conforms well to the castle-in-the-air theory. For this reason, the game of investing can be extremely dangerous.\n\n还有一个需高度重视的教训是，如今在购买“热门新股”时投资者应多加提防。多数首次公开发行的新股，其表现均不如市场整体。而且，如果你在新股上市交易之后购买，通常都会支付较高的价格，那你就更可能遭受损失。",
     "crumbs": [
       "第一篇 股票及其价值",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>20 世纪后半叶的投机泡沫</span>"
@@ -87,7 +165,62 @@
     "href": "chapters/04-bubbles-in-the-2000s.html",
     "title": "4  21 世纪初以来的资产泡沫",
     "section": "",
-    "text": "本章读书笔记待整理。",
+    "text": "4.1 互联网泡沫\n多数泡沫的发生，要么与某种新技术相关联（如电子热），要么牵涉某种新的商业机会（如有利可图的贸易新机遇的出现导致了南海泡沫的形成）。对于互联网泡沫的形成，这两种原因兼而有之：一方面互联网代表了一种新技术；另一方面互联网提供了新的商业机会，使我们有望变革信息的获取途径以及商品和服务的购买方式。这种技术和商业前景，引发了有史以来规模最大的财富创造，也造成了规模最大的财富毁灭。\n2000年初，对投资者所做的调查显示，人们预期未来股票每年回报率在15％～25％，有的预期甚至还要高。对于广为人知的思科之类的公司，每年带来15％的回报率简直被视为小菜一碟。然而，思科的市盈率已高达三位数，市值已接近6000亿美元。倘若思科每年盈利增长15％，那么10年之后，它的市盈率仍将大大高于市场平均水平。倘若在此后的25年里，思科每年产生15％的回报率，又倘若同期美国经济继续以每年5％的增长率发展，那么思科的市值届时将会超过整个国家的经济规模。\n股市的估值与任何对未来增长的合理预期已经完全脱节了。高科技股泡沫破裂时，即便是蓝筹股思科，也跌去90％以上的市值。事实证明，思科的盈利在之后的20年间的确以很高的速度增长，但是，思科股票2022年初的价格却低于2000年泡沫达到巅峰时的水平。\n表 4-1　互联网泡沫破裂后，龙头股也未能幸免\n这场互联网泡沫的狂热中，我们见识到了许多反常现象：\n作者在这里毫不留情地对种种离奇现象进行了辛辣的讽刺：\n我们本应更有头脑、更明事理。我们本应知道，历史的事实已证明投资于正在给社会带来重大转变的技术，对投资者来说常常并不会产生什么回报。19世纪50年代，时人普遍认为铁路将极大提高交通和商业效率。事实也的确如此，但这不能合理证明铁路股理应具有超高价格。铁路股的价格在1857年8月崩盘前，涨到了骇人的投机高度。\n一个世纪之后，航空公司和电视机制造商给美国带来重大变化，但多数早期投资者都血本无归。投资的关键不在于某个行业会给社会带来多大影响，甚至也不在于该行业本身会有多大增长，而在于该行业是否能够创造利润并持续赢利。\n历史告诉我们，所有过度繁荣的市场终将屈服于引力定律。据我个人经验，在市场上一贯输钱的人，正是那些未能抵制郁金香球茎热一类事件而被冲昏头脑的人。其实，要在股市赚钱并不难。我们在后面的内容中会看到，投资者只要购买并持有涵盖范围广泛的股票组合，即指数基金，就能获得相当丰厚的长期回报。真正难以避免的，是受到迷人的诱惑时将自己的资金投向短期快速致富的投机盛宴之中。能够避免这种可怕的错误，很可能是我们保有资本并使资本得以增值的最重要的因素。这一教训如此显而易见，却又如此易被忽视。",
+    "crumbs": [
+      "第一篇 股票及其价值",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>21 世纪初以来的资产泡沫</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-bubbles-in-the-2000s.html#互联网泡沫",
+    "href": "chapters/04-bubbles-in-the-2000s.html#互联网泡沫",
+    "title": "4  21 世纪初以来的资产泡沫",
+    "section": "",
+    "text": "图 4-1　纳斯达克指数（1999 年 7 月至 2002 年 7 月）\n\n\n\n\n\n\n\n\n公司\n2000 年高价（美元）\n2001—2002 年低价（美元）\n跌幅\n\n\n\n\nAmazon.com\n75.25\n5.51\n92.7%\n\n\nCisco Systems\n82.00\n11.04\n86.5%\n\n\nCorning\n113.33\n2.80\n97.5%\n\n\nJDS Uniphase\n297.34\n2.24\n99.2%\n\n\nLucent Technologies\n74.93\n1.36\n98.2%\n\n\nNortel Networks\n143.62\n0.76\n99.5%\n\n\nPriceline.com\n165.00\n1.80\n98.9%\n\n\nYahoo.com\n238.00\n8.02\n96.6%\n\n\n\n\n\n证券分析师大放厥词：他们的收入并非建立在分析质量之上，而是建立在能否为公司引来利润丰厚的投资银行业务之上。他们会含蓄地向投行业务客户许诺，持续进行的有利研究将为IPO新股上市后的市场表现提供持续的支持。\n新股发行狂热：对于若在5年之前连尽职调查门槛也跨不过的公司，投资者居然会乐意往里扔钱。\n创建新的估值标准\n媒体推波助澜：investment pornography—soft core rather than hard core, but pornography all the same.\n欺诈行为：安然公司破产\n\n\n\nany idiot can sell a one-dollar bill for eighty cents.\n\n\nThese were not business models. They were models for business failure.\n\n\n\n\n图 4-2　《杜恩斯伯里》漫画里的互联网创业热（Garry Trudeau，1998 年）",
+    "crumbs": [
+      "第一篇 股票及其价值",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>21 世纪初以来的资产泡沫</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-bubbles-in-the-2000s.html#房地产市场泡沫",
+    "href": "chapters/04-bubbles-in-the-2000s.html#房地产市场泡沫",
+    "title": "4  21 世纪初以来的资产泡沫",
+    "section": "4.2 房地产市场泡沫",
+    "text": "4.2 房地产市场泡沫\n旧有的金融系统可以称为“发放并持有贷款”(originate and hold)的体系，在这种体系中，银行发放抵押贷款（以及工商贷款和消费贷款），然后将贷款作为银行资产持有至贷款被偿还。在这样的金融环境中，银行对于发放贷款会非常小心。毕竟，如果一笔抵押贷款出现违约，就会有人来追查当初发放贷款的人，质疑他最初对借款人的信用品质所做的判断。在这种环境中，为了核实借款人的信誉，不仅要求首付款达到相当大的数额，还要求出具证明文件。\n21世纪第一个十年早期，这种体系发生了根本性变化，可以说变成了“发放并分销贷款”(originate and distribute)的银行业模式。银行仍然会发放抵押贷款（大型专业抵押贷款公司也发放此类贷款），但发放贷款的机构只将贷款持有几天，便很快卖给投资银行。投资银行收集这些已打包的抵押贷款，向投资者发行抵押贷款支持证券。\n政府实行积极的房市政策，银行业的信贷惯例发生变化，在这两个因素的共同作用之下，人们对房屋的需求便出现巨大增长。由于贷款极易获得，房屋价格便如火上浇油，开始迅速上涨。最初的房价上涨促使更多的人购买房屋。房价看上去在持续不断地上涨，因此购买房产看上去也就毫无风险可言。而且，有些购房者做出购买的决定，其目的并非得到居住之所，而是为了以更高的价格快速出手，卖给（倒给）将来的某个购买者。\n从19世纪晚期到20世纪晚期的100年中，经通胀调整后的房价比较稳定，也有上涨，但涨幅与一般物价的涨幅大致相当。在20世纪30年代大萧条期间，房价确有下降，但在20世纪结束时，又回升至最初开始下跌时的水平。21世纪初，20个城市的房价综合指数翻了一番。\n\n\n\n图 4-3　扣除通胀后的美国房价指数（1890 年为 100）\n\n\n把时间缩短到泡沫破裂前后，再看美国 20 个城市的综合房价指数，跌势就更清楚了。\n\n\n\n图 4-4　凯斯–希勒美国 20 城房价指数（2000 年 1 月为 100）\n\n\n对历史上发生过的一些重大泡沫进行一番审视之后，我们已清楚地看到，随着泡沫的破裂，实体经济活动无一例外地遭到了严重破坏。资产价格泡沫的破裂所造成的附带影响并不只局限于投机者。如果泡沫与信贷繁荣相关，与消费者和金融机构普遍使用杠杆相关，那么泡沫的危害性尤为巨大。\n本章回顾了互联网泡沫和住房市场泡沫，我们从中似乎看到实际情形与股市和房市理性且有效的观点不一致。然而，应从本章汲取的教训并非在于市场有时可能会不理性，因而应摒弃金融资产定价的坚实基础理论。相反，结论已很清楚：在每次泡沫发生的过程中，市场的确做到了自我修正。市场最终会矫正一切非理性行为，尽管会以它自己的方式，缓慢而势所必然地加以矫正。异常情形可能会突然冒出来，市场可能会变得非理性地乐观，没有戒心的投资者会被吸引进来。但是最终市场总会认清真实价值所在，这才是投资者必须予以重视的主要教训。\n市场即便会犯错，也可以做到高度有效。有些错误非常离奇，简直让人匪夷所思，譬如，21世纪初的网络股价格看上去不但透支了未来，而且透支了来世。预测会无一例外地不正确。投资风险从来就无法清晰地感知，所以未来盈利应以什么样的贴现率进行折现，也永远是无法确定的。因此，市场价格必然总是错误的。在任何一个具体时点，任何人（包括专业投资者）都不能完全看清楚市场价格是过高还是过低。在华尔街，即便是最优秀、最聪明的人，也不能始终如一地将正确的估值与错误的估值区分开来。没有任何证据证明，谁能通过持之以恒地下对赌注以战胜市场的集体智慧获得超额收益。市场并非总是正确，甚或通常都不正确。但是，没有任何个人或机构能始终如一地比市场整体知道得更多。",
+    "crumbs": [
+      "第一篇 股票及其价值",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>21 世纪初以来的资产泡沫</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-bubbles-in-the-2000s.html#加密货币泡沫",
+    "href": "chapters/04-bubbles-in-the-2000s.html#加密货币泡沫",
+    "title": "4  21 世纪初以来的资产泡沫",
+    "section": "4.3 加密货币泡沫",
+    "text": "4.3 加密货币泡沫\n\n4.3.1 比特币与区块链\n比特币的增长看上去很像金字塔式的庞氏骗局，可能最终将成为有史以来最大的金融泡沫之一。比特币价格发生过剧烈震荡，由每枚几美分涨到2017年底的近2万美元。一年之后，比特币卖价不到4000美元。2021年4月，比特币交易价远远超过6万美元。两个月之后，它的售价低于3万美元。数月之内，比特币价格波动50％。\n\n\n4.3.2 比特币是货币吗？\n货币在经济中履行三种功能：\n\n交换媒介\n价值尺度\n贮藏手段\n\n对于一种要被视为货币的资产需要满足的传统要求，比特币满足得如何呢？在某种程度上，比特币看上去满足第一项要求。比特币在世界范围内为人所接受并用于很多类型的交易。虽然比特币的认证过程非常烦琐，但比特币可能有潜力降低某些国际商业交易的交易成本。而且，比特币可给予持有者更多保障，使其相信比特币在产权脆弱的国家会更难以被某个权威部门没收充公。\n比特币的价值具有极高的波动性，正是这一点使得比特币无法满足第二条和第三条关于货币的常见定义。一种资产，若每天增加或丧失很大百分比的初始价值，将既不能充当有用的计价单位，也不能充当可靠的价值贮藏手段。就加密货币而言，并不存在任何天然的价值之锚。对于力图避免比特币市场高波动性的人而言，进一步的交易（将比特币换成价值更为稳定的资产或法定货币）是需要的。至少就美元和世界上其他主要货币来说，还有中央银行在发挥作用，其管理目标包括维持本币价值的稳定。\n技术的确具有减少交易成本、提升交易速度的潜力。数字货币因既没有金融机构也没有政府机构介入其中，可便于卖家和买家之间达成安全交易。但是，一种潜在的现象是“真实的”，并不意味着此种现象不容易受到“泡沫”定价的影响。20世纪90年代后期，互联网的前景是真实的，但这并未阻止像思科那样的公司（它生产的交换机和路由器成了“互联网支柱”）在泡沫破裂之时，丧失了90％的市值。已有指标显示，比特币以及其他数字货币的价格上涨应视为一场经典泡沫。\n大量风险的存在提示我们，对于评估比特币的未来应极为谨慎。比特币挖矿操作会消耗相当多的计算机处理能力，是能源密集型业务。对操作处于交易网络中心的分布式公开账本的计算机，可强行予以限制。单单创造一枚数字代币，其所需电力就相当于一般美国家庭两年的耗电量。组成比特币网络的所有计算机，其每年消耗的电力能源与一些中等规模国家不相上下。\n比特币持有者常常振振有词地强调，代币市场总规模的上限为2100万枚代币。但是，这种说辞有缺陷。相互竞争的加密货币大量涌现，其数量并没有上限。支持以太坊(Ethereum)及以太币的人，恐怕会争辩说以太币优于比特币。以太坊协议的设计，旨在提供更多的灵活性和更强的功能。瑞波平台(Ripple)及瑞波币(XRP)的创设目的在于减少成本、增加交易次数，改善国际交易。市场上所有加密货币的总规模是没有限制的。\n荷兰郁金香球茎泡沫破裂之时，正是“投资者”和投机者最终决定让利润落袋为安之际。持有大量比特币者被称为“鲸鱼”，他们出售哪怕很少一部分所持比特币，便能让比特币价格一落千丈。\n使用比特币以便进行非法交易，会给比特币带来特别的危险。当勒索软件的所作所为，以及其他非法活动，包括逃税，因加密货币而得以实现时，我们预期政府不会坐视不管。政府也不会愿意放弃对本国法定货币的控制。从西方到东方，赌政府不会努力扼杀比特币的挖矿和交易活动，恐怕不是明智之举。相较于私营企业从事复杂且涉及广泛的数字货币活动，政府自身将更有可能安排未来被广泛接受的数字货币。",
+    "crumbs": [
+      "第一篇 股票及其价值",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>21 世纪初以来的资产泡沫</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-bubbles-in-the-2000s.html#其他数字泡沫",
+    "href": "chapters/04-bubbles-in-the-2000s.html#其他数字泡沫",
+    "title": "4  21 世纪初以来的资产泡沫",
+    "section": "4.4 其他数字泡沫",
+    "text": "4.4 其他数字泡沫\n\n4.4.1 特殊目的收购公司(SPAC)\nSPAC（Special Purpose Acquisition Company，特殊目的收购公司），俗称“空白支票公司”（Blank Check Company），是一种专门为了收购其他私人公司并让其间接上市而设立的空壳公司。传统的上市（IPO）是“先有业务，再找钱上市”；而 SPAC 是“先找钱上市，再去找业务”。\n\n4.4.1.1 SPAC 的运作流程\n整个生命周期通常在 18 到 24 个月内完成：\n\n设立与募资（IPO） 发起人（Sponsor，通常是知名的投资人、基金经理或行业大佬）出资成立一家没有任何实际业务、只有现金的空壳公司，然后通过公开募股（IPO）向公众筹集资金。筹到的钱会全部存入一个信托账户，在找到收购目标前不能随意动用。\n寻找目标（De-SPAC 前期） SPAC 管理团队开始在市场上寻找有潜力的未上市企业（目标公司）。\n合并上市（De-SPAC，去 SPAC 化） 找到目标并谈好价格后，SPAC 股东进行投票表决。如果通过，SPAC 就与目标公司合并。合并后，目标公司“借壳”成功上市，股票代码变更为新公司的代码。\n未成功则清算 如果在规定期限（如 24 个月）内没有找到合适的收购对象，SPAC 就会解散，将信托账户里的钱（加上利息）原路退还给公众投资者。\n\n\n\n4.4.1.2 与传统 IPO 相比的优势\n\n速度更快：传统 IPO 流程繁琐，通常需要 6～12 个月；SPAC 合并上市最快只需 3～6 个月。\n定价更确定：传统 IPO 的发行价要等到上市前夕根据市场情绪确定，变数很大；而 SPAC 的估值是与发起人提前谈好的，确定性更高。\n监管相对宽松：在传统 IPO 中，企业不能随便预测未来的业绩（怕误导散户）；但在 SPAC 合并中，企业可以向投资者展示未来的财务预测（PPT 绘蓝图）。这对很多还没盈利、全靠讲故事的科技初创公司或新能源车企非常有吸引力。\n\n\n\n4.4.1.3 投资风险\nSPAC 在 2020-2021 年爆火后，绝大多数普通投资者都损失惨重，核心原因在于利益机制的不对称：\n\n发起人的“稳赚不赔”条款（Promote / 发起人股份） SPAC 的发起人通常只需要象征性地掏一点钱（比如 2.5 万美元），就能获得公司 20% 的股份。\n\n对发起人来说：只要能完成合并就行，哪怕合并后公司股价暴跌，他们依然赚得盆满钵满（因为成本几乎为零）。\n这导致发起人为了不错过期限，常常在最后关头“饥不择食”，高价收购质量很差的公司。\n\n“避开严格审查”的隐患 因为流程快、能吹嘘未来业绩，很多原本无法通过传统 IPO 严格审核、基本面薄弱甚至带有欺诈性质的公司，借着 SPAC 的东风混进了股市，最终泡沫破裂、股价跌去 80%～90%。\n\nSPAC 本身是一个中性的金融工具，它确实为一些好公司提供了更高效的上市通道。但在疯狂的牛市氛围中，由于其“发起人稳赚、散户买单”的底层设计，它很容易沦为投机和割韭菜的工具。对于普通投资者而言，投资 SPAC 需要极度警惕其估值水分和发起人的历史信誉。\n\n\n\n4.4.2 狗狗币(Dogecoin)\n起源：最初只是两个朋友为了嘲讽比特币和加密货币狂热而创造的玩笑，名字源自柴犬网络表情包。\n暴涨暴跌：经 Reddit 社区热捧后迅速走红，价格从 2021 年初的 0.5 美分飙升至 5 月的 75 美分，随后在马斯克在节目中调侃后暴跌。尽管如此，狂热的支持者依然以“YOLO（你只活一次）”和“冲向月球”等口号继续抱团。\n\n\n4.4.3 非同质化代币(NFT)\n21世纪20年代，一系列迷你泡沫不断涌现。其中有着重要影响的迷你泡沫是一时成为风尚的非同质化代币。NFT（Non-Fungible Token，非同质化代币）是一种独特的虚拟所有权凭证，保存于区块链之中，可以在市场上进行买卖。\n如果说比特币、狗狗币这类加密货币是“同质化”的（你手里的一枚比特币和我手里的一枚完全一样，可以等价互换，就像两张 100 元钞票），那么 NFT 就是“非同质化”的（每一个 NFT 都有独一无二的编码，不可互换，就像一幅真迹画作或一张实名演唱会门票）。\n很多人对 NFT 的最大困惑正如作者所吐槽的：“图片本身在网上可以免费下载，买它到底买了什么？”\n\n买的是“所有权证书”，而不是“文件本身” NFT 本身通常并不直接把高清大图或视频存进区块链（因为太占空间、成本太高），它本质上是一段写在区块链上的防伪代码/数字收据，指向某张图片或某段视频的链接。你花钱买到的，是“这件数字作品的官方正版归属权记录在你的区块链钱包名下”这件事。\n不等于“版权” 买下某个 NFT 艺术品，通常只是获得它的展示权和转售权，创作者往往依然保留着版权。\n人为制造的“数字稀缺性” 互联网世界最大的特点是复制成本为零，而 NFT 试图用区块链技术给数字文件贴上“限量版/唯一真迹”的标签，从而让它们能够像实体艺术品、球星卡一样被炒作和交易。\n\n\n4.4.3.1 几个标志性事件\n作者在段落里列举的例子，恰好完整勾勒出了 2021—2022 年 NFT 狂热期从“艺术突破”滑向“荒诞闹剧”的过程：\n\nBeeple 的 6900 万美元画作（泡沫的巅峰时刻） 2021 年 3 月，数字艺术家 Beeple（本名 Mike Winkelman）将他连续 13 年、每天创作一幅画组成的拼贴画《每一天：最初的 5000 天》（Everydays: The First 5000 Days）作为 NFT 在老牌拍卖行佳士得（Christie’s）拍出了 6934 万美元的天价。这让 NFT 一夜之间成为全球主流媒体的焦点，但也引发了巨大的争议——因为这幅画的 JPEG 文件在网上随处都可以免费下载。\n推特 CEO 的“首条推文”（从 290 万美元跌到几乎归零） 2021 年 3 月，推特（Twitter）创始人兼 CEO 杰克·多西（Jack Dorsey）把自己 2006 年发出的第一条推文（内容是：“just setting up my twttr”）做成了 NFT，卖出了约 290 万美元（文中四舍五入记为 300 万美元）。\n\n后续结局非常讽刺：一年后（2022 年），买家试图把这条推文 NFT 以 4800 万美元的价格转手，结果在拍卖平台上收到的最高出价还不到 1 万美元，跌幅超过 99%。\n\n万物皆可 NFT 的跟风狂热（谜链猫、数字球鞋与卫生纸）\n\nCryptoKitties（谜链猫）：早在 2017 年就诞生的区块链养猫游戏，每只虚拟小猫都是一个独特的 NFT，曾一度因为交易过于火爆而导致以太坊网络严重拥堵。\nCharmin 卫生纸 NFT：连日用品巨头宝洁旗下的卫生纸品牌 Charmin 都来凑热闹，推出了所谓“世界上第一款非同质化卫生纸”数字艺术品来博眼球。\n\n斯蒂芬妮·马托的“罐装屁”NFT（荒诞的极致） 美国真人秀女星斯蒂芬妮·马托（Stephanie Matto）原本靠把自己的屁装进玻璃罐里卖给粉丝赚钱，为了“量产”甚至每天喝好几碗黑豆汤，结果因为胸口剧痛进了医院，医生警告她不能再这么折腾身体了。于是她在 2022 年 1 月顺势转型，推出了以“罐装屁”为主题的数字艺术 NFT。作者专门把这个例子放在最后，就是为了说明当时的 NFT 市场已经彻底脱离了艺术和实用价值，沦为纯靠猎奇和流量收割的荒诞产物。\n\n人们收藏各式各样的东西，不少藏品价格随着时间的推移逐渐上涨。但是，多数藏品会丧失价值。就我本人而言，我宁愿拥有一幅毕加索的画作。NFT 没有股息、没有利息、也没有实际使用功能。你买它的唯一理由，往往只是寄希望于未来有另一个人愿意出更高的价钱从你手里买走（即经济学上的博傻理论 / Greater Fool Theory）。一旦市场情绪退潮、没有新买家接盘，价格就会迅速归零。",
+    "crumbs": [
+      "第一篇 股票及其价值",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>21 世纪初以来的资产泡沫</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-bubbles-in-the-2000s.html#教训",
+    "href": "chapters/04-bubbles-in-the-2000s.html#教训",
+    "title": "4  21 世纪初以来的资产泡沫",
+    "section": "4.5 教训",
+    "text": "4.5 教训\n显而易见的历史教训告诉我们，所有过度繁荣的市场终将回归基本价值。据我个人经验，在市场上一贯输钱的人，正是那些未能抵制郁金香球茎热一类事件而被冲昏头脑的人。其实，要在股市赚钱并不难。我们在后面的内容中会看到，投资者只要购买并持有涵盖范围广泛的股票组合，就能获得相当丰厚的长期回报。真正难以避免的，是受到迷人的诱惑时将自己的资金投向短期快速致富的投机盛宴之中。\n我不反对人们下注赌博，我自己就爱赌。但是，如果你要赌，就用输得起的小额资金去赌。不要将赌博和投资混为一谈，千万不可将用于退休生活的储蓄投入一些看来有望改变世界的流行技术之中。投资于变革性技术，尤其是正狂热流行的变革性技术，对于投资者而言，通常都被证明不会带来回报。\n历史的教训不可磨灭。投机性泡沫会持续存在。但投机性泡沫终将引领多数参与者至财务毁灭之境。即便是真正的技术革命，亦不保证给投资者带来利益。能够避免骇人的错误，很可能是我们保有资本且使资本得以增值的最重要的因素。这一教训如此显而易见，却又如此易受忽视。",
     "crumbs": [
       "第一篇 股票及其价值",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>21 世纪初以来的资产泡沫</span>"
@@ -98,7 +231,40 @@
     "href": "chapters/05-technical-and-fundamental-analysis.html",
     "title": "5  技术分析与基本面分析",
     "section": "",
-    "text": "本章读书笔记待整理。",
+    "text": "5.1 技术分析与基本面分析对比\n本书第二部分集中阐述专业的投资组合经理会使用怎样的投资分析方法，还将阐述学术界如何分析这些经理所获得的投资成果，以及如何得出结论认为这些专业人士的价值并没有你支付给他们的报酬那样高。\n第二部分接下来还将介绍有效市场假说(EMH)及其实际意义。用一句话概括，其实际意义就是：如果股票投资者只是购买并持有一只指数基金，而这只基金拥有的投资组合包括股票市场上所有的股票，那么股票投资者的投资业绩便能做到最好，除此之外，无法做到更好。\n专业投资者预测股票价格的方法与本书第一部分所阐述的两种股票定价理论相关。技术分析是预测股票买卖时机所使用的方法，信奉股票定价空中楼阁理论的人会使用这种方法。基本面分析则是应用坚实基础理论的信条来挑选个股。\n就本质而言，技术分析就是绘制并解读股票图表。因此，将这种分析法付诸实践的人便被称为图表分析师(chartists)或技术分析师(technicians)。这群人虽为数不多，但异常执着。他们既研究股票价格过去的运行轨迹，也研究成交量，目的是预测股价的未来变动方向。很多图表分析师认为，股票市场只有10％可以从逻辑的角度思考，剩下的90％应从心理方面去分析。\n基本面分析师(fundamentalists)则走一条相反的道路，认为股票市场90％可以从逻辑的角度进行解释，只有10％可以从心理层面加以分析。如果这一价值高于股票的市场价格，那么就建议投资者买入这只股票。基本面分析师认为市场终会准确反映股票的真正价值。大约有90％的华尔街证券分析师认为自己是基本面分析师。很多华尔街分析师会认为做个图表分析师有失尊严，也缺乏专业水准。",
+    "crumbs": [
+      "第二篇 专业投资者如何分析市场",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>技术分析与基本面分析</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-technical-and-fundamental-analysis.html#技术分析的原理及局限",
+    "href": "chapters/05-technical-and-fundamental-analysis.html#技术分析的原理及局限",
+    "title": "5  技术分析与基本面分析",
+    "section": "5.2 技术分析的原理及局限",
+    "text": "5.2 技术分析的原理及局限\n技术分析的第一原则是：与一家公司盈利、股利和未来业绩有关的所有信息，均已自动反映在公司股票的以往价格之中。显示股票以往价格和成交量的图表，已包括证券分析师可能希望知道的所有或好或坏的基本面信息。第二原则是：股价倾向于沿着趋势运动，也就是说，价格正在上涨的股票往往会继续上涨，而横盘整理的股票往往继续盘整。\n从图 5-1中我们可以看出，要绘制一张图实在是再容易不过了。你画一条垂线，垂线的底端代表当天股票的最低价，顶端代表最高价。再画一条与垂线相交的短横线，表示当天的收盘价。每个交易日都可以重复这样的绘制过程。这种绘图过程既适用于个股，也适用于某个股票指数。\n\n\n\n图 5-1　上升通道中的最高价、最低价和收盘价\n\n\n\n5.2.1 常见形态与信号\n股票价格沿着趋势运行，而趋势倾向于延续下去，直到发生什么事改变了股票的供求平衡，趋势方告结束。\n在图表分析师看来，股价走出一高两低的三个峰，便形成了“头肩顶”。连接两个谷底的线叫作“颈线”。股价一旦跌破颈线，他们就把它看作卖出信号。\n\n\n\n图 5-2　头肩顶形态与跌破颈线的卖出信号\n\n\n可要是你真在跌破颈线时卖出，接下来也可能碰上图 5-3 这样的行情。\n\n\n\n图 5-3　空头陷阱，股价短暂跌破颈线后迅速回升\n\n\n我们从技术分析的实际操作中自然可以看出，图表分析师是短线交易者，而非长线投资者。征兆显示有利，图表分析师就买进股票；凶兆出现，图表分析师便卖出股票。他对待股票的轻率态度，就好像某些人和异性打情骂俏，因而他所取得的成绩也只是成功的进进出出的交易，并不给人以幸福和满足的长相厮守。\n\n\n5.2.2 图表法的理论依据\n\n从众心理导致自我预言的实现。\n关于一家公司的基本面信息，可能存在着不平等的获取途径。当某个利好消息出现时，比如勘探到一座储量丰富的矿山，应该说内部人会最先了解这一信息，他们采取行动买入股票，会造成股价上涨。此后，内部人把这一利好消息告诉自己的亲戚朋友，亲戚朋友便又买入股票。然后，专业人士弄清楚这一消息，大型机构便重仓买进股票，纳入自己的投资组合。最后，像你我这样可怜的懒虫也会得到信息进而买入股票，从而推动股价继续攀高。当消息利好时，这一过程应该会导致股价逐渐上涨；当消息利空时，这一过程应该会导致股价逐渐下跌。\n对于新信息，投资者最初常常反应不足。有一些证据表明，当公布的盈利超过（或少于）华尔街所做的预测时（也就是出现正面或负面的“意外盈利”时），股票价格会做出积极（或消极）反应，但是，最初的调整是不完全的。因此，股票市场对于有关盈利的信息，常常只会逐渐地做出调整，从而导致当前股价势头会保持一段时间。\n\n结果，当初的成交价50美元便成了一个“阻力区”(resistance area)。每当股价触及阻力区而掉头向下，阻力位就变得更加难以逾越，因为更多的投资者会以为股票不可能涨得更高了。\n根据图表理论，能连续抵制股价下调的支撑区(support area)会变得越来越结实。所以，如果某只股票的价格下跌到某一支撑区，然后又开始上涨，短线交易者会急忙买入，以为这只股票正在发出多头信号。当某只股票的价格终于突破阻力区的时候，另一个多头信号也就出现了。用图表分析师的行话来说，先前的阻力区现在变成了支撑区，股价获得进一步上涨的空间，应该不会有任何麻烦了。\n\n\n5.2.3 图表法为何可能失效\n有很多合乎逻辑的理由可以驳斥图表分析法。\n首先，图表分析师只是在股价趋势已确立之后才买进股票，在既有股价趋势已被打破之后才卖出股票。市场的剧烈反转可能会突然发生，因此，图表分析师经常会错失良机。某一上升趋势的信号发出之时，上升趋势可能已经形成了。\n其次，图表分析师的这些分析方法最终必定弄巧成拙，得到的结果必定会适得其反。无论什么技术，随着使用的人越来越多，其价值必定越来越小。倘若每个人都在看到信号之后同时采取行动，任何买入或卖出的信号都将毫无价值。\n最后，交易者往往会预测技术信号何时出现，并提前做出应对。他们预测得越早，就越不能确信信号会出现，越不能确定能够赚到钱。",
+    "crumbs": [
+      "第二篇 专业投资者如何分析市场",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>技术分析与基本面分析</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-technical-and-fundamental-analysis.html#基本面分析技法",
+    "href": "chapters/05-technical-and-fundamental-analysis.html#基本面分析技法",
+    "title": "5  技术分析与基本面分析",
+    "section": "5.3 基本面分析技法",
+    "text": "5.3 基本面分析技法\n技术分析师只对过去的股价感兴趣，而基本面分析师关注的主要是某只股票究竟价值几何。相较而言，基本面分析师力图不受群体的乐观情绪和悲观情绪的不良影响，并且认为某只股票的当前市价与其价值不能等而视之，应严格区分开来。但从根本上说，证券分析师必须是没有神灵启示的预言家。没有神灵的启示，分析师要发表自己的观点，就只好求助于研究公司的历史记录，评判公司的利润表、资产负债表和投资计划，另外，还得实地走访公司的管理团队，并对它做出评价。然后，分析师必须梳理所获得的事实，将重要的和不重要的区分开来。\n因为一家公司的总体前景深受所处行业经济状况的影响，所以分析师的研究起点应该是该公司所处行业的前景。的确，证券分析师通常专门研究某些特定的行业。基本面分析师希望，通过对行业状况进行全面细致的研究，可以形成关于某些影响因素的有价值的见解，且这些影响因素目前尚未在股价中得到反映。\n\n5.3.1 预期增长率\n阿尔伯特·爱因斯坦曾将复利描述成“有史以来最伟大的数学发现”。有一个有用的法则，叫“72法则”，可以使你便捷地知道要让钱翻一番需要多长时间。用 72 除以年利率的百分数值，便可以得到让你的钱翻一倍的年数。例如，假使利率是15％，你可以在5年差一点的时间里，使自己的钱增长一倍（72÷15=4.8年）。不同的股利增长率对未来股利规模的意义，可以从表 5-1中看出来。\n表 5-1　不同增长率下的每股股利（美元）\n\n\n\n年增长率\n当前\n5 年后\n10 年后\n25 年后\n\n\n\n\n5%\n1.00\n1.28\n1.63\n3.39\n\n\n15%\n1.00\n2.01\n4.05\n32.92\n\n\n25%\n1.00\n3.05\n9.31\n264.70\n\n\n\n与多数生物一样，公司都有生命周期。纵然正常的生命周期不会困扰一家公司，但有个事实总是存在的，即公司要保持同样的增长率会越来越困难。一家目前盈利为100万美元的公司，只需使盈利增长10万美元，便可达成10％的增长率，而一家盈利基数为1亿美元的公司，需要增加1000万美元的盈利，才能实现与前一家公司相同的增长率。\n\nRule 1: A rational investor should be willing to pay a higher price for a share the larger the growth rate of dividends and earnings.\n\n\nCorollary to Rule 1: A rational investor should be willing to pay a higher price for a share the longer an extraordinary growth rate is expected to last.\n\n正是市盈率而非股价道出了市场如何对股票进行估值。\n\n\n\n图 5-4　预期长期增长率（白柱，%）与市盈率（黑柱，倍）\n\n\n除了说明市场如何对增长率不同的股票进行估值之外，图 5-4也可用作实际投资中的操作指南。假设你正考虑买入一只预期增长率为11％的股票，并假设你知道如辉瑞之类增长率为11％的股票平均而言市盈率为17倍。如果你正考虑买入的股票市盈率是25倍，你可能会打消买入的念头，转而买入根据目前市场标准定价更加合理的股票。\n\n\n5.3.2 预期股利支付率(The expected dividend payout)\n与股利增长率相比，将你收到的股利金额作为决定股价的一个重要因素，你一看就能明白。在其他条件相同的情况下，股利发放的金额越高，股票便越有价值。这里的问题在于“在其他条件相同的情况下”这一措辞。倘若增长前景不甚乐观，那么将很高比例的盈利作为股利支付给股东的股票，就可能是糟糕的投资对象。与此相反，很多处于强劲增长阶段的公司，常常不支付任何股利。有些公司往往会回购公司股票，而不增加股利。\n\nRule 2: A rational investor should pay a higher price for a share, other things equal, the larger the proportion of a company’s earnings paid out in cash dividends or used to buy back stock.\n\n\n\n5.3.3 风险程度\n有一个著名的理论认为，若一家公司的股价（或者说包括股利的年度总收益）相对于股市整体的波动性越大，那么这家公司股票的风险也就越大。\n\nRule 3: A rational (and risk-averse) investor should pay a higher price for a share, other things equal, the less risky the company’s stock.\n\n\n\n5.3.4 市场利率水平\n股票市场并非一个独立存在的世界。除了股市，投资者还应考虑通过别的途径能获得多少回报。市场利率若足够高，便可以提供一个稳定获利的备选投资渠道。\n\nRule 4: A rational investor should pay a higher price for a share, other things equal, the lower the interest rates.\n\n\n\n5.3.5 基本面分析的三项重要警示\n股票的四条估值规则表明：公司的增长率越高，增长持续期越长，其股票的坚实基础价值（及市盈率）便越高；公司的股利发放得越多，其股票的坚实基础价值（及市盈率）便越高；公司股票的风险越低，其坚实基础价值（及市盈率）便越高；一般利率水平越低，公司股票的坚实基础价值（及市盈率）便越高。\n原则上，这样的规则都非常有用，因为它们说明股价的高低有其合理的基础，同时也为投资者提供了某种价值判断标准。不过，在考虑使用这些规则之前，我们必须将以下三条警示牢记在心。\n\n对将来的预期目前无法加以证明(Caveat 1: Expectations about the future cannot be proven in the present.)\n运用不确定的信息进行估值不可能得到精确值。(Caveat 2: Precise figures cannot be calculated from undetermined data.)\n一只股票的现值完全可以随计算者的意愿而改变，以计算者的意志为转移。倘若11年也不能达到期望的效果，那么12年或13年很可能就够了。任何特定的“价值”，总可以通过增长率和增长期限的某个组合计算得到。从这个意义上来说，要算出一只股票的内在价值，根本就不可能办到。我相信，即使从原则上来看，也根本无法确定股票的价值。谁也不知道，对于一只股票，市盈率该达到多少倍才是适当的。\n市场此一时看重增长，并不意味着彼一时必然也看重增长。(Caveat 3: What’s growth for the goose is not always growth for the gander.)\n对于特定的基本面因素，市场究竟会赋予多高价值，也是使用基本面分析法遇到的难题所在。毫无疑问，市场会看重增长，较高的增长率会催生较高的市盈率。但关键问题是：对于较高的增长率，究竟应该多支付多高的价格？\n从实际操作的角度看，市场估值有时会发生迅速变化的事实表明，将任何一年的估值关系当作市场常态的指标来使用都是极其危险的。不过，通过比较增长型股票当前和历史上的估值情况，投资者应至少可以避免类似郁金香球茎热所带来的沉重打击。\n\n\n\n5.3.6 基本面分析为何可能失效\n尽管基本面分析看起来非常合理，有着科学的外衣，但这种分析方法有三个潜在缺陷：第一，分析师获得的信息和所做的分析可能不正确；第二，分析师对“内在价值”的估计值可能不正确；第三，股票价格可能不会向内在价值的估计值收敛。\n分析师对于每一家上市公司，不但研究上市公司本身，也咨询有关行业专家，在此过程中会搜集到大量基本面信息。有些评论家指出，总体看来，这些信息都毫无价值。投资者靠有效信息（假定这些信息尚未被市场认知）挣到的钱，会因利用了错误信息而化为乌有。再者，分析师在收集信息的过程中还耗费了相当多的时间和精力，投资者也由于依据这些信息进行交易而支付了交易费用。分析师可能也没有能力将正确的信息转化为对未来盈利的准确估计。对有效信息的错误分析，可能会使对盈利和股利增长率的估计值远远偏离实际值。\n即使分析师当初估计对了增长率，他的客户也可能要赔钱，因为市场对增长型股票的价值重新做出了自己的估计。市场或许会采取让所有股票市盈率下调的方式来矫正自身的“错误”，而不是抬高生物降解瓶公司的股价。\n股票估值发生这样的变化并没有什么了不得—这是市场情绪惯常的波动，我们以往就曾经历过。不仅股票整体的平均市盈率可能会迅速变动，赋予“增长性”的溢价也可能会迅速变化。因此，很清楚，我们不应想当然地以为基本面分析必然会成功。",
+    "crumbs": [
+      "第二篇 专业投资者如何分析市场",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>技术分析与基本面分析</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-technical-and-fundamental-analysis.html#综合使用基本面分析和技术分析",
+    "href": "chapters/05-technical-and-fundamental-analysis.html#综合使用基本面分析和技术分析",
+    "title": "5  技术分析与基本面分析",
+    "section": "5.4 综合使用基本面分析和技术分析",
+    "text": "5.4 综合使用基本面分析和技术分析\n\n5.4.1 只买入盈利增长预期能连续五年以上超过平均水平的公司\n上市公司超乎寻常的长期盈利增长率，是促成多数股票投资获得成功的唯一最重要的因素。虽然选中盈利增长的股票可能非常不易，但这是投资获得成功最需做到的事情。\n\n\n5.4.2 千万不能为一只股票付出超过其坚实基础价值的价格\n一般来说，把市场整体的市盈率作为一个衡量标准会有助于你做出判断。增长型股票，其市盈率若与这一标准持平或并未高出很多，那么常常是很值得持有的。\n以相当合理的市盈率水平买入增长型股票，会拥有很大的优势。如果你预测的增长数据最终被证明是正确的，那你就可能获得与规则1有关的双重益处：仅仅因为盈利增长了，股价往往就会上扬，而且，当已实现的增长率得到认同的时候，市盈率也可能上升。\n例如，假设你买入一只股票，每股盈利为1美元，市价为7.5美元。如果盈利增长到每股2美元，如果市盈率也由7.5倍上升到15倍（因为该公司被市场认同，其股票现在可看作增长型股票），那么你让投入的钱不止增值了1倍，而是3倍。这是因为你当初以每股7.5美元买入的股票，现在已每股价值30美元（15倍的市盈率乘以2美元的每股盈利）了。\n现在我们来考虑一下事情的另一面。如果市场已经认识到股票的增长性，并将其市盈率哄抬到远高于一般股票的高度，那么购买这样的“增长型股票”就会有特殊风险。这里的问题在于，很高的市盈率可能已充分反映了预期增长，倘若增长不能兑现，并且盈利实际上还下降了（或者实际增长只是比预期的慢），你肯定会遭遇不测，损失惨重。此时，低市盈率股票盈利增长可能带来的双重好处，就可能变成高市盈率股票盈利下滑带来的双重打击。\n鉴于此，我们可以提出一个投资策略，就是买入尚未被市场认同的、市盈率并未高出市场平均水平的增长型股票。即便股票的增长性没有实现，盈利反而还下降了，如果一开始市盈率较低，那么你受到的打击很可能只是单一的；如果公司后来的盈利情况果真如你所料，那么好处却可能是双重的。这个策略是一条使你的赢面较大的投资佳略。\n彼得·林奇(Peter Lynch)曾是麦哲伦基金非常成功的经理，现在已经退休。他在该基金运营初期的数年中运用了上述投资策略，使这种投资方法的有利之处得到充分展示。对于每只可能要买入的股票，林奇会计算其市盈率与增长率之比，他只将这一比值相对较小的股票纳入自己管理的投资组合。这并非购买低市盈率股票的投资策略，因为在林奇看来，一只增长率为50％、市盈率为25倍的股票（市盈率与增长率之比为1:2），比一只增长率为20％、市盈率为20倍的股票（市盈率与增长率之比为1:1）要好得多。谁像林奇一度做到的那样，能够正确地预测增长率，使用了这一策略，谁就会赢得优异的回报。\n寻觅低市盈率的增长型股票。如果增长性变成现实，常常会带来双重好处—盈利和市盈率均会上升，从而使投资者获得不菲的投资收益。同时，要小心提防市盈率很高的股票，因其未来增长性已被贴现。如果增长性未变成现实，这会带来双重的重大损失—盈利和市盈率均会下降。\n\n\n5.4.3 寻找投资者可在其预期增长故事之上建立空中楼阁的股票\n我已强调过心理因素在股票定价中的重要性。个人投资者和机构投资者并不是计算机，不能计算出合理的市盈率，然后打印出或买或卖的投资决策。投资者都是感性动物，在做股市决策时，会受到贪婪、赌性、希冀和恐惧的驱使。这正是成功投资者需兼备高智力和敏锐的心思的原因。\n在投资者心中产生“良好情感”的股票，即使增长率只属于一般水平，也可能在长时间内保持较高的市盈率；而“福气没那么好”的股票，即使增长率高于平均水平，它的市盈率也可能长期在低位徘徊。不可否认，如果某公司的增长性看来已然确定，那么其股票几乎必定会吸引一批追随者。市场并非不理性，但是，股票就像人类一样，某人的表现可以让甲兴奋不已，却可能提不起乙的兴趣，而且，如果盈利增长的故事总是受不到欢迎，那么市盈率的提高可能幅度就较小，速度也较慢。\n所以，规则3说的是，你要扪心自问，你手里的股票，其故事是否能引起大众的喜爱。能从故事中生发出富有感染力的梦想吗？投资者能在故事之上建立空中楼阁—真正坐落在某个坚实基础之上的空中楼阁吗？\n在接下来的两章里，我将考察技术分析和基本面分析的实际业绩记录。第6章思考这样一个问题：技术分析能奏效吗？第7章看一看基本面分析师的业绩记录。这两章的内容放在一起，应该会有助于我们评价专业投资人士的投资建议，想想应该对之给予多少信任。",
     "crumbs": [
       "第二篇 专业投资者如何分析市场",
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>技术分析与基本面分析</span>"
@@ -109,7 +275,62 @@
     "href": "chapters/06-technical-analysis-and-random-walk.html",
     "title": "6  技术分析与随机漫步理论",
     "section": "",
-    "text": "本章读书笔记待整理。",
+    "text": "6.1 过去的股价能预测未来吗？\n技术分析师将投资策略建立在空中楼阁的梦想之上，并期待分析工具会告诉自己哪座空中楼阁正在建造之中，及如何“进入底层”占得先手之利。但问题是：技术分析管用吗？\n有些技术分析师的建议，绕了一大圈，听起来无非是：“如果大盘既不上涨，也不下跌，那将保持不变。”即便是天气预报，也能做得比这更好。\n看得出，我对技术分析师有偏见。不仅在个人情感上不接受他们，在专业上也看不上他们。技术分析师是遭学术界很多人诅咒的一个职业。我们就是爱挑技术分析的刺儿。之所以这样，原因主要有两个：①对投资者来说，在支付交易成本和税金之后，技术分析法并不比“买入持有”的投资策略更胜一筹；②技术分析法本身就容易让人挑刺儿。\n在计算机上很容易对所有的技术交易策略进行检验，于是，检验这些策略是否真正奏效，便成了学者们最喜欢的一项消遣。\n技术分析师认为，了解一只股票价格过去的运行情况，能够帮助预测这只股票的价格未来很可能会如何运行。换言之，对于任何一天来说，此前一连串的股价变动情况对于预测这一天的股价变化非常重要。不妨称它为“墙纸原理”(wallpaper principle)。技术分析师试图依据过去的股价来预测未来的股价，正如我们可能会预测镜子后面的墙纸图案与镜子上方的完全相同。技术分析的基本前提，就是空间和时间里存在着可以重复的模式。\n技术分析师认为股票市场存在趋势。据称，一直在上涨的股票将继续上涨，而开始下跌的股票将继续下跌。因此，投资者应买入开始上涨的股票，继续持有手中的强势股；若股票开始下跌，则应卖出。\n有学者利用一直追溯至20世纪初的股价数据，对这些技术分析的操作规则进行了彻底检验。检验结果表明，过去的股价变动并不能作为预测未来股价变动的可靠依据。如果说股票市场有记忆的话，其作用也微乎其微。虽然市场的确会出现趋势，但这种趋势的发生并不可靠，而且还频繁地存在趋势崩溃。股价趋势的持续性也不够强，不足以让跟踪趋势的交易策略总能获利。尽管股市中会存在某种短期趋势（对此，第11章将更为充分地加以描述），但投资者只要在交易时必须支付交易费用和税金，都不可能因利用短期趋势而获利。\n经济学家还对技术分析师的另一个观点进行了检验。这个观点认为，市场上常会出现连续几天（或几周、几个月）股价朝同一个方向变动的情况。技术分析师将股票比作橄榄球场上的全卫，一旦获得了奔跑的势能，应该可以跑得很远。检验结果却表明事实并非如此。有时，一只股票的价格的确一连几天出现正向变动（价格上涨），但是，有时你抛一枚标准硬币，也会出现一连串多次正面朝上的情况，而且，你遇到股价连续正向（或反向）变动的频率，也并不比你抛硬币时随机出现连续正面朝上或反面朝上的频率更高。技术分析师常说的所谓“持久模式”在股市出现的频率，并不比任何一个参赌的人“手气很顺时”连续赌中的频率更高。这是经济学家说到股价变动与随机漫步非常相似时所欲表达的意思。",
+    "crumbs": [
+      "第二篇 专业投资者如何分析市场",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>技术分析与随机漫步理论</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-technical-analysis-and-random-walk.html#抛硬币也能画出股价走势",
+    "href": "chapters/06-technical-analysis-and-random-walk.html#抛硬币也能画出股价走势",
+    "title": "6  技术分析与随机漫步理论",
+    "section": "6.2 抛硬币也能画出股价走势",
+    "text": "6.2 抛硬币也能画出股价走势\n坚信股市存在重复性模式，其原因在于统计幻觉。为了说明统计幻觉的影响，下面向你描述我曾要求学生参与的一个实验。我要求他们构建一个假想的股价走势图。股价开始时定为50美元，此后每个交易日的收盘价由抛掷硬币的结果来确定：若抛出后正面朝上，学生便假定股票当天收盘价较前一天收盘价上涨0.5美元；若抛出后反面朝上，学生便假定股票当天收盘价较前一天收盘价下跌0.5美元。图 6-1就是其中一个学生做实验时得到的假想股价走势图。\n\n\n\n图 6-1　从 50 美元出发，每次抛硬币决定涨跌 0.5 美元\n\n\n图 6-1 里，涨势和跌势都很分明。可无论前面连涨了几天，下一次抛出正面的概率仍然是二分之一。股价走势图中的“周期性变动”，与一般参赌的人碰到连续好运或连续不顺一样，都不是真正的周期。股价当前似乎处于上升趋势中的事实，即便看起来与以前某时段股价上行的情形相似，也并不提供任何有用的信息，可据以确定当前上升趋势的可靠性或持续性。是的，在股市中，历史往往会重演，但重演的方式却多得出人意料，任何通过了解过去的股价模式从中获利的尝试，都会遭遇败绩。\n在学生抛掷硬币得到的其他模拟股价走势图中，既有头肩顶形态，也有三重顶和三重底形态，还有其他更多只有内行才看得懂的模式。其中一张图呈现出“倒置头肩顶”向上突破的完美形态（这是一个信号强烈的多头模式）。我把这张图拿给我的一位图表分析师朋友看，说实话，他惊喜得如痴似狂。“这是哪家公司？”他大声叫道，“我们得立即买入，这个形态太经典了！毫无疑问，这只股票下周会上涨15个点！”我如实相告，说这张图是根据抛硬币的结果画出的，他的反应可就不友善了。\n股市也并不完全符合数学家的理想模型，理想模型应该是当前的股价变动与过去的股价变动之间完全相互独立。股价变动中还是存在一定趋势的。当利好消息出现时，对于股票的合理价格，投资者常常只是部分地调整自己的估计。缓慢的调整和从众心理能让股价在一段时期内稳步上涨，从而形成一定程度的趋势。股价未能完全符合随机漫步的定义，使得金融学家罗闻全和克雷格·麦金利(A.Craig MacKinlay)合作出版了一本书，名叫《华尔街上的非随机漫步》(A Non-Random Walk Down Wall Street)。除了存在一些短期趋势的证据之外，一直以来多数股价的平均值还伴随着公司盈利和股利的长期增长而呈现出一个长期上升的趋势。\n但是，不要指望短期趋势会给你提供必然成功的投资策略，使你得以战胜市场。一个原因是，对于消息面，股价并非总是反应不足，有时还会反应过度，因而价格可能会出现突如其来的令人错愕的反转。根据趋势策略进行管理的投资基金，其收益常常低于平均水平。即使趋势出现（市场未能像随机漫步那样运行），市场中存在的趋势常常非常微弱，以致对投资者来说没有什么利用价值。试图利用这些依存关系获利而必须付出的交易成本和税金比可能获得的利润要多得多。\n在管理投资组合时，投资者不可能从股价变动的历史中找到一贯战胜“买入持有”策略的任何有用信息。\n技术分析与占星术别无二致，两者都貌似科学\n我并不是说技术策略从来就赚不到钱。那些策略确实常常会带来利润。关键的是，只要简单采用“买入持有”策略（即买入并长期持有一只股票或一组股票），通常就能赚同样多或更多的钱。\n然而，时至今日，没有任何一种技术策略能够始终如一地通过这一检验。",
+    "crumbs": [
+      "第二篇 专业投资者如何分析市场",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>技术分析与随机漫步理论</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-technical-analysis-and-random-walk.html#几种常见的交易策略",
+    "href": "chapters/06-technical-analysis-and-random-walk.html#几种常见的交易策略",
+    "title": "6  技术分析与随机漫步理论",
+    "section": "6.3 几种常见的交易策略",
+    "text": "6.3 几种常见的交易策略\n个人投资者若能避免使用任何“过滤”交易策略，或许还可以加一句，若对推荐采用这种策略的经纪人避而远之，将会获得更好的投资回报。\n上述道氏理论的基本思想蕴涵这样一种操作策略：当行情上涨越过上一个高点时，应买入股票；当行情下滑跌穿前一个低谷时，应卖出股票。尽管道氏理论有着这样那样的问题，但其基本思想倒是成了技术分析师奉若圭臬的教条之一。\n根据相对强弱系统的要求，投资者应买入并持有表现优于大盘的股票，即比总体市场指数表现得更好的股票；同时，还应避免买入与市场相比表现差劲的股票，或许还应卖空这类股票。\n然而，同采用其他所有技术策略一样，投资者也被迫频繁地进行买进卖出的交易，从而使交易成本和税金大大超过买入持有策略。\n如果你买入带有买入信号的股票，卖出带有卖出信号的股票，那么，在支付交易成本之后，你的投资业绩不会比买入持有策略来得更好。即便交易佣金为零，也会产生来自买卖的交易成本，如果有所获利，还得定期缴纳收入税。而采用买入持有策略，收入税是延迟缴纳的。",
+    "crumbs": [
+      "第二篇 专业投资者如何分析市场",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>技术分析与随机漫步理论</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-technical-analysis-and-random-walk.html#巧合与统计幻觉",
+    "href": "chapters/06-technical-analysis-and-random-walk.html#巧合与统计幻觉",
+    "title": "6  技术分析与随机漫步理论",
+    "section": "6.4 巧合与统计幻觉",
+    "text": "6.4 巧合与统计幻觉\n为了检验篮球场上所谓的“手感火热”，几位心理学家对费城76人队在一个半赛季里的每一次投篮都进行了细致研究。他们发现相继投篮的结果之间不存在任何正相关关系。实际上，他们发现，球员投中一球后下次投篮不中的可能性，比连续两次命中的可能性还要略高一点。这些研究者还考察了连续两次以上的投篮情况，他们发现，连续多次命中的次数，并不比任何一组随机数据（例如抛掷硬币得到的数据，每次抛掷与前次之间相互独立）中连续出现相同数据的情况更多。尽管前两三次投篮命中这一“事件”会影响球员对下一次投篮是否能命中的感觉，但研究结果却言之凿凿地证明，实际上这并无任何影响。研究者后来又仔细查看波士顿凯尔特人队的自由投篮记录，并对康奈尔大学男子和女子篮球队进行受控投篮实验，证实了自己的研究结论。\n在分析师创造的技术策略中，最迷惑人心的一种是由创立者艾拉·考伯雷(Ira Cobleigh)亲自命名的“牛市与裸膝”理论。根据该理论，如果你考察一下任何一年女士连衣裙的裙摆高度，你便会知道这一年的股价走向。女士穿着娇膝裸露的连衣裙时，股市便是向上攀升的牛市；连衣裙过膝时，股市便低迷不振。\n\n\n\n图 6-2　裙摆高度与道琼斯工业平均指数的高低点\n\n\n事实上，马克·赫尔伯特(Mark Hulbert)曾报道过，股市研究者戴维·雷恩韦伯(David Leinweber)发现与标普500指数最密切相关的指标乃是孟加拉国的黄油产量。\n华尔街分析师好比犬科分遣队，其中一部分成员竖起耳朵注意到这一理论，并营销募集了数十亿美元的共同基金，以此理论为基础进行投资。后来怎么样呢？有人可能预计到了，道指狗遭遇了败绩。它们的业绩持续逊于市场整体表现。道指狗之星欧金斯发表意见说“这个策略变得太过流行了”，最终遭到自我毁灭。道指狗后来不再出来狩猎了。\n然而，很不幸，相较于买卖市值更大的股票，买卖小市值股票的交易成本要高得多（因为小市值股票的买卖报价差更大，流动性更小），普通投资者看来无法利用这一反常现象。而且，这种效应也并非年年可靠。换言之，要捡起1月份“散落的零钱”，代价太高，并且在有些年份，1月效应到头来只是一场幻想。\n如果你买卖股票时还得支付交易成本，那么这种移动平均线系统就不可能给你带来超常回报！\n上述故事给我们的教训是显而易见的。既然有这么多的技术分析师在预测股市，总会有一些人说对一次甚至几次行情走向，但绝对没有一个人能做到一贯正确。对于以上故事，可用一句类似《圣经》上的警句来做个总结：“谁若回首市场先知所做的预言，必将死于悔恨。”",
+    "crumbs": [
+      "第二篇 专业投资者如何分析市场",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>技术分析与随机漫步理论</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-technical-analysis-and-random-walk.html#弱式有效市场假说",
+    "href": "chapters/06-technical-analysis-and-random-walk.html#弱式有效市场假说",
+    "title": "6  技术分析与随机漫步理论",
+    "section": "6.5 弱式有效市场假说",
+    "text": "6.5 弱式有效市场假说\n当然，盈利和股利会影响股票价格，大众情绪也会影响。关于后者，我们在前面几章中已看到了充分证据。但是，即便在某些时期，股市会受到大众非理性行为的控制，股市的表现很可能依然类似于随机漫步。最初，有人为了说明随机漫步，将其类比为醉汉在空旷的田野里四处踉跄而行。他的步伐不是理性的，也是不可以预知的。\n随机漫步理论弱式有效形式的内涵只是无法依据过去的股价来预测未来的股价。\n谁也不能不容置疑地证明技术方法绝对不起任何作用。学术界所能阐明的是，利用股价走势形态中包含的少量信息进行交易所获得的回报，并未表明可以弥补利用这点儿信息进行交易所产生的交易成本和税金。\n如果你仔细查看过去任何一个时段的股价，你几乎总能找到某种在这一时段里有效的技术策略。如果你尝试足够多的不同选股标准，最终总会找到能起作用的一条标准。当然，真正的问题是，这个策略在不同的时段是否有效。多数技术分析倡导者，除了将他们的策略与制定策略时段的市场数据进行验证之外，通常都未能将策略与其他时段的市场数据进行验证。\n即使技术分析师遵循我的建议，在多个不同时段检验自己的策略，并发现该策略能可靠地预测股价，我仍然相信技术分析最终必定没有价值。为了说明这一点，假定技术分析师已找到一个可靠的“年底回升效应”，也就是说，每年圣诞节与元旦之间股价会上涨。问题是，一旦这样一条规律为所有市场参与者所知，人们所采取的行动必然会阻止这一效应在将来发生。\n股市中的任何规律若能被发现，且能据以产生利润，都必将自我毁灭。我之所以深信无人能成功地使用技术方法在股市获得高于平均值的回报，这是根本原因。\n股价过去的走势，不可能以任何有意义的方式，预测未来的股价。技术策略通常都很有趣，也让人感到安慰，但绝无任何实际价值。这便是有效市场假说弱式有效形式的核心思想。各种技术理论只是富了炮制和营销技术服务的人，以及雇用技术分析师的经纪券商。这些经纪券商希望，分析师的分析有助于鼓动投资者更频繁地进行买入与卖出的交易，从而为其带来佣金收入。",
+    "crumbs": [
+      "第二篇 专业投资者如何分析市场",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>技术分析与随机漫步理论</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-technical-analysis-and-random-walk.html#错过上涨的代价",
+    "href": "chapters/06-technical-analysis-and-random-walk.html#错过上涨的代价",
+    "title": "6  技术分析与随机漫步理论",
+    "section": "6.6 错过上涨的代价",
+    "text": "6.6 错过上涨的代价\n使用技术分析确定股票买卖时机的做法尤其危险。因为股票市场有着长期向上的趋势，所以，有时持有现金可能风险非常大。有些投资者为避开市场阶段性下跌，而经常保持大量现金头寸，在市场迅猛回升的某些阶段，他们很可能会被排斥在市场之外。\n密歇根大学的H.纳盖特·西布恩教授(H. Negat Seybun)发现，在一个为期30年的时段里，在重大市场获利中，有95％的部分来自其间约7500个交易日中的90天。如果你碰巧错过这90天，虽然这些日子只占全部交易日的1％多一点，其间股市提供的长期丰厚回报就都一笔勾销了。\n拉斯洛·比里尼(Laszlo Birinyi)在其著作《交易大师》(Master Trader)中研究了一个更长的时段，他计算之后得出一个结论：倘若一位投资者坚守买入持有策略，于1900年将1美元投入道琼斯工业平均指数，那么到2013年初，这1美元将升值为290美元。然而，倘若该投资者错过每年中最好的5个交易日，那么到2013年，1美元投资的价值将不足1美分。这里应记住的是，择时交易的人必然会冒风险，错失为数不多的大幅飙升行情，而这对投资业绩有着重大影响。\n这里所做的分析给投资者的启示非常简单。如果在过去的股价中，只包含很少或根本不包含有助于预测未来股价的信息，那么，遵循任何技术交易策略便没有意义。只是简单地采用买入持有策略，将至少不逊色于使用任何技术策略。而且，买进与卖出，如果能赚钱，往往会产生应税资本利得。遵循技术策略，你可能会实现短期资本利得，但缴纳的税款会比采用买入持有策略更多（且纳税的时间也更早）。只是买入并持有一个多样化投资组合，会使你节省投资费用、经纪佣金和税款。",
     "crumbs": [
       "第二篇 专业投资者如何分析市场",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>技术分析与随机漫步理论</span>"
@@ -120,7 +341,51 @@
     "href": "chapters/07-efficient-market-hypothesis.html",
     "title": "7  基本面分析与有效市场假说",
     "section": "",
-    "text": "本章读书笔记待整理。",
+    "text": "7.1 证据\n从本质上说，华尔街专业人士都是基本面分析师。然而，真正重要的问题是，基本面分析究竟是否有用。关于这个问题，有两种相互对立的观点。华尔街人士认为基本面分析变得越来越威力强大。面对专业投资组合经理和基本面分析师团队，个人投资者现在几乎没有任何战而胜之的机会。学术界认为基金经理及其分析师在选股方面，并不能比业余至极的投资者做得更为出色。\n本章给出的结论是：在信息传播极快、专业机构激烈竞争的市场中，股价已经反映了绝大多数公开信息；因此，依靠基本面分析（尤其是盈利预测和主动选股）想要持续战胜大盘几乎是不可能的，普通投资者买入并持有低成本的宽基指数基金才是更优解。\n如果公司管理层真的善于管理，就没有理由认为他们将来会失去点石成金的能力。如果精明强干的同一管理层团队继续执掌公司的舵轮，那么未来盈利增长的航路理应延续过去的航向。这就是分析师的论证过程。虽然这种论证听起来十分像技术分析师使用的论证，但基本面分析师却拿这样的事实引以为傲：这种论证是建立在具体的、已被证实的公司业绩基础之上的。\n但在学术界看来，计算过去的盈利增长，对于预测未来的盈利增长，根本就没有帮助。假设你知道所有公司在某个时期，比如说1980～1990年的盈利增长率，这丝毫不会有助于你预测这些公司在1990～2000年将实现怎样的增长。同样，分析师知道了20世纪90年代有哪些快速增长的公司，也未能帮助他们找到21世纪初快速增长的公司。这一惊人结论首次披露于英国学者研究本国公司的一篇文章中，文章题目很吸引人，叫作“Higgledy Piggledy Growth”。普林斯顿大学和哈佛大学几位博学多识的学者运用同样的方法研究了美国公司，令人吃惊的是，结论如出一辙。\n华尔街有很多人拒绝接受一个事实，即不可能从过去的记录中得出可靠的模式，以帮助分析师预测公司的未来增长。即使在20世纪90年代经济繁荣发展期间，也只有1/8的大公司每年成功实现了持续增长。而在进入新千年后的二十余年里，没有一家大公司继续享有增长。分析师不可能预测到连续的长期增长，因为这本来就不存在。\n我们要传达一个极为严肃的观点：证券分析师极难履行预测公司赢利前景这一基本职责。投资者在做投资选择时，若盲目信赖证券分析师的预测，必将大失所望。\n如果你得知训练有素、薪酬丰厚的专业人士可能并不特别擅长于自己的工作，那你总会有点儿感到不安。遗憾的是，这并没有什么稀奇。在多数专业群体中，都能发现存在着类似情况。比如说，医疗卫生界就有一个经典例子。曾有一段时间，扁桃体切除术非常流行。其间，美国儿童健康协会对来自纽约市公立学校、年龄为11岁的1000名儿童进行了一项调查，发现其中611人已切除了扁桃体。随后，一群医生对余下的389名儿童进行检查，挑出174人建议做扁桃体切除术，并宣布其余的孩子扁桃体没有问题。接下来，另一群医生对剩下的215名学生重新检查，医生建议其中的99人做扁桃体切除术。当116名“健康”儿童第三次接受检查时，又有相似比例的孩子被告知扁桃体需要切除。经过三轮检查，只剩下65名儿童未被建议切除扁桃体。余下的这些儿童没有接受进一步检查，因为已经没有医生来做检查了。\n众多研究都显示了与此类似的结果。放射科医师在读取X线摄片时，有30％的概率看不出症状，尽管X线摄片上已清晰地显示了肺病症状。还有一项实验证明，精神病院的专业人员分辨不清心智健全者与精神失常的病人。\n我这里要说的关键点是，无论谁有多么专业，我们都不应想当然地认为他的判断可靠而准确。当你想到如此之多不同专业的人做出的判断可信度如此之低时，鉴于证券分析师的预测工作特别困难，你就不会对分析师的预测不准确感到太意外了。",
+    "crumbs": [
+      "第二篇 专业投资者如何分析市场",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>基本面分析与有效市场假说</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-efficient-market-hypothesis.html#证据",
+    "href": "chapters/07-efficient-market-hypothesis.html#证据",
+    "title": "7  基本面分析与有效市场假说",
+    "section": "",
+    "text": "Earnings are the name of the game and always will be.",
+    "crumbs": [
+      "第二篇 专业投资者如何分析市场",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>基本面分析与有效市场假说</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-efficient-market-hypothesis.html#分析师预测失准的五个原因",
+    "href": "chapters/07-efficient-market-hypothesis.html#分析师预测失准的五个原因",
+    "title": "7  基本面分析与有效市场假说",
+    "section": "7.2 分析师预测失准的五个原因",
+    "text": "7.2 分析师预测失准的五个原因\n下面5个因素可帮助解释证券分析师为何在预测未来时困难非常之大。\n\n7.2.1 随机事件的影响\n很多影响公司赢利基本前景的重要变化，从本质上来说都是随机的，换言之，都是不可预知的。\n\n\n7.2.2 公司财务报表造假\n一家公司的利润表所披露的部分固然引人关注，而遮掩的地方却至关重要。安然是我所知道的在腐败舞弊方面最富有创造性的公司之一，在这方面，它可谓领导了展示美艳泳装的队列。可悲可叹，安然远非独此一家！在20世纪90年代后期大牛市期间，出于股价推升的需要，许多公司日益大胆地编造谎言，报告销售和盈利不断高涨。\n证券分析师在解释当前盈利和预测未来盈利时，会遇到一个较大的问题：公司往往对外报告所谓的“备考盈利”(pro forma earnings)，而不报告根据一般会计准则计算的实际盈利。在计算“备考盈利”时，公司可以对某些非经常性费用置之不理，实际上，计算时根本就没什么规则或准则可言。“备考盈利”常被称为“所有不良费用均未计入的盈利”，使公司可以不受拘束地排除其所认为的任何“特殊”“异常”“非经常性”费用。凭借一般认为不合规则的忽略费用的做法，公司在报告时可以大幅虚增盈利。所以，证券分析师特别难以预测未来盈利也就不足为怪了。\n\n\n7.2.3 分析师自身失误\n\nWorldly wisdom teaches that it is better for reputation to fail conventionally than to succeed unconventionally.\n\n我无意说多数华尔街分析师不称职，只是鹦鹉学舌，管理层说什么他们就复述什么。但我确实想说，一般分析师就是这样的：他们薪酬优厚，通常悟性颇高，从事的工作极其困难，干活的方式都相当平庸。他们经常会帮倒忙，有时马虎粗糙，有时同其他人一样，面对同样的压力也难免受到影响。简而言之，他们不过也是人。\n\n\n7.2.4 顶尖人才流失\n很多最优秀的分析师之所以得到报酬，并不是因为他们在从事证券分析工作。他们经常扮演干劲十足的机构客户销售员的角色，或者获得提拔升到赚大钱的投资组合经理的职位。\n21世纪头几年，很多分析师在诱惑之下放弃研究工作，转而在对冲基金或私募股权公司担任报酬丰厚的投资组合管理的职务。在投资组合领域“直接管钱”，较仅作为证券分析师提出投资建议要刺激得多，名声响得多，报酬也高得多。无怪乎众多最受尊敬的证券分析师在分析师的位置上不会坐得太久。\n\n\n7.2.5 投行与研究利益冲突\n证券分析师传统上很少建议投资者卖出股票，这一点就表明他们与投行业务部门之间有着密切联系。建议买入与卖出的比例始终存在着偏向买入的局面，因为分析师不希望得罪做建议时涉及的公司。\n已有令人信服的证据表明，分析师做的推荐受到了券商赢利丰厚的投行业务的污染。数项研究对分析师选股的准确性进行了评估。加利福尼亚大学布拉德·巴布尔(Brad Barber)研究了华尔街分析师“强烈推荐买入”的股票在股市的表现，他发现这些股票给投资者带来的损失完全称得上是“灾难性的”。分析师强烈推荐买入的股票没有跑赢大盘，每月回报率比大盘少3％，而他们建议卖出的股票，其表现却每月比大盘高出3.8％。\n更糟糕的是，达特茅斯大学和康奈尔大学研究人员发现，不从事投行业务的华尔街公司所推荐的股票，其表现要好于从事赢利丰厚的投行业务的券商所推荐的股票。投资者网站(Investors.com)做的一项研究发现，投资者若采纳华尔街券商分析师的建议，买入这些券商主承销或共同主承销的IPO股票，会损失50％以上的资金。券商向分析师支付报酬，基本上都是为了让他们吹捧其所承销的客户公司股票。分析师自然会伸长舌头去舔给他们喂食的手。",
+    "crumbs": [
+      "第二篇 专业投资者如何分析市场",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>基本面分析与有效市场假说</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-efficient-market-hypothesis.html#共同基金的投资业绩",
+    "href": "chapters/07-efficient-market-hypothesis.html#共同基金的投资业绩",
+    "title": "7  基本面分析与有效市场假说",
+    "section": "7.3 共同基金的投资业绩",
+    "text": "7.3 共同基金的投资业绩\n投资者靠投资共同基金所获得的投资回报，并不比买入持有无人管理的大型股票指数所获得的回报更好。从长期来看，共同基金的投资组合并未胜过随机选取的股票组合。尽管在某些短暂的时期内，共同基金可能拥有非常好的投资业绩，但总体来说，这种优异表现并没有一以贯之的连续性，而且也无法提前预测共同基金在未来某个时期会有怎样的表现。\n表 7-1　截至 2021 年底的 20 年年化收益率\n\n\n\n比较对象\n年化收益率\n\n\n\n\n标普综合 1500 指数\n9.68%\n\n\n股票型基金平均水平\n8.70%\n\n\n\n指数每年平均领先 0.98 个百分点。数据来自原书所引的 2022 年美国 SPIVA 记分卡。\n每年你都可以看到共同基金业绩排名，这些排名总会显示很多基金战胜了平均指数(beat the averages)，有些基金甚至显著地超越了指数。但问题是，业绩并没有什么连续性。正如公司的以往盈利增长不能用来预测未来盈利，基金的过去表现也不能用来预测其未来投资成果。基金经理人也会受随机事件的影响，他们可能会发福，可能会变懒，也可能与这个行业分道扬镳。一段时间里行之有效的投资策略，在接下来的时段很容易就变得臭不可闻。人们忍不住会得出结论，认为决定基金业绩排名的一个重要因素是我们的老朋友—幸运女神。\n诚然，有些基金的业绩在20年间连续高于平均水平。但这些基金非常罕见，为数绝不高于根据概率法则能期望的数量。平均数的性质决定了必然会有一些投资者能够超越它。在参与人数众多的金钱游戏中，概率会说明而且确实说明了为什么会有一些卓尔不群的业绩出现。\n2009年，《华尔街日报》做了一个有趣的报道，说明杰出的投资表现可能消逝得多么迅速。这篇文章指出，截至2007年底，有14只基金连续9年战胜了标准普尔指数。但仅有1只基金在2008年延续了同样的表现。指望哪只基金或哪个基金经理能持续地战胜市场，简直毫无可能，哪怕过去的业绩记录显示他拥有非凡的投资技能。\n\n\n\n图 7-1　此前连续九年跑赢标普 500 的 14 只基金在 2008 年的表现\n\n\n标准普尔每年都把主动管理型基金与各自的基准指数作比较。把考察期拉长到 20 年，表中四类基金有三类超过九成跑输基准。全球股票基金的比例稍低，也有 85.3%。\n表 7-2　跑输各自基准的主动管理型基金占比\n\n\n\n基金类别及基准\n1 年\n5 年\n20 年\n\n\n\n\n大盘股（标普 500）\n85.1%\n67.9%\n94.1%\n\n\n小盘股（标普小盘 600）\n70.5%\n62.5%\n93.6%\n\n\n全球股票（标普全球 1200）\n84.1%\n69.2%\n85.3%\n\n\n新兴市场（标普 IFCI 综合指数）\n64.6%\n74.7%\n93.4%\n\n\n\n来源为原书所引的 2022 年标普 SPIVA 报告。\n还有一个容易忽略的问题。1970 年的 358 只股票基金，到 2017 年只剩下 78 只。即便只看这 78 只，年化收益率比标普 500 高出至少 1 个百分点的也只有 11 只。\n\n\n\n图 7-2　存续基金相对标普 500 的年化收益率差（1970—2017 年）\n\n\n我在此并非暗示不可能战胜市场。但是，战胜市场的可能性是不大的。远为可能的选择是买下整个大干草堆，也就是说，买下一只指数基金—这只基金只是简单地买入并持有某个股市大型指数的所有成分股。幸运的是，越来越多的投资者正在如此投资。现在更多的个人和机构的资金投在了指数基金和指数化的交易所交易基金上。这一比例每年还在上升。\n虽然前面的讨论主要集中在共同基金和交易所交易基金上，但我们不应认为在众多投资管理机构中，共同基金是表现最蹩脚的一类。实际上，相较于其他专业投资者，共同基金在业绩记录上还略胜一筹。已有人研究过以下所有专业投资机构的业绩：人寿保险公司、财产和意外伤害保险公司、养老基金、慈善基金、州和地方信托基金、银行管理的个人信托基金，以及管理个人可支配账户的投资顾问公司。研究表明，这些专业投资者相互之间，以及它们各自作为一个类别与所有专业投资机构作为一个整体之间，在股票投资组合业绩上并不存在显著差异。这些专业投资者中虽有一些特别出众的，但为数极少。专业人士管理的投资组合作为一个群体，其表现一直逊色于涵盖范围广泛的大型指数。",
+    "crumbs": [
+      "第二篇 专业投资者如何分析市场",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>基本面分析与有效市场假说</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-efficient-market-hypothesis.html#有效市场假说",
+    "href": "chapters/07-efficient-market-hypothesis.html#有效市场假说",
+    "title": "7  基本面分析与有效市场假说",
+    "section": "7.4 有效市场假说",
+    "text": "7.4 有效市场假说\n学术界已做出自己的判断：在帮助投资者获取高于市场平均水平的回报方面，基本面分析较技术分析毫无优越性可言。尽管如此，因为存在喜好于琐碎问题上争论的倾向，学术界很快又为基本面信息的精确定义争吵起来。有人说基本面信息就是指现在已知的信息，又有人说还应包括可知的信息。\n半强式有效形式认为，任何公开信息都不能帮助分析师挑选出低估的股票。之所以如此，是因为市场的价格结构已考虑到了资产负债表、利润表、股利等因素中可能包含的公开信息，专业人士对这些数据进行分析只会徒劳无益。\n强式有效形式则断言，关于一家公司任何已知的甚至可知的信息，都不会对基本面分析师有所助益。不但所有已公开的消息，而且所有可能获知的信息都已在公司的股价中反映出来。根据有效市场假说的强式有效形式，即便是“内幕”信息，也帮不了投资者的忙。\n有效市场假说的狭义（弱式）有效形式认为，技术分析，即考察股票的过去价格，不能给投资者带来什么帮助。股价从一个时期到另一个时期的不断变动与随机漫步非常相似。有效市场假说的广义（半强式和强式）有效形式声称，基本面分析也无济于事。关于公司盈利和股利预期增长的所有已知信息，以及基本面分析师可能去研究的所有可能影响公司发展的有利和不利因素，都已经在公司的股价中得到了反映。所以，购买一只持有大型指数所有成分股的基金，可望获得与专业证券分析师管理的投资组合一样好的投资业绩。\n有效市场假说，并不像有些批评家公开声称的那样，认为股价总是正确的。事实上，股价始终是错误的。有效市场假说表明，没有任何人确切知道股价是过高还是过低。有效市场假说也不认为，股价变动漫无目的、反复无常，且股价对基本面信息发生的变化不做反应。恰恰相反，股价以随机漫步的方式进行变动，其原因正是出于相反的观点。市场如此有效—价格在信息出现时变动得如此迅速，以致没有任何个体投资者能以足够快的速度进行买卖而从中获利。而且，实际信息的形成是随机的，也就是说，是不可预知的。通过研究过去的股价信息，或研究基本面信息，都无法预测实际信",
     "crumbs": [
       "第二篇 专业投资者如何分析市场",
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>基本面分析与有效市场假说</span>"
@@ -131,7 +396,29 @@
     "href": "chapters/08-modern-portfolio-theory.html",
     "title": "8  现代投资组合理论",
     "section": "",
-    "text": "本章读书笔记待整理。",
+    "text": "8.1 风险\n本书的这部分内容，就是向你展示学术象牙塔里创造出来的“新投资技术”世界。其中一个理论—现代投资组合理论(MPT)，是新投资技术世界的基本组成部分，在华尔街得到了广泛信奉。其他理论依然争论不断，继续为研究生提供论文素材，给他们的导师带来大量讲座收入。\n有效市场假说解释了随机漫步存在的原因。该理论认为股市极善于根据新信息做出调整，因而谁也不能快人一步预测到股市的未来走向。由于专业投资者会采取各种行动，单只股票的价格便会快速反映所有可以获得的信息。因此，选对出色股票的可能性，或预计到市场总体方向的可能性，和选错或预计错误的可能性是均等的。你与类人猿、你的经纪人甚至我一样，我们猜测的结果均无甚差别。\n投资风险是指预期证券收益不能实现的可能性，尤其是指你所持证券价格下跌的可能性。一旦学者接受了这个观点，对风险的测量自然而然就成了对未来收益可能的离散程度的测量。因此，投资风险就被界定为收益的方差或标准差。\n倘若一只证券的收益率可能偏离其平均收益率（或预期收益率），但偏离的程度不太可能很大，我们便说该证券携带的风险极小或该证券不携带风险。如果一只证券可能在不同年间收益率波动很大（通常在某些年份出现重大损失），我们便说这只证券富有风险。\n假设三种经济状况出现的机会相同，这只股票的预期收益率是多少？\n表 8-1　三种经济状况下的股票收益率\n三种收益率的平均值是 10%。不过，碰上滞胀，实际收益率就会比预期低 20 个百分点。\n当然，只有收益率出现下跌状况的可能性才构成风险，这一点是十分肯定的。不过，只要收益率的分布是对称的，换句话说，只要超常收益率出现的可能性与令人失望的收益率和损失出现的可能性大致相同，那么，离散度或方差用来测量风险还是堪当此任的。收益率离散度或方差越大，投资者遭遇失望结果的可能性也就越大。\n如果收益率的分布近似正态，约有三分之二的收益率落在均值上下一个标准差以内，约 95% 落在两个标准差以内。下图中，标普 500 指数的月收益率大多集中在中间，但左尾也记录了几次罕见的大跌。\n在金融领域，文献记述最多的一个观点是：平均而言，投资者由于承担了更大风险，才获得了更多投资回报。这方面最为全面的一项研究考察了自1926年一直到2020年的数据。此项研究选取几种不同的投资工具—股票、债券和短期国债，对每一项每年增长或下降的百分比进行测量，收益率标准差可以据此计算出来。\n原图星号标出的是小公司股票，1933 年的总收益率高达 142.9%，超出了图示范围。\n这项研究结果表明，在长期，股票平均而言提供了相对丰厚的总收益率。包括股利和资本利得在内的股票收益率显著超过长期债券和短期国债的收益率，也大大超过以消费者价格年增长率衡量的通货膨胀率。由此可知，股票往往会提供正的“实际”收益率，也就是说，撇掉通货膨胀影响之后的收益率为正数。然而，长期数据也表明股票收益率的变动性非常大，从标准差以及年收益率范围可以看出这一点。股票收益率的变动范围很大，有的年份获利高达50％以上（1933年），有的年份则几乎产生同样比例的损失（1931年）。显而易见，投资者之所以能从股票中获得超额收益，是因为付出了代价，承担了比投资其他投资工具大得多的风险。请注意，小型公司股票自1926年以来提供的收益率还要高，但其收益率离散度（标准差）相对于股票整体也来得更大。由此，我们再次看到，更高收益率一直与更高风险密切相关。\n不过，投资者可以利用一些方法来降低风险。这便为我们引出了现代投资组合理论的话题。该理论已对专业人士的投资思维带来了革命性变化。",
+    "crumbs": [
+      "第三篇 现代投资理论与组合构建",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>现代投资组合理论</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-modern-portfolio-theory.html#风险",
+    "href": "chapters/08-modern-portfolio-theory.html#风险",
+    "title": "8  现代投资组合理论",
+    "section": "",
+    "text": "经济状况\n发生概率\n收益率\n\n\n\n\n正常增长\n1/3\n10%\n\n\n高速增长且没有通胀\n1/3\n30%\n\n\n衰退伴随通胀（滞胀）\n1/3\n−10%\n\n\n\n\n\n\n\n\n\n标普 500 指数月收益率的分布（1970 年 1 月至 2020 年 3 月）\n\n\n\n\n\n\n美国各类资产的年收益率与通胀率（1926—2020 年），从左至右为类别、几何平均值、算术平均值、标准差和分布",
+    "crumbs": [
+      "第三篇 现代投资理论与组合构建",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>现代投资组合理论</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-modern-portfolio-theory.html#投资组合理论",
+    "href": "chapters/08-modern-portfolio-theory.html#投资组合理论",
+    "title": "8  现代投资组合理论",
+    "section": "8.2 投资组合理论",
+    "text": "8.2 投资组合理论\n投资组合理论由哈里·马科维茨(Harry Markowitz)于20世纪50年代创立。因为有此贡献，1990年他获得了诺贝尔经济学奖。他的著作《资产组合选择》(Portfolio Selection)一书，是他在芝加哥大学攻读博士学位时博士论文的副产品。马科维茨经历颇为丰富，在加州大学洛杉矶分校(UCLA)教过书，在兰德公司(RAND Corporation)设计过一种计算机语言。他甚至还管理过一家对冲基金。马科维茨发现，可将具有风险性（波动性）的股票放在投资组合当中，使得投资组合整体风险小于其中所有单只股票的风险。\n\n8.2.1 海岛上的雨伞厂和度假村\n假设岛上只有两家企业，一家生产雨伞，另一家经营度假村。雨季和晴季各有一半的机会。要是把钱平分给两家，结果会怎样？\n表 8-2　天气对两家企业及等权组合收益率的影响\n\n\n\n天气\n雨伞厂\n度假村\n各投一半\n\n\n\n\n雨季\n50%\n−25%\n12.5%\n\n\n晴季\n−25%\n50%\n12.5%\n\n\n\n无论天气状况如何，无论海岛经济会受到怎样的影响，投资者通过同时购买两家企业的股票分散投资，每年定能获得12.5％的收益率。只要经济体中单个公司的盈利状况之间缺乏一定的同向变动性，多样化投资就可以降低风险。\n当然，世间任何事情都有困难之处，多样化投资方面的困难在于，多数公司的盈利状况在相当大程度上具有同向变动性。当经济衰退、人们失业时，失业的人可能既不会购买夏季度假服务，也不会购买雨伞。因此，在投资实践中，我们不应指望可以像刚才描述的那样，把所有风险都消除干净。不过话说回来，因为公司的盈利状况并非总是完全同向变动，所以投资于多样化股票组合，很可能比只投资于一两只单个证券风险要小。\n这里真正关键的一点是，为了获得多样化带来的降低风险这一好处，相关系数并非必须是负数。马科维茨对投资者的钱包做出了伟大贡献，他证明只要不是完全正相关，都可以潜在地降低风险。\n表 8-3　相关系数与分散投资的效果\n\n\n\n相关系数\n降低风险的潜力\n\n\n\n\n+1.0\n无法通过分散投资降低风险\n\n\n+0.5\n可以适度降低风险\n\n\n0\n可以显著降低风险\n\n\n−0.5\n可以消除大部分风险\n\n\n−1.0\n权重合适时可完全抵消风险\n\n\n\n这是原书的定性示例。实际能降低多少风险，还取决于两种资产各自的波动率和配置权重。\n\n\n8.2.2 持有多少只股票才够？\n图 8-1 中，两条曲线都是先陡后缓。按书中的估算，等额持有约 50 只分属不同行业的美国股票，风险就能降低六成以上。再往组合里添股票，效果便有限了。要是买的全是石油股，哪怕凑足 50 只，也很难达到同样的效果。\n\n\n\n图 8-1　持股数量与组合风险，实线为美国股票，虚线为国际股票\n\n\n\n\n8.2.3 跨市场分散投资\n国际性多样化投资的好处历历可考。一项调查揭示了1970～2019年50年间实现的投资收益率。在此期间，外国股票（根据MSCI EAFE来衡量）实现的年均收益率略高于标普500指数中的美国股票。不过，美国股票更加安全，因为其年与年之间的收益率波动更小。在此期间，两种指数收益率之间的相关系数在0.5左右——这一数字虽然是正数，但也不算很高。投资者如果持有美国股票和EAFE股票（海外发达国家股票）构成的不同投资组合，那么相应地可以得到收益率与风险（波动性）的不同组合。如果只持有EAFE股票，那么可能实现的收益率和风险水平会更高（波动性更大）。\n\n\n\n图 8-2　美国股票与海外发达市场股票的不同组合（1970—2019 年）\n\n\n请注意，随着投资组合资产配置由百分之百的美国国内股票逐渐转向增加越来越多的国外股票，投资组合收益率也相应地逐渐提高，因为在此期间，EAFE股票产生的收益率要略高于美国国内股票。不过，重要的一点在于，增加一些风险更高的国外股票，实际上降低了投资组合的风险水平——至少有一段时间如此。然而最终随着风险更高的EAFE股票在投资组合中所占比例越来越高，投资组合总风险也随着总收益的增加而上升。\n在这段样本期内，曲线最左端的组合有 82% 的美国股票和 18% 的海外股票。与只持有美国股票相比，这个组合的波动率更低，年均收益率还略高一点。\n换一个时期，最低风险点也会跟着移动。图 8-3 每次只看连续两年的数据，两个市场的相关系数时高时低，金融危机时还可能一起下跌。\n\n\n\n图 8-3　标普 500 与 MSCI EAFE 指数的两年滚动相关系数\n\n\n再看美国股市“失去的十年”。从 2000 年的同一起点出发，新兴市场股票一度大幅领先美股，随后也经历了更剧烈的回撤。\n\n\n\n图 8-4　新兴市场股票与标普 500 的累计收益率（2000—2009 年）\n\n\n即使把视线从股票移到债券，也不能假定两者总会反向变动。图 8-5 中的曲线就曾几次穿过零线。\n\n\n\n图 8-5　股票和债券收益率的相关系数随时间的变化",
     "crumbs": [
       "第三篇 现代投资理论与组合构建",
       "<span class='chapter-number'>8</span>  <span class='chapter-title'>现代投资组合理论</span>"
@@ -142,7 +429,62 @@
     "href": "chapters/09-risk-and-return.html",
     "title": "9  风险、收益与资产定价",
     "section": "",
-    "text": "本章读书笔记待整理。",
+    "text": "9.1 风险拆分与 \\(\\beta\\) 的定义\n在投资实践中，多样化只会降低部分风险，而不是所有风险。三位学者—斯坦福大学前教授威廉·夏普(William Sharpe)、已故金融学家约翰·林特纳(John Lintner)和费希尔·布莱克(Fischer Black)，将学术智慧聚焦于确定证券风险中哪些风险可以通过多样化消除、哪些风险不能消除。他们的研究成果便是著名的资本资产定价模型。夏普因对此工作有突出贡献，于1990年和马科维茨共同荣膺诺贝尔经济学奖。\n资本资产定价模型背后的基本逻辑是承担多样化可以分散掉的风险，不会获得任何溢价收益。因此，为了从投资组合中获取更高的长期平均收益，你得相应提高组合中多样化不能分散掉的风险的水平。根据这一理论，聪明的投资者通过运用一种被称为β的风险测量工具来调整投资组合，就可以战胜市场。\n在总风险或总变动性中有一部分可以被称为证券的系统风险，这种风险的产生源于两点：首先，一般说来，变动性是股票价格所具有的基本特征；其次，所有股票的价格会随大市起伏，至少在某种程度上是如此。股票收益中余下的变动性则被称为非系统风险，这种风险源于特定公司的特有因素，如罢工、发现新产品，等等。\n系统风险，也被称为市场风险，记录单只股票（或投资组合）对市场整体波动的反应。有些股票和投资组合对市场变动非常敏感，而有些则更为稳定。这种因市场变动而具有的相对波动性或敏感性，可以根据过去的数据估算出来。算出的结果就用众所周知的希腊字母β来表示。\n计算β值，实质上就是将单只股票（或投资组合）的价格变动与市场整体的变动做一个比较。计算开始时，先将一个涵盖范围广泛的市场指数的β值设定为1。如果某只股票的β值为2，那么平均而言，这只股票的波动幅度就是市场的两倍。如果市场上涨10％，那么这只股票往往上涨20％。要是这只股票的β值为0.5，那么当市场上涨或下跌10％时，它往往上涨或下跌5％。专业人士常把β值高的股票称为激进型投资品，而给β值低的股票贴上保守型标签。\n现在，有件重要事情你必须心里有数，就是系统风险不能通过多样化来消除。正因为所有股票都或多或少地沿着同一个方向变动，即它们的变动性中很大一部分是系统性的，所以即便是多样化投资组合，也有风险。的确，即使你通过购买整体股市指数（其β值定义为1）来进行全面多样化，你的收益率仍然具有相当大的变动性（风险性），因为市场整体也会大幅波动。\n非系统风险（亦称特有风险），是由特定公司的特有因素所引起的股票价格（进而引起股票收益）的变动。签订新的大额合同、找到新的矿源、劳资纠纷、会计欺诈、发现公司财务人员贪污公款等，凡此种种特有因素，都会使公司的股价独立于市场而发生变动。与这种变动相关的风险，才是多样化可以降低的风险。投资组合的全部要义在于，只要股票价格不总是同向变动，任何一只股票的收益变动往往会被其他股票的互补性收益变动所冲抵。\n图 9-1与图 8-1相似，说明了多样化与总风险之间的重要关系。假设我们为自己的投资组合随机选择股票，并且平均而言这些股票与市场整体具有完全相同的波动性（投资组合中所有股票的平均β值等于1）。图 9-1表明，当我们添入越来越多的股票时，投资组合的总风险便会下降，尤其是在开始添加的时候。\n当我们为投资组合选定30只股票时，大量非系统风险被消除了，而再进一步多样化，进一步降低风险的成效便很小。当投资组合中有60只广泛多样化的股票时，非系统风险基本上全被消除，同时，我们的投资组合（β值为1）实际上与市场同起同伏。当然，用平均β值为1.5的股票，我们也可以做同样的实验。我们将再次发现多样化会迅速降低非系统风险，但是，投资组合中余下的系统风险会更大。用平均β值为1.5的60只或更多只股票构建一个投资组合，其波动性会比市场高出50％。\n总风险中的非系统风险，通过充分适当的多样化，能够轻而易举地加以消除。因此，我们没有理由认为，投资者由于承担了非系统风险而会获得额外补偿。投资者从承担的所有风险中获得补偿的，仅为多样化无力消除的系统风险部分。所以，资本资产定价模型说的是，任何股票（或投资组合）的收益（和风险溢价）总是与β相关，即与多样化无法分散掉的系统风险相关。",
+    "crumbs": [
+      "第三篇 现代投资理论与组合构建",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>风险、收益与资产定价</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-risk-and-return.html#风险拆分与-beta-的定义",
+    "href": "chapters/09-risk-and-return.html#风险拆分与-beta-的定义",
+    "title": "9  风险、收益与资产定价",
+    "section": "",
+    "text": "图 9-1　持股数量增加时，非系统风险逐渐减小，系统风险仍然存在",
+    "crumbs": [
+      "第三篇 现代投资理论与组合构建",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>风险、收益与资产定价</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-risk-and-return.html#capm-模型",
+    "href": "chapters/09-risk-and-return.html#capm-模型",
+    "title": "9  风险、收益与资产定价",
+    "section": "9.2 CAPM 模型",
+    "text": "9.2 CAPM 模型\n新投资技术的不同之处在于如何定义和测量风险。资本资产定价模型问世以前，人们认为每只股票的收益随着该股票内在总风险的变动而变动，还认为股票收益随股票所产生收益的变动性或标准差的变动而变动。新的投资技术理论则认为，每只股票的总风险并非相关因素。就超额收益而言，只有系统风险这部分才是至关重要的。\n假设有两组股票，每组各 60 只。单看其中的每只股票，第一组都更冒险。把它们分别组成充分分散的投资组合，情形又如何？\n表 9-1　系统风险相同的两组股票\n\n\n\n单只股票的风险\n第一组\n第二组\n\n\n\n\n系统风险（β）\n1\n1\n\n\n非系统风险\n高\n低\n\n\n总风险\n高\n低\n\n\n\n资本资产定价模型（此后便称为CAPM，因为我们的经济学家爱用字母缩略词），其证明过程可以简要概括为：倘若投资者因承担非系统风险便获得了额外收益（风险溢价），那么结果就是，由具有大量非系统风险的股票构成的多样化投资组合，较由具有较少非系统风险的股票构成的风险水平相同的投资组合，会带来更大收益。投资者会争相抓住这个能够获取更高收益的机会，推高股价竞购非系统风险大的股票，同时抛售β值相等、非系统风险更小的股票。这一过程将会持续下去，一直到具有相同β值的股票的预期收益相等、投资者再也不能因承担非系统风险而获得任何风险溢价时为止。其他任何结果都将与有效市场的存在不相符。\n如果无风险利率为 10%，市场组合的预期收益率为 15%，每增加一个单位的 β，模型给出的预期收益率便提高 5 个百分点。\n表 9-2　用 1 美元本金构造不同 β 的组合\n\n\n\n目标 β\n无风险资产（美元）\n市场组合（美元）\n预期收益率\n\n\n\n\n0\n1.00\n0.00\n10%\n\n\n0.5\n0.50\n0.50\n12.5%\n\n\n1\n0.00\n1.00\n15%\n\n\n1.5\n−0.50\n1.50\n17.5%\n\n\n\n最后一行假定可以按 10% 的利率借入 0.50 美元，连同本金一起投入市场组合。\n\n\n\n图 9-2　资本资产定价模型中的证券市场线\n\n\n\n9.2.1 实证检验\n目前β当作一种方法，拿来评价投资组合经理的业绩。如果实现的收益率超过了根据投资组合β值预测的收益率，投资组合经理便被认为创造了超额收益（正阿尔法）。市场上有大量资金寻找可以带来最大阿尔法的投资组合经理。对于市场如何运行，任何人都可以提出自己的理论。资本资产定价模型不过是众多理论当中的一个罢了。真正重要的问题是，它管用吗？\n在1992年公布的一份研究报告中，尤金·法玛(Eugene Fama)和肯尼斯·弗伦奇(Kenneth French)根据1963～1990年的β值，将所有有交易的股票进行了十分位划分。第一个十分位包含β值最低的10％股票，第十个十分位包含β值最高的10％股票。如图 9-3所示，研究结果令人吃惊，在这些十分位投资组合收益率与其β值之间，实质上不存在任何关系。我在共同基金的投资组合收益率与其β值之间的关系上，也发现了相似的结果。在股票或投资组合收益率与其风险测量值β之间，确实不存在什么关系。\n\n\n\n图 9-3　法玛和弗伦奇研究中十组股票的 β 与月均收益率\n\n\n因为法玛和弗伦奇的研究涵盖了近30年的时间，涉及范围非常广泛，所以他们下结论认为，收益与β之间的关系本质上是非常淡薄的。β这一资本资产定价模型中至关重要的分析工具，在把握风险与收益的关系上，并不是一个有用的测量工具。\n首先，风险本身就很重要。因此，用来测量相对波动性的β，至少还是抓住了我们通常所认为的风险的某些方面。再者，通过对过去的数据进行统计分析获得的投资组合β值，在预测未来相对波动性方面，确实表现相当不错。\n其次，正如加州大学洛杉矶分校的理查德·罗尔(Richard Roll)所言，我们必须牢记在心，测量β要想获得精确值是十分困难的（实际上可能无法办到）。标普500指数并不是“市场”。整个股票市场还包括成千上万只其他美国股票，也包括更多外国股票。而且，整个市场中还有债券、房地产、大宗商品以及其他各种资产，比如包括我们每个人都拥有的最为重要的一种资产—由教育、工作和人生经验构筑的人力资本。你用不同的方法衡量“市场”，决定了你可能得到很不一样的β值。明尼苏达大学两位经济学家拉维·乔根纳森(Lavi Jagannathan)和王震宇(Zhenyu Wang)发现，如果市场指数（我们通过它来测量β值）被重新界定成包括人力资本，并且β被允许随经济周期性波动而变动，那么对资本资产定价模型以及β作为收益预测工具的支持就非常强了。\n\n\n\n图 9-4　现代投资组合理论的缩写 MPT，念快了听起来像 empty（空的）",
+    "crumbs": [
+      "第三篇 现代投资理论与组合构建",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>风险、收益与资产定价</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-risk-and-return.html#apt-理论",
+    "href": "chapters/09-risk-and-return.html#apt-理论",
+    "title": "9  风险、收益与资产定价",
+    "section": "9.3 APT 理论",
+    "text": "9.3 APT 理论\n斯蒂芬·罗斯(Stephen Ross)是风险测量领域的先驱之一，他发展了一套关于资本市场定价的理论，该理论被称为套利定价理论(APT)。\n但是，对特定股票和投资组合来说，影响其风险的系统性因素过于复杂，β的测量值可能无法对这些因素加以反映—股价变动往往与市场变动或多或少有所偏离。因为任何特定的股票指数都不能完全代表市场整体，所以这种偏离尤其会发生。因此，β可能无法反映若干重要的影响风险的系统性因素。\n这再一次说明了在股票收益与经济变量之间存在着重要的系统性关系，而单靠简单的β来测量，经济变量可能无法充分反映出来。\n以上几个系统风险变量对证券收益的影响，已用统计方法加以检验，检验显示影响或多或少是存在的。除了运用传统的β测量法之外，还可以运用若干系统风险变量如对国民收入、利率、通货膨胀率变动的敏感性对风险进行测量，可以比资本资产定价模型更好地解释不同证券之间的收益差异。当然，资本资产定价模型中β测量法遇到的问题，有一些也让套利定价风险测量法深受困扰。",
+    "crumbs": [
+      "第三篇 现代投资理论与组合构建",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>风险、收益与资产定价</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-risk-and-return.html#法玛-弗伦奇三因素模型",
+    "href": "chapters/09-risk-and-return.html#法玛-弗伦奇三因素模型",
+    "title": "9  风险、收益与资产定价",
+    "section": "9.4 法玛-弗伦奇三因素模型",
+    "text": "9.4 法玛-弗伦奇三因素模型\n尤金·法玛和肯尼斯·弗伦奇为了思考风险问题，提出一个类似套利定价理论的三因素模型（见表 9-3）。他们除了使用β之外，还使用两个因素来描述风险。这两个因素源自他们所做的实证工作，那些实证工作显示收益与公司规模（以市值衡量）相关，也与市净率相关。法玛和弗伦奇认为，相对而言，规模较小的公司更有风险。一个可能的解释是，这类公司在经济衰退期间要撑持下去，会更加不易，因而对于GDP的波动，可能会有更多系统风险。法玛和弗伦奇还认为，市净率低的股票在某种程度上会有“财务困难”。\n表 9-3　法玛–弗伦奇三因素模型\n\n\n\n因素\n原书采用的衡量指标\n\n\n\n\n市场\n相对于市场组合的 β\n\n\n规模\n公司股票总市值\n\n\n价值\n市净率，即股票市值与账面价值之比\n\n\n\n法玛-弗伦奇三因素模型产生了一组范围更广的因素，可用来解释不同股票之间的收益差异，或许还可用来构建投资策略。例如，持续存在利润的盈利能力强的公司，往往在未来是经营成功的公司。与“盈利能力”因素相关联的，是所谓的“公司品质”因素，包括盈利稳定、经营杠杆率和财务杠杆率很低。尽管盈利能力和公司品质都不能视为衡量风险的标准，但这两个因素均能有力地预测阶段性股票收益。另一个非常有用的因素是股价运行势能，即价格表现相对较强的股票继续产生良好收益的趋势。虽然有人还建议加入其他一些因素，但是，几乎所有多样化投资组合的收益差异，都可以用以上描述的因素加以解释。现在，多因素分析模型已被广泛使用，以衡量投资表现和设计“聪明的β”投资组合，对此我们将在第11章进行讨论。",
+    "crumbs": [
+      "第三篇 现代投资理论与组合构建",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>风险、收益与资产定价</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-risk-and-return.html#小结",
+    "href": "chapters/09-risk-and-return.html#小结",
+    "title": "9  风险、收益与资产定价",
+    "section": "9.5 小结",
+    "text": "9.5 小结\n股票市场看来是一个有效系统，可以非常迅速地根据新信息进行调整。无论是研究股价过去走势的技术分析，还是研究单个公司和宏观经济前景这些基本信息的基本面分析，似乎都不能产生持久收益。如此看来，要获得更高长期投资收益，唯一出路就是承担更多风险。\n遗憾的是，并不存在完美的风险测量方法。资本资产定价模型采用的β测量法，从表面上看挺不错，是一种简单且容易理解的测量市场敏感度的方法。但很可惜，β也有缺陷。在20世纪各个长期时段里，β与收益率之间的关系实际上和资本资产定价模型理论上所显示的并不相符。而且，单只股票的β值在长时间里也不稳定，对据以测量β值的市场指数非常敏感。\n我在此已给出理由说明，任何单一测量方法都不太可能充分恰当地捕捉各种系统风险因素对单只股票和投资组合产生的影响。股票收益对整个股票市场的波动、对利率和通货膨胀率的变动、对国民收入的变动，毫无疑问还有对其他经济因素如汇率的波动，都很可能会非常敏感。一些证据显示，市净率较低、公司规模较小的股票会带来更高收益。其他因素，如盈利能力和股价趋势，看上去也会发挥一定作用。神奇而完美的风险测量方法依然不为我们所掌握。",
     "crumbs": [
       "第三篇 现代投资理论与组合构建",
       "<span class='chapter-number'>9</span>  <span class='chapter-title'>风险、收益与资产定价</span>"
@@ -153,7 +495,40 @@
     "href": "chapters/10-behavioral-finance.html",
     "title": "10  行为金融学",
     "section": "",
-    "text": "本章读书笔记待整理。",
+    "text": "10.1 个人投资者的不理性行为\n到现在为止，我们已阐述了有关股票市场的理论和技术，这些理论和技术都建立在投资者行为完全理性这一前提之上。根据这些理论和技术，投资者做决策时，目标是实现财富最大化，他们只受风险承担能力的约束。总体而言，投资者会对股票的现值进行合理估计，因而他们的买卖行为确保了股价可以公允地反映股票的未来前景。\n非也！一批新派金融学家如此宣称。21世纪初的几年间，这些行为金融学家开始崭露头角。他们认为很多（甚至是多数）股市投资者的行为根本谈不上完全理性。\n行为金融学家认为市场价格很不准确。而且，人们的行为与理性在一些方面存在着系统性偏离；投资者的非理性交易往往是相互关联的。行为金融学进一步断言可以量化这样的非理性行为，或对这样的非理性行为进行分类。大致说来，有四种因素使非理性的市场行为得以存在，这些因素是：过度自信、判断偏差、羊群效应、损失厌恶。\n信奉有效市场假说的人认为这些因素造成的扭曲行为会被套利交易者的行为抵消。“套利”这个术语已扩展应用到这样的情形：两只很相似的股票以不同的估值进行交易，或者如果两家公司计划中的并购交易获准通过，一只股票预期将以更高的价格来交换另一只股票。从最不严格的意义上说，“套利”这个术语是用来描述买入看上去“价值低估”的股票，卖出价格已涨得“太高”的股票。在这样的买卖过程中，辛勤操作的套利交易者可以抹平非理性的股价波动，从而创造出有效定价的市场。\n然而，行为金融学家则认为存在着大量阻止有效套利的障碍。我们无法指望套利行为会使价格与理性估值保持一致。股票价格可能严重偏离有效市场假说所预期的价格。\n本书第一部分极为清楚地表明，投资者总会有不理性的时候。然而，行为金融学认为，非理性行为是持续不断的，并非阵发性的。\n丹尼尔·卡尼曼指出，这种过度自信的倾向在投资者中表现得尤为强烈。与其他多数人群比起来，投资者往往更会夸大自己的技能和技巧，否认机会和运气的作用。他们会高估自己的知识水平，低估有关风险，夸大自己控制局面的能力。",
+    "crumbs": [
+      "第三篇 现代投资理论与组合构建",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>行为金融学</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-behavioral-finance.html#个人投资者的不理性行为",
+    "href": "chapters/10-behavioral-finance.html#个人投资者的不理性行为",
+    "title": "10  行为金融学",
+    "section": "",
+    "text": "10.1.1 过度自信\n一般而言，男性表现出的过度自信比女性多得多，尤其在涉及钱财管理上的高超技能时，更是如此。\n首先最重要的是，很多个人投资者错误地确信自己能够战胜市场。结果，他们会过度投机，过度交易。两位行为金融学家特伦斯·奥迪恩(Terrance Odean)和布莱德·巴布尔(Brad Barber)，研究了取自一家大型佣金折扣经纪券商在很长一段时间内的个人交易账户。他们发现，个人投资者交易越多，投资表现越差。而且，男性投资者比女性投资者交易频繁得多，投资结果也相应地更加糟糕。\n人们倾向于将好的结果归因于自己的能力，而辩解说不好的结果由不寻常的外部事件造成。两三件成功的趣闻逸事，总是比一般的经历更能让我们动心。事后聪明会使过度自信更加膨胀，并让幻觉潜滋暗长，以为这个世界比其实际好预测得多。即使是那些贩卖毫无价值的理财建议的人，也可能认为自己提出的建议非常好。《福布斯》杂志的出版商史蒂夫·福布斯(Steve Forbes)对此了解得更为透彻，他曾引用过一条建议。这条建议是他尚在祖父膝下玩耍时祖父送给他的：“贩卖建议比接受建议赚的钱多得多。”\n\nIt’s far more profitable to sell advice than to take it.\n\n因此，在对令人兴奋的公司进行增长预测时表现出来的过度乐观，可能是行为金融学家认为增长型股票往往表现逊于价值型股票的一个原因。\n\n\n10.1.2 判断偏差\n拉里·斯韦德罗(Larry Swedroe)在他撰写的《非理性时代的理性投资》(Rational Investing in Irrational Times)一书中举了个极好的例子，说明连续好运或连续不顺出现的次数远远多于人们的想象。\n撇开股市长期向上的趋势不谈，连续出现股票收益过高的情形并不会持久，这之后的未来收益一般而言会走低。均值回归总是存在。同样道理，金融万有引力定律也会反向起作用。至少对股市总体来说，跌下去的终究会涨回来。然而在各个时代，人们典型的普遍看法却是认为异乎寻常的好行情总会更好，非同一般的糟糕行情总会更加糟糕。\n正是这种控制错觉，可能引导投资者看见实际上根本不存在的趋势，或者使其相信能够发现某个能预测未来股价的股价运行模式。实际上，尽管有人不辞辛苦，从股价数据中梳理出某种形式的可预测规律，但从一个时期到另一个时期，股价走势却非常接近于随机漫步，未来的股价变动与过去的股价变动之间实质上并不相关。\n\n\n10.1.3 羊群效应\n研究表明，一般说来，群体做出的决策往往比个体更好。如果更多信息可以共享，各种不同观点都被考虑到，那么群体进行的有根有据的讨论会优化决策过程。\n在群体行为研究中，有个被广泛认可的现象，就是“群体思维”的存在。群体中的个体有时会相互影响，从而更加相信某个不正确的观点“实际上”是正确的。毋庸置疑，2000年初，对互联网盈利前景所做的过度乐观以致疯狂的群体预测，以及对新经济股票的误定价，都是病态群体行为的佐证。\n阿希推测实验对象即使明知自己的答案不正确，社会压力也会迫使他们选错直线。换句话说，他人的意见看上去真的改变了实验对象对自己所见事物的看法。由此看来，他人的错误真的会影响一个人对外部世界的感知。\n经济史学家查尔斯·金德尔伯格(Charles Kindleberger)说过：“没什么比看到朋友发财更能打破自己心境、扰乱自己判断的了。”畅销书《非理性繁荣》的作者罗伯特·希勒指出，疯狂的过程会以“正反馈环”的形式进行自我升级。最初的股价上涨鼓动更多人买入股票，这使股票收益水涨船高，从而诱使越来越多的人参与进来。这种现象也是一种“庞氏骗局”，我在第4章描述与互联网泡沫有关的内容时提到过。最终，“庞氏骗局”因再也找不到更傻的傻瓜而宣告终结。\n行为金融学告诉我们的最重要的教训之一便是，个人投资者千万要避免被群体行为冲昏头脑。\n\n\n10.1.4 损失厌恶\n卡尼曼和特沃斯基后来对众多不同对象实施这一实验，他们不断变换赌赢收益的数字，以测试赌赢收益达到多少，才会使人们愿意接受这个赌局。他们发现赌赢收益得在250美元左右。请注意，若赌赢收益定为250美元左右，赌局的收益期望值便是75美元，因此参加这样的赌局就非常有利。\n卡尼曼和特沃斯基下结论认为，损失令人厌恶的程度2.5倍于等值收益让人希望拥有的程度。换言之，损失1美元的痛苦是获得1美元快乐的2.5倍。100美元的财富变动，对多数资产殷实的人来说几乎注意不到，即便如此，人们还是表现出了极端的损失厌恶。在后面的内容中，我们将看到损失厌恶如何让很多投资者犯下了代价高昂的错误。\n然而，有意思的是，这两位心理学家发现，个人在面临损失确定的局面时，极有可能放手一搏。思考下面两个选项：(1)确定损失750美元。(2)有75％的可能损失1000美元，25％的可能不会遭遇任何损失。注意，两个选项的期望值完全相同，也就是说，都有750美元的损失。但是，几乎90％的实验对象选择了第二个选项，准备赌一把。面对确定的损失时，人们似乎表现出了追求风险的行为。\n卡尼曼和特沃斯基还发现了一个与此有关且非常重要的“框定效应”(framing effect)。以不同方式给决策者框定选择，可能会导致截然不同的结果。\n请注意，选择A和A以及选择B和B全都等值。但是，第二次框定后的问题，是从人们遭遇死亡风险的角度进行描述的。当问题以如此方式被框定时，超过75％的实验对象选择了方案B*。这既证明了“框定效应”的存在，又证明了人们在损失值域内追求风险的偏好。当医生面临为癌症病人做出治疗方案选择的决策时，如果问题以存活概率而非死亡概率的方式陈述，医生往往会做出不同的选择。\n\n\n10.1.5 自豪与悔恨\n行为金融学家还强调，自豪与悔恨之类的情绪也是影响投资者行为的重要因素。投资者甚至对于自己，也很难承认在股市做了什么不好的决策。如果必须向朋友或配偶承认，悔恨的感觉可能会因此放大。然而，投资者通常会很得意地告诉他人，自己做了什么成功的投资，获得了很大收益。\n很多投资者可能会觉得，自己若坚守正在赔钱的仓位，最终总会把亏的钱赚回来，这样便可以免去悔恨。投资者往往会抱着亏钱的仓位不放，卖掉正在赚钱的仓位，这种倾向的背后可能就有自豪与悔恨的情绪。巴布尔和奥迪恩对一家大型折扣经纪券商10000名客户的交易记录做了研究，他们发现明显存在一种“处置效应”(disposition effect)。投资者中有一个处理股票的明显倾向：卖掉赚钱的股票，而抱牢赔钱的股票不卖。卖掉已上涨的股票，会使投资者实现利润，也使他们建立自豪感。如果抛售赔钱的股票，他们会受到损失，产生悔恨的痛苦情绪。\n这种不愿接受损失的心理，根据理性投资理论显然不是最优选择，从常理角度看也非常愚蠢。卖掉赚钱的股票（有税收优势的退休金账户除外），必然涉及缴纳资本利得税；卖掉损失已成现实的股票会减少在其他已实现收益上的应交税款，或者可获得一定限额的税款抵扣。\n在住宅房地产市场似乎也能清楚地看到这种不愿接受损失的现象。房价上涨时，房屋销量上升，房屋往往会很快以报卖价或更高的价钱卖出去。然而，在房价下跌期间，房屋销量下滑，个人房主长时间在市场上压着房子不愿脱手，报卖价高于市价很多。对损失的极端厌恶，有助于解释房屋卖主为何不愿以亏损价将自己的房产卖掉。",
+    "crumbs": [
+      "第三篇 现代投资理论与组合构建",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>行为金融学</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-behavioral-finance.html#套利限制limits-to-arbitrage",
+    "href": "chapters/10-behavioral-finance.html#套利限制limits-to-arbitrage",
+    "title": "10  行为金融学",
+    "section": "10.2 套利限制（Limits to Arbitrage）",
+    "text": "10.2 套利限制（Limits to Arbitrage）\n尤其是在社交媒体时代，既然非理性投资者造成的偏差不会相互抵消，反而经常相互强化，如何才能让股票有效定价呢？有效市场假说的信奉者照本宣科地声称，即使很多个人投资者不理性，“套利交易”也总会让市场有效。像对冲基金经理之类的套利交易者，应该会建立起抵消作用的头寸，比如卖空定价过高的股票，买入定价过低的股票，结果，由非理性投资者造成的任何误定价，都会迅速得以矫正。理性交易者应该会抵消非理性交易者带来的影响。因而，一些行为金融学家驳斥市场有效的理由，便建立在第二个重要基础之上：这样的套利交易会受到严重约束。行为金融学家认为，市场上存在着一些重要的限制性因素，会阻止异常价格得到修正[插图]。\n但是，这种套利风险极大。假设“定价过高”的那只股票公告了一些不同寻常的消息，比如此前未曾预计到的一次重大石油罢工。或者假设“定价公允”的那只股票遭受某个意外挫折，比如一处深海油井爆炸，引发其股价下跌。想象得出，套利交易者可能两头受损。先前卖空的股票价格可能上涨，而多头仓位的股票价格可能下跌。\n市场保持非理性的时间有时会比套利交易者保持偿付能力的时间更长。当套利交易者受到信贷约束的时候，更是如此。\n在卖空定价过高的股票并买入定价过低的股票这种游戏中，全球对冲基金是再自然不过的玩家，它们有着数万亿美元的资金可供投资。你可能以为这些对冲基金会认识到网络股的价格难以为继，因而会利用误定价做空来从中渔利。马库斯·布伦纳梅尔(Markus Brunnermeier)和斯蒂芬·内格尔(Stefan Nagel)进行了一项研究，仔细考察了对冲基金在1998～2000年的表现，希望发现这些基金是否抑制了最受追捧的投机性股票的价格疯涨。\n研究结果出人意料。在网络股泡沫期间，像对冲基金这样成熟老到的投机者并不是一股矫正力量。它们没有狙击泡沫，而是骑上泡沫乘风破浪，实际上助长了泡沫的膨胀。自1998年至2000年初，对冲基金始终是网络股的净买入者。它们的操作策略反映了它们持有的信念，即认为缺乏经验的投资者蔓延的热情和跟风行为会使误定价更加严重。对冲基金在这期间玩的游戏，就是早先在凯恩斯所描述的著名报纸选美比赛中讲到的游戏。虽然一只卖价30美元的股票可能仅“值”15美元，但是，如果一些更傻的傻瓜愿意在将来某个时候为这只股票支付60美元，那么按30美元买入就很合算。\n行为金融学家用来说明市场价格可能无效的最佳例证之一是，两只完全相同的股票交易价格却不完全相同。人们认为荷兰皇家石油与壳牌运输是“连体孪生”公司。1907年，这两家公司同意结成联盟，将联盟60％的税后利润分给荷兰皇家石油，40％的税后利润分给壳牌运输。在有效市场中，荷兰皇家石油的市场价值应该总是壳牌运输的1.5倍。实际上，一直以来，荷兰皇家石油股价对壳牌运输股价的溢价常常是20％。在有效市场中，相同的现金流应该以相等的估值进行交易。",
+    "crumbs": [
+      "第三篇 现代投资理论与组合构建",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>行为金融学</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-behavioral-finance.html#经验教训",
+    "href": "chapters/10-behavioral-finance.html#经验教训",
+    "title": "10  行为金融学",
+    "section": "10.3 经验教训",
+    "text": "10.3 经验教训\n有一个古老的谚语与玩扑克牌有关，说的是：如果你在牌桌边落座，辨不出谁是容易上当受骗的傻瓜，那就起身离开牌桌，因为你就是那个傻瓜。关于投资者心理的这些真知灼见，可以帮助我们免做那个易受愚弄欺骗的替死鬼。\n查尔斯·埃利斯(Charles Ellis)长期观察股市，写了一本《赢得输家的游戏》。他根据自己观察到的情况说在业余网球比赛中，多数得分并不是非凭你这一方打得如何聪明、如何有技巧获得，而是靠你的对手那一方失误得来。投资中的道理也是如此。埃利斯提出多数投资者采用错误的股市投资策略，不接受他在本书中推荐的依据指数买入持有的消极被动策略，从而让自己打败了自己。从多数投资者的行为方式看，投资股市对他们来说变成了永远只赔不赚的游戏。\n任何投资，只要变成人们广泛热议的话题，都可能对你的财富造成特别的危害。20世纪80年代早期的黄金投资如此；20世纪80年代后期的日本房地产和股市投资如此；20世纪90年代后期与网络有关的股票投资如此；21世纪头十年加利福尼亚州、内华达州和佛罗里达州的公寓楼投资，以及2021年的比特币、游戏驿站和AMC娱乐也如此。\n无一例外，在一个时段最热门的股票或基金，在接下来的时段都是表现最差的。而且，正如在极度狂热的时段，跟风行为会诱使投资者甘愿冒着越来越大的风险进行投资。\n我们已看到，人们赚到钱固然十分开心，但承受损失会让他们痛苦得多。因此，有一点非常矛盾，投资者为了避免损失而承担的风险，可能比为实现等额收益而承担的风险更大。而且，为了避免损失变成现实，为了避免必须承认自己投资失败的局面，投资者可能会避免卖掉价格下跌的股票或基金。然而，投资者一般来说会心甘情愿地扔掉赚钱的股票，因为这可以让他们享受行事正确带来的成功感。\n在市场崩盘期间，尤其是如果你此时有理由相信公司的经营仍然非常成功，握牢手中下跌的股票是明智的选择。如果你将股票卖掉而市场随后回升，你会心生双倍的懊悔。但是，抱住像安然和世通这样的赔钱股票不放，原因只是你错误地相信如果不卖就没有遭受损失，那就不是明智的做法。“账面损失”与已实现的损失一样，都是实实在在的。决定不卖与决定以现价买入同样的股票，其意义完全相同。\n要提防新股，我的建议是：你不应该以最初的发行价买入IPO股票，并且，在这些股票以比发行价更高的价格开始交易之后，你也不应该买入。从过往的历史看，买入IPO股票都不合算。通过衡量所有IPO股票发行5年之后的表现，研究者发现这类股票的收益率与股市整体比较起来，大约每年低4个百分点。IPO股票上市交易之后，大约6个月便开始表现不佳。一般而言，这6个月被设定为“锁定期”，在此期间，内部人不得向公众抛售股票。一旦此限制解除，股票的价格常会剧烈下跌。\n对个人投资者来说，投资的结果甚至更糟。真正质地好的IPO股票，你永远也没有可能以最初的发行价买到手。IPO热门股都被大型机构投资者或承销商最好的富有客户抢购走了。如果你的经纪人打电话，说你可以买到IPO股票，你可以肯定这只新股质地很差。经纪券商只有在不能把股票卖给大机构和最好的个人客户时，才会给你机会以初始发行价买入股票。因此，系统性的结果总是你只能买到最差的新股。我很清楚，也许除了赌赛马或在拉斯维加斯赌博之外，没有哪一种策略比买入新股更可能危及你的财富了。\n另外要记住：永远不要相信一时狂热的人说的任何话。不要相信万无一失的策略。从长期角度看，我赞成20世纪早期传奇投资家伯纳德·巴鲁克的观点，他说：“只有骗子才可能实现择机出入股市。”20世纪后期的传奇投资家约翰·博格也说：“我不知道有什么人能始终如一地做到这一点（择机进出市场）。”\n在很长的时间跨度中，美国股市大约平均产生了超过9％的年收益率，但其间伴随着大幅波动，包括在有些年份，投资者的本金损失多达40％。唯一能保护你的，是要认识到：任何东西若看上去太好、不真实，那毫无疑问就是不真实。",
     "crumbs": [
       "第三篇 现代投资理论与组合构建",
       "<span class='chapter-number'>10</span>  <span class='chapter-title'>行为金融学</span>"
@@ -162,12 +537,45 @@
   {
     "objectID": "chapters/11-portfolio-construction.html",
     "href": "chapters/11-portfolio-construction.html",
-    "title": "11  智能贝塔、风险平价与 ESG 投资",
+    "title": "11  构建投资组合的新方法",
     "section": "",
-    "text": "本章读书笔记待整理。",
+    "text": "11.1 Smart Beta（因子倾斜）\n随着21世纪第二个十年接近尾声，越来越多的投资者开始怀疑传统选股方法能否产生一个投资组合，该投资组合优于成本低廉、税收有优势、以大型指数为基准的指数基金。数千亿美元的投资资金开始由主动管理型共同基金转向被动管理型指数基金。但是，有一类新型投资组合经理认为，要战胜市场，无须成为会挑选股票的人。你可以管理相对被动（换股率低）的投资组合，以便更可靠地实现良好的投资成果，而不会承担额外风险。\n有三种新型投资策略，分别是聪明的β、风险平价和ESG投资。由于带有能够改善投资组合表现的隐含承诺，这三种策略已吸引数千亿美元投入其中。本章要问：聪明的β果真聪明吗？风险平价是否风险太大？ESG基金通过为人类行善，在投资上能做到有善果吗？",
     "crumbs": [
       "第三篇 现代投资理论与组合构建",
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>智能贝塔、风险平价与 ESG 投资</span>"
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>构建投资组合的新方法</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-portfolio-construction.html#smart-beta因子倾斜",
+    "href": "chapters/11-portfolio-construction.html#smart-beta因子倾斜",
+    "title": "11  构建投资组合的新方法",
+    "section": "",
+    "text": "11.1.1 核心逻辑与评估工具\n传统宽基指数（比如跟踪全美股票的指数）遵循的是市值加权：公司越大、股价越高，在组合里占得越重。但如果市场偶尔出现定价偏差，市值加权会不会自动超配那些已经被炒贵的股票？\nSmart Beta 改用估值、规模、动量、波动率等指标来重新分配权重，多因子思路做成规则化产品，按某些特征给股票倾斜权重（书中叫“口味 / tilts”），再用夏普比率（单位波动率换来的超额收益）来评判值不值得多偏这一步。目的在于使用相对被动的以规则为依据的投资策略，但承担的风险不高于低成本的整体股市指数基金。\n在评估投资组合向任一方向倾斜或向多个方向倾斜的有利作用时，我们会运用一个通常被学者和从业者使用的统计数字。这一统计数字被称为夏普比率，由威廉·夏普首创(William Sharpe)，他是资本资产定价模型的开发者之一。我们知道，投资者渴望高回报（高收益）和低风险（低波动性）。夏普比率将这两个因素融于一个统计数字之中。在夏普比率公式中，分子是投资策略带来的收益率，或者按照更常见的说法，是超过无风险利率（通常指3个月期美国国债利率）的超额收益率。分母是投资策略的风险或波动性，由收益率标准差（即随着时间推移收益率产生的波动）来衡量。如果策略A产生10％的额外收益率，波动率为20％，而策略B产生同样的收益率，波动率为30％，我们便可以说，策略A会受人偏爱，因为该策略具有更高的夏普比率，即每单位风险收益率更高。\n采用“聪明的β”策略的投资经理会让我们相信，纯粹的指数化投资，即每家公司在投资组合中的权重由该公司总市值来确定，并不是一个最优策略。投资者可以找到一个更好的风险收益平衡（即更高的夏普比率）。窍门在于，让投资组合向某个方向倾斜（或者说让投资组合具有某方面特色），譬如向“价值型股票”或“增长型股票”倾斜、向市值大或市值小的股票倾斜、向相对趋势强或弱的股票倾斜。\n还有建议做其他类型倾斜或体现其他特色的，包括“公司品质高”（含销售额稳定、盈利增长稳定、杠杆率低之类的特点）、盈利能力强、股价波动性低、股价呈上升趋势，以及股票流动性好。正如良好的厨艺会将数种食物特色融合，有些“聪明的β”投资组合会将两种或两种以上的特色混合在一起使用。因此，除了将刚刚提及的特色中的数种混合在一起之外，还有将“价值型”和“小市值”混合在一起的策略。\n“聪明的β”投资策略与第9章讨论的多因素分析模型有关。的确，这一策略常被称作基于不同因素进行的投资(factor-based investing)。如果我们假定资本资产定价模型的β不能完全衡量风险，那么上述所列投资组合的投资倾斜或投资特色便可以被视为额外的风险因素。例如，通过将投资组合向市值较小的公司倾斜，投资者便是在赌市值较小公司的风险溢价能够带来收益的增加。在此，“聪明的β”策略被解释为一种通过承担额外风险而增加收益的投资策略。\n\n\n11.1.2 四大典型因子与历史表现\n\n11.1.2.1 价值\n我挑选股票所秉持的原则之一，就是寻找有良好增长前景的股票，而且股票的这种前景尚未被市场发现，因此该股票具有相当低的市盈率。这种投资方法常被描述为“以合理价格购买增长型股票”(growth at a reasonable price, GARP)。\n我一再提醒投资者，要注意防范风靡一时的高市盈率股票中存在的风险。盈利增长尤其难以预测，因此持有低市盈率股票会好得多。如果增长得以实现，那么盈利和市盈率将可能双双上升，从而给投资者带来双重益处。购买高市盈率股票，其盈利增长未能实现，会让投资者遭受双重打击。盈利和市盈率将双双下跌。\n历史证据表明，由低市盈率股票构成的投资组合（以及由低市净率、低市现率和/或低市销率股票构成的投资组合），即便用资本资产定价模型测量的风险进行调整，也会产生高于市场平均水平的收益。\n市盈率和市净率之所以低，可能说明了风险因素已在股价中表现出来。处在某种程度财务困境中的公司，其股票交易价格相对于其盈利和账面净值可能会较低。\n价值这一因素的标准测量值被称为HML—市净率最高的30％的股票收益率减去市净率最低的30％的股票收益率。1927～2020年，持有价值型股票可获得的年风险溢价是4.0％。还有一个测量价值溢价的方法，是计算夏普比率。自1927年以来，价值因素（由HML衡量）产生了0.34的夏普比率—对于和前面讨论的β市场因素近乎一样高的风险率，这是一个很可观的回报。\n\n\n11.1.2.2 规模\n从长期来看，小型公司的股票，较大型公司的股票，往往会使投资者产生更多收益。这是研究调查者发现的又一个收益率可预测模式。\n小市值股票可能比市值更大的股票风险更高，理应为投资者带来更高收益率。因此，市值规模是一个应以额外收益而非定价无效性补偿的风险因素。\n\n\n11.1.2.3 动量\n在股价变化之中，似乎存在着某些股价运行模式。在短时间持有股票期间，有一些证据表明股市中存在着趋势。股价出现上涨，紧随其后的上涨可能性要稍大于下跌。在较长时间的持有期间，看上去存在均值回归的现象。经过为期数月或数年的大幅上涨之后，随之而来的常常是剧烈反转。\n已有人提出两个可能存在的原因，解释为何股价运行中存在着趋势：第一个原因建立在行为金融学的思考之上；第二个原因是市场对新信息反应迟缓。罗伯特·希勒是行为金融学领域主要研究者之一，他于2000年强调说，心理反馈机制使得股价被赋予了一定程度的趋势，在市场热情极为高涨期间，尤其如此。个人投资者看到股票价格正在上涨，便在一种“从众追涨效应”(bandwagon effect)的影响下，被吸引过来进了场。第二种解释基于这样的观点：当新消息出现时，投资者未立即调整自己的预期，尤其是关于公司盈利的消息超过（或未达到）自己的预期时。盈利出现积极的意外消息之后，股票收益率常常异常走高，股票价格看上去在对盈利信息逐渐做出反应。\n\n\n\n11.1.3 实践中的混合基金\n多因素基金的长期业绩记录一直显示多因素基金有前途。因为它们一直能得益于因素之间较低或负相关的系数，其中有些基金一直能够带来一定程度的收益提升，其夏普比率非常接近大型股市指数。然而，矛盾的是，在截至2022年的十年间，多因素基金的表现甚至劣于单一因素基金（见表11-3）。这些基金在税收优势上也可能稍逊一筹，因为在执行投资策略时会涉及调整所持股票，产生应税资本利得。\n即使在这些基金获得超额收益或者更为有利的夏普比率的时段，超额收益和夏普比率也应解读为承担一组不同风险所带来的回报。对投资者而言，“聪明的β”投资组合可能并不代表一种更好的“捕鼠夹子”。投资者应该警惕，不要让自己被风险更大的“捕鼠夹子”给夹住了。",
+    "crumbs": [
+      "第三篇 现代投资理论与组合构建",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>构建投资组合的新方法</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-portfolio-construction.html#risk-parity风险平价",
+    "href": "chapters/11-portfolio-construction.html#risk-parity风险平价",
+    "title": "11  构建投资组合的新方法",
+    "section": "11.2 Risk Parity（风险平价）",
+    "text": "11.2 Risk Parity（风险平价）\n\n投资策略必须“基于证据”，必须经受他人热烈辩论和批评的检验，书中这样的观点无可辩驳。\n桥水公司最大的成功之一，是开发了“风险平价”投资技术。风险平价技术赖以存在的基于证据的原则是，相对安全的资产所提供的收益常常高于其风险水平所要求的收益，而风险更高的资产相对定价过高，回报低于其应有水平。因此，为了提高风险和收益，投资者可以给低风险资产加杠杆，用借入的资金购买低风险资产来提升收益。\n股市和赛马场的回报有一个引人注目的相似之处：人们往往会对风险高而收益可能奇高的投资投入过多资金。非常安全的股票所提供的收益，看起来会高于其风险所必然要求的收益。",
+    "crumbs": [
+      "第三篇 现代投资理论与组合构建",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>构建投资组合的新方法</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-portfolio-construction.html#esg投资",
+    "href": "chapters/11-portfolio-construction.html#esg投资",
+    "title": "11  构建投资组合的新方法",
+    "section": "11.3 ESG投资",
+    "text": "11.3 ESG投资\n\n没有任何令人信服的研究表明，ESG投资会提供一贯胜出一筹的长期投资收益。\nESG基金管理人声称会提高你的收益之时，更大的可能是，其更高的管理费会得到补充。\n萨姆·亚当斯(Sam Adams)和拉里·斯韦德罗，对ESG投资收益做过最为全面的调查。他们发现，虽然不同的研究得出显著不同的结论，但有毫不含糊的证据表明，可持续发展型投资会提升长期投资收益。他们表示，短期和长期投资之间的收益差距可以解释为何出现不同的实证结果。符合ESG理念的投资需求增长，可以造成股价上升，从而能提升可持续发展型基金的投资收益。不过话又说回来，所谓的“绿色环保”股会在更高市盈率和更低长期必要收益率水平的价位上进行交易。因此，任何短期收益的实现，均以损失长期收益为代价。那些希望进行可持续发展型投资的投资者，应当有合理预期，包括接受更低的长期收益。\n显然，投资者中存在着一种强烈需求，即确保其投资与其伦理原则相一致。除了实现财务目标，还有潜在的来自投资的情感收益。人们想要将其投资策略与社会价值观保持一致。如果人们在提高投资收益的同时，又能推动其投资的公司改善社会效益，那么这毫无疑问会有利于人们意愿的实现。但是，那些在广告中宣传自己既能帮你拯救世界，同时又能提高你的投资收益的以大型指数为基础的投资产品，并没有兑现承诺。\n而且，不要误以为，绿色环保型投资会产生打败市场的收益。善果是不易获得的。",
+    "crumbs": [
+      "第三篇 现代投资理论与组合构建",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>构建投资组合的新方法</span>"
     ]
   },
   {
@@ -175,7 +583,7 @@
     "href": "chapters/12-investment-fitness.html",
     "title": "12  个人投资的基础知识",
     "section": "",
-    "text": "本章读书笔记待整理。",
+    "text": "In investing money, the amount of interest you want should depend on whether you want to eat well or sleep well.\n— J. Kenfield Morley, Some Things I Believe\n\n\n即便是不相信证券市场高度有效的投资者也能从中受益。\n不过，要是你明智的话，你只会在进行了周密的准备之后，才开始迈开步子随机漫步。股票价格固然会随机变动，可你却不应当随意行动。\n生活的严酷真相是，驱动资产增长的最重要因素是你会储蓄多少钱，而储蓄需要严格要求自己、约束自己。没有定期的储蓄计划，你投资的钱赚5％、10％，甚至15％，都不重要。要实现财务安全，你所能做的最为重要的事就是开始定期储蓄，而且要尽早着手储蓄。要过上舒适的退休生活，唯一可靠的办法就是慢慢地、稳稳当当地积累储蓄金。然而，很少有人会按照这一基本规则行事，一般美国家庭的储蓄都严重不足。\n要相信时间的力量\n缓慢（但确定）致富的秘密在于复利会创造奇迹。\n如果你想得到快速致富的投资策略，那这本书不适合你。提供一朝暴富的投资策略，留给那些招摇撞骗的江湖术士去做吧。要是相信他们，你只会快速致穷。要致富，你得慢慢来，而且现在就得行动起来。\n有两大类人寿保险产品可供人们选择：一类是高保费保单，这类保单将保险和投资账户结合在一起；另一类是低保费的定期保险，这类保险只提供死亡理赔，不积累现金价值。\n这种类型的保单还是对销售保单、收取高额销售费用的保险代理人最为有利。\n对多数人而言，我更支持他们采用“自助”的方法：购买定期保险以获得保障；高保费保单与定期保险之间的保费差额，可投资于一个延期缴税的退休金计划。\n不过届时，主要风险不是你过早去世，而是你活得太长，超过了你的资产所能供养你的时间。通过购买定期保险，并把你自己储蓄的钱用来投资，你将会更加有效地增加能供养你的资产。\n要货比三家，寻找对你最为有利的保险费率。要利用电话报价服务或者互联网确保找到最划算的费率。比如说，你可以上term4sale的网站去看看，输入你的邮政编码之后，就能看到很多不同价格的备选保单。你不必使用保险代理人，从保险代理人处购买的保单会贵得多，因为保险公司需要收取额外的保费，以支付保险代理人的销售佣金。通过“自助”，你可以达成一笔好得多的购买保险的交易。\n递延可变年金(deferred variable annuitiy)本质上是一种具有保险功能的投资产品（典型的可变年金是一种共同基金）。就保险功能而言，这种合同约定，如果你死亡，并且你所投资产的价值已降到你当初投入的金额以下，保险公司将全额退回你的投资。\n要实现财务安全，请记住高于一切的规矩：保持简单。避免购买任何综合性的金融产品，也要避开那些极力想把这类产品推销给你的如饥似渴的代理人。\n小额储蓄者该何去何从呢？有几种短期投资工具很可能有助于提供最佳收益率，尽管在利率很低时，没有任何很好的投资可供选择。\n货币市场共同基金(money-market mutual fund)是满足投资者“停泊”现金储备需求的最佳投资工具。\n银行定期存单甚至比货币市场共同基金还要安全，通常会提供较高的收益率，并且对那些至少可以将流动资金锁定6个月的投资者来说，也是一种极好的投资工具。\n对多数人而言，如果投资是为了获得退休保障，那就没有任何理由为这些投资的收益支付税款。\n确定清晰的投资目标是整个投资过程中不可或缺的一部分\n从一开始，你就必须确定你愿意承受何种程度的风险，哪些种类的投资工具最适合你的税收等级。证券市场好比一个大餐馆，里面有各种菜肴，适合不同的口味和需要。就像没有任何一种食品能成为所有人的最爱，同样没有任何一种投资工具对所有投资者而言都是最好的。\n每个投资者都必须在自己吃得好与睡得香之间找到自己愿意接受的平衡点。如何确定这种平衡点，全由你自己掌握。要想实现高投资回报，只能以承担高风险为代价。找到你的睡眠点，是你必须采取的最重要的投资步骤之一。\n无论钱会发生什么样的变化，好地方的好房子总能保值。只要世界人口继续增长，购买房地产就可以作为最可依赖的对付通货膨胀的防范手段。\n你应当认识到，与股市相比，房地产市场没那么有效。在股市中，每只股票都有数以百计很懂行的机构投资者在研究其价值；而在房地产市场，只有屈指可数的几个可能购房的人会评估某一特定房产的价值，因此，单个房产的定价并非总是恰如其分。\n在通货膨胀率加速上升的时期，房地产的收益率看上去比股票的收益率更高，但在通货紧缩时期，房地产的表现便比不上股票。总而言之，事实已证明，房地产是一种很好的投资工具，既能提供丰厚的回报，又能极好地防范通货膨胀。\n事实证明，债券是让投资实现多样化的极好的投资品，因为从1980年一直到2021年，债券与股票之间的相关性一直很低或者为负。\n很多投资顾问因此都建议持有由高收益债券构成的多样化程度很高的投资组合，他们认为这是明智的投资选择。\n那么，思虑周全的投资者该怎么办呢？这个问题的答案在某种程度上取决于你承担很大的投资风险时，夜间的睡眠状况如何。由高收益债券或垃圾债券构成的投资组合，不适合失眠症患者。即使投资分散了，这些投资中也蕴涵着很大的风险。此外，对于那些把债券利息作为主要收入来源的投资者，这样的组合也不适合。当然，对于未将所持资产进行充分多样化的投资者来说，这样的组合也同样不适合。不过，至少从历史数据来看，垃圾债券提供的总收益溢价，足以补偿实际发生过的违约风险。\n但是，在你的投资组合中，或许黄金还可以承担一定的角色。来自黄金的收益与来自非实物资产的收益之间的相关性往往非常小。因此，即使少量持有黄金（比如说，占投资组合的5％）对投资者降低投资组合的整体波动性也会有所帮助。而且，万一通货膨胀卷土重来，黄金可能会产生不错的收益。但是，就审慎投资而言，黄金最多只能作为增加投资组合多样性的一种工具，只能发挥有限的作用。\n我可以肯定地说，你从希望卖掉钻石的人那儿接听到的电话会大大超过想买钻石的人打来的电话。\n我认为如果你因喜欢什么东西而购买它，那无可厚非—人们确实有些离奇的品位，但我的建议是：你应该因为喜爱那些东西才去买，不要因你期待它们会增值而去买。别忘了赝品和仿品随处可见。一个由藏品构成的投资组合常常还需要很多保险费用，需要无穷无尽的维护费用—你一直在花钱，而不是在收获股利或利息。要想通过收藏挣钱，你还需要有非常独特的见解和品位。在我看来，认为自己在收藏利润的人实际上多数是在收藏麻烦。\n还有一个投资工具近来很流行，叫作商品期货合约。你不但可以购买黄金，还可以购买交割各种商品的合约，这些商品有粮食、金属，也有外汇。商品期货市场风云变幻，行情变化很快，专业投资者有时可能会获得巨大收益，但对有些涉入其中的人来说，他们都不知道自己在干什么，可能轻易就会遭受重大损失。我给非专业投资者的建议是：不要逆势而为。\n我也建议投资者不要考虑对冲基金、私募股权基金和风险投资基金。这些类型的基金可能是基金经理赚大钱的工具，因为他们会把大量的管理费和20％的利润提成揣进自己的腰包，但个人投资者通常是难以从中获利的。这些类型基金的平均业绩非常令人失望。没错，最好的基金确实做得不错，但除非你是机构投资者，已确立了明显的优待地位，否则，能投资最佳基金的机会，实事求是地说是零。别想这些奇异的东西了—它们不属于你。\n如果你觉得对冲基金有诱惑力，动了心想投资其中，那么要记得沃伦·巴菲特设下的那个有名的赌局。2007年底，巴菲特向应赌者提供100万美元的赌局：“我敢打赌，你挑选不出五只一揽子对冲基金，其业绩表现会在接下来十年胜过标普500股票指数。”赢家可以选择自己最喜爱的慈善机构接收赌赢的钱。对冲基金Protege Partners公司接受挑战，挑选了五只投资于对冲基金投资组合的基金。到2017年最后一天结束时，标普500指数基金每年获得7.1％的收益率，而一揽子对冲基金的年收益率为2.2％。\n最后，我会避开加密货币、非同质化代币，以及其他已吸引社交媒体注意的东西。这些东西都是为赌博者而存在的。它们不属于为退休生活管理资金的投资组合。\n要记住购买共同基金时成本很重要。收取费用最低的基金往往会给投资者带来最好的净收益率。共同基金业就是这样一种行当，在此，你得到的实际上是你未付出的。当然，典型的低成本基金是指数基金，这类基金在税收方面往往也是有吸引力的。\n关于投资，有很多你无法控制的因素。股市和债市是涨是跌，你都无能为力。但你可以控制你的投资成本。而且，你可以组织好自己的投资以便让税收最小化。在设计明智的投资策略时，控制自己所能控制的因素应该起到核心作用。\n因为我认为股票应该是构成多数投资组合的“转角基石”。尽\n因此，在每一个投资类别中，你都应该持有多种具体品种；尽管股票应该成为你的投资组合的一个重要部分，但股票不应该是唯一的投资工具。\n无论投资目标是什么，聪明的投资者都会进行多样化安排的。\n没有必然成功的通向财富之路，亦无轻易可行的坦途。要实现高收益，只有承担高风险（或许还得接受较低的投资流动性）。\n不过，你能承担的风险水平，还会显著地受到这样几个因素的影响：你的年龄以及你的非投资性收入的来源和可靠程度。第14章“生命周期投资指南”将更加清晰地告诉你如何确定股票、债券、房地产以及短期投资在你的投资组合中所占的比例。最后一章将呈现几种具体的股市投资策略，这些策略能使业余投资者获得与最为成熟老到的专业投资者一样好，甚至更好的投资业绩。",
     "crumbs": [
       "第四篇 投资者的实践指南",
       "<span class='chapter-number'>12</span>  <span class='chapter-title'>个人投资的基础知识</span>"
@@ -186,7 +594,7 @@
     "href": "chapters/13-projecting-returns.html",
     "title": "13  股票与债券的收益及其预测",
     "section": "",
-    "text": "本章读书笔记待整理。",
+    "text": "No man who is correctly informed as to the past will be disposed to take a morose or desponding view of the present.\n— Thomas B. Macaulay, History of England\n\n\n正确了解过去的人往往不会对现在持有悲观的看法。\n在阅读完本章内容之后，你虽然还是不能预测下个月或来年的市场走势—无人能做到这一点\n尽管股票和债券的价格水平是决定财富净值的最重要的因素，其波动毫无疑问不在你的控制范围之内，但是，我提供的总体分析方法可以为你效劳，帮助你切合实际地预测长期收益率，使你的投资计划适应自己的理财需要。\n，“折现”这一概念反映的是这样一种事实：明天收到的1美元，不如今天在手的1美元价值大。\n股利流（或者公司通过股票回购返还给股东的资金）的折现值，可以运用下面这个非常简单的计算长期收益率的公式得出。这个计算公式不但适用于计算个股的长期收益率，也适用于计算市场整体的长期收益率。\n从更短时期的角度看，比如1年甚至几年，在决定收益率时，还有一个因素也起到了至关重要的作用。这个因素就是估值关系的变化，具体说来，就是股价对股利的倍数或股价对盈利的倍数（市盈率）的变化（股价对股利的倍数，其增加或减少往往与使用更普遍的市盈率同向变动）。\n股价对股利的倍数和市盈率也会受利率水平的影响。当利率水平低的时候，为了与债券争夺投资者手中的储蓄，股票往往以低股利收益率和高市盈率出售；当利率水平高的时候，为了更具竞争力，股票收益率会上升，股票往往会以低市盈率出售。1968～1982年，股票收益率远远低于长期平均水平，每年大约只有5.5％。在这一时期开始的时候，股票以3％的股利收益率出售，盈利和股利增长率每年为6％，这一增长率比长期平均水平略高一点。倘若市盈率（以及股利收益率）保持不变，那么每年6％的股利增长率转换成6％的资本增值率，股票本可以产生9％的年收益率。但实际上，股利增长率的大幅上升（市盈率大幅下降），使年均收益率降低了3.5％左右。\n很多分析师质疑，现在股利是否还像过去那样，在决定股票收益率时具有相关性。他们指出，上市公司现在日益倾向于通过股票回购而非增加股利的方式，将增长的盈利分配给股东。对于这种公司行为，有人给出了两种观点：一种认为出于服务股东的目的，另一种认为出于使管理层得利的目的。\n所以，为股东利益着想的公司管理层会更愿意回购股票，而非增加股利。\n原则上，股票应该是对付通货膨胀的防范工具，通货膨胀率的上升应该不会让股票持有者受到损失。至少从理论上说，如果通货膨胀率上升一个百分点，所有东西的价格，包括工厂、设备、存货的价值，也应该上涨一个百分点。最终，盈利和股利的增长率也应该随通货膨胀率的上升而上升。因此，即使所有的要求收益率都随通货膨胀率上升，股利收益率（或市盈率）也不会被要求有所改变。之所以如此，是因为盈利和股利的预期增长率应该会与预期通货膨胀率一同上升。\n我把时代3称为精神焕发的时代，婴儿潮时期出生的人老成持重了，和平占据了支配地位，无通货膨胀的经济繁荣闪亮登场。对于股票和债券投资者来说，这是一个黄金时代，他们收获了前所未有的丰厚利润。我把时代4称为感到幻灭的时代，在这个时代里，新千年的巨大期许并未在股票收益中体现出来。但是，这个时代的确为进入21世纪20年代股票收益增长创造了条件。\n后来人们广泛使用的衰退与萧条两个概念，其区别是由哈里·杜鲁门总统当时说的一句话界定的，他说：“你失去工作的时候是衰退，我失去工作的时候才叫萧条。”股\n不但在这一时期开始的时候利率被人为压低，而且当利率被允许上浮时，债券持有人又遭受了资本损失。",
     "crumbs": [
       "第四篇 投资者的实践指南",
       "<span class='chapter-number'>13</span>  <span class='chapter-title'>股票与债券的收益及其预测</span>"
@@ -197,7 +605,7 @@
     "href": "chapters/14-life-cycle-investing.html",
     "title": "14  生命周期投资与资产配置",
     "section": "",
-    "text": "本章读书笔记待整理。",
+    "text": "There are two times in a man’s life when he should not speculate: when he can’t afford it, and when he can.\n— Mark Twain, Following the Equator\n\n\n一把钥匙开一把锁，一个琴键定一个音。一个人必须根据其生命周期的不同阶段来制定不同的投资策略。\n在一生的不同年龄段，你做出的最为重要的投资决策，可能是如何平衡资产类别，也就是说如何确定股票、债券、房地产、货币市场证券等资产类别在投资组合中的权重。\n罗杰·伊博森将毕生精力用于测量各种不同投资组合带来的收益，据他研究，在投资者获得的总收益中，有90％以上的收益取决于选择什么样的资产类别，以及这些资产类别在投资组合中所占比例。由投资者选择哪些具体股票或共同基金所决定的投资收益，不到总收益的10％。\n投资股票和债券的风险，取决于持有投资品的期限长短；投资者持有期限越长，投资收益的波动性便会越小。\n定期等额平均成本投资法虽有争议，但可以作为降低股票和债券投资风险的一个有用方法。\n必须将你对风险所持有的态度与你承担风险的能力区分开来。你承担得起的风险取决于你的总体财务状况，包括你的收入类型和收入来源，但不包括投资性收入。\n你的“定力”，也就是你坚守投资的时间长短，在你为做出投资决策而实际承担的风险中起着至关重要的作用。\n投资股票的风险也可能随着持有时间延长而降低吗？答案是肯定的，但有条件。如果你采用长期持有同时将股利用于再投资的计划，并且无论市场涨跌，都坚持执行这一计划（即前面一些章节中讨论的买入持有策略），你便可以消除股票投资中很大一部分风险（但并非全部风险）。\n正是因为存在这一基本事实，从生命周期角度思考投资才显得如此重要。你能够坚守投资品的时段越长，股票在你的投资组合中占有的份额应当越高。一般说来，只有当你能够在相对较长的时段内持有股票，你才有理由确信你能获得股票可以提供的高收益率[插图]。\n定期等额平均成本投资法不过就是在长期里按相同的间隔期，比如每个月或每个季度，将固定金额的资金用于投资，比如购买共同基金份额。定期把等额资金投资于股票，可以减少（但无法避免）股票投资的风险，因为这可以确保你不会在股票价格暂时过高时买入整个股票组合。\n在第一种市场情形下\n在第二种情形下\n定期等额平均成本投资法并非消除股票投资风险的万全之策。像在2008年这样的时候，你的401(k)储蓄投资计划，不会因为使用了此种投资方法就可以避免出现价值暴跌，因为哪种计划也不能保护你免受惩罚性大熊市的影响。而且，即使在最暗无天日的时候，你也必须要有现金，也要有信心去继续做定期投资。无论财经消息多么吓人，也不管乐观情绪的迹象多么难以看到，你都不要中断这种投资方法的“自动导航”功能。因为你若中断了，便会丧失一种好处，这种好处就是在市场急剧下跌，基金份额以很低的价格抛售时，你至少可以买入一些份额。定期等额平均成本投资法会让你捡到便宜，因为你的基金份额的平均价格会低于你购买时的均价。为何如此？因为在份额价格低时，你会买到更多的份额，而在份额价格高时，你买到的份额数量便会较少。\n如果有可能，要保留一小笔储备金（先投资于货币基金）；若市场急剧下跌，便可以用这笔资金趁机额外买入一些基金份额。我这样说，压根儿不是在建议你预测市场变化。不过，在市场暴跌之后，通常是买入的好时机。就像希望和贪婪的心态有时可以通过自我反馈而产生投机性泡沫一样，悲观和绝望的情绪也会导致市场恐慌。最严重的市场恐慌与最病态的投机性暴涨一样，都是没有根据的。就股市整体而言，牛顿万有引力定律一直以来总是以相反的方式演绎着：下跌后必然会涨回来（虽然这未必适用于个股）。\n我们都希望有个小精灵能可靠地告诉我们如何“低买高卖”，而对资产权重进行系统性调整的策略，不啻拥有一个那样可信的精灵。\n在你的投资组合中，永远不要承担与你的主要收入来源相同的风险。\n始终要铭记在心：某一特定需要必须由专门用以满足这一需要的特定资产来提供资金。\n我建议的总体投资指南需要做出最大个体调整的方面，与个人对风险所持有的态度相关。正是出于这个原因，成功地制订理财计划与其说是科学，不如说是艺术。总体投资指南极为有用，可以帮助个人确定在不同类别资产中，应该部署多大比例的资金。但是，所推荐的资产配置是否能真正为你发挥作用，关键还在于你在夜晚是否能安然入睡。\n在展示资产配置指南之前，还需了解最后一条一般准则。倘若眼下你根本没有任何资产可以配置，你该怎么办呢？许许多多财力有限的人都认为，攒下一笔数目可观的退休储蓄金是不可能做到的。不要悲观绝望。实际情况是，只要你持之以恒地每周储蓄固定数额的钱，比如通过“薪资储蓄计划”或401(k)计划，你迟早能积累起一大笔钱。\n在利率超低时期，应增加债券替代品的份额。\n年届55岁时，投资者应该考虑如何逐渐向退休过渡，并开始将投资组合转向收入导向型配置。投资组合中债券所占比例增加；所持股票更趋保守，更多地关注带来多少收入，更少地着眼增长性。\n就多数人而言，我建议投资者构建投资组合时，应使用涵盖范围广泛的整体股市指数基金，而不要选择个股。我这样建议是出于两个理由。首先，多数人都没有足够多的资本进行适当的多样化投资。其次，我注意到多数较年轻的人没有多少资产，他们得靠逐月投资渐渐积累起投资组合。这样一来，共同基金便成了非常好的选择。随着你的资产增加，你应该增持一只美国股市基金，同时增持一只包含快速发展的新兴经济体股票的整体国际股票（指数）基金。你不一定要购买我建议的指数基金，但一定要确保你购买的共同基金都是真正“以资产净值出售”的低成本基金。\n至于你持有的债券投资，生命周期投资指南推荐你使用应税债券和债券替代品。\n有些工作可做的人更会感觉到自身的价值，更会感觉到与外界还一直保持着联系，同时也会更加健康。实际上，我倒是建议每个人都尽量推迟退休，并且推迟到足龄才开始领取社会保障福利金，以使今后每年领取的福利金达到最多。只有对于那些健康状况很差因而预期寿命很短的个人，我才会建议他们在能开始领取福利金的最早年龄便开始领取。\n第一，你可以将自己的退休储蓄金全部或部分年金化。第二，你可以继续持有自己的投资组合，同时确定一个提用资金的比例，这一比例既能为舒适的退休生活提供保障，又能使你活着时储蓄不够用的风险最小化。\n科幻小说作家西奥多·斯特金(Theodore Sturgeon)创造了斯特金定律，这条定律说：“你所听到或读到的一切东西，有95％都是毫无用处的垃圾。”这条定律无疑也道出了投资世界的真实情形，不过，我由衷地相信你在本书中读到的内容属于另外的5％。\n我给出的看法是：至少将部分储蓄投入年金。这通常很有意义。要确保你不会活得比你的收入能供养你的时间更长，这是唯一无风险的办法。一些信誉卓著的公司会提供低成本无销售佣金的年金。\n根据“3.5％解决方案”，你每年花费的钱不应该超过你已积攒下来的资产总值的3.5％。按照这一比例消费，即使你活到100岁，你也不太可能把钱全花光。",
     "crumbs": [
       "第四篇 投资者的实践指南",
       "<span class='chapter-number'>14</span>  <span class='chapter-title'>生命周期投资与资产配置</span>"
@@ -208,7 +616,7 @@
     "href": "chapters/15-investment-strategies.html",
     "title": "15  指数基金、选股与专业投资管理",
     "section": "",
-    "text": "本章读书笔记待整理。",
+    "text": "Annual income twenty pounds, annual expenditure nineteen six, result happiness.\nAnnual income twenty pounds, annual expenditure twenty pounds ought and six, result misery.\n— Charles Dickens, David Copperfield\n\n对于多数投资者，尤其是那些更喜欢采用简单的低风险方法解决投资问题的投资者，我建议他们屈从于市场智慧，使用涉及国内和国际股市的指数基金构建整个投资组合。\n\nI can’t offer anything spectacular,but I do know that often even a 1 percent increase in the yield on your assets can mean the difference between misery and happiness.\nBut if you would like to take some extra money you can afford to risk and if you enjoy the game of picking stocks, I’ve provided a series of rules to help tilt the odds of success a bit more in your favor.\nuying closed-end investment company shares at a discount from the value of the shares held by the fund.\nThe logic behind this strategy is the logic of the efficient-market hypothesis. But even if markets were not efficient,indexing would still be a very useful investment strategy. Since all the stocks in the market must be owned by someone, it follows that all the investors in the market will earn, on average, the market return. The index fund achieves the market return with minimal expenses.\nMoreover, the index fund is always fully invested. You should not believe the active manager who claims that her fund will move into cash at the correct times. We have seen that market timing does not work.\nsecond, there appears to be no effective way to find such skill before it has been demonstrated. As I indicated in chapter 7, the best-performing funds in one period of time are not the best performers in the next period.\nStock trading among institutional investors is like an isometric exercise: lots of energy is expended, but between one investment manager and another it all balances out, and the trading costs the managers incur detract from performance.Like greyhounds at the dog track, professional money managers seem destined to lose their race with the mechanical rabbit. Small wonder that many institutional investors have put substantial portions of their assets into index funds.\nBroad diversification rules out extraordinary losses relative to the whole market. It also, by definition, rules out extraordinary gains.\nAlthough the smaller stocks were riskier than the major blue chips, the point is that a well-diversified portfolio of small companies is likely to produce enhanced returns. For this reason, I favor investing in an index that contains a much broader representation of U.S. companies,including large numbers of the small dynamic companies that are likely to be in early stages of their growth cycles.\nA number of funds are now based on these broader indexes and go by the name Total Stock Market Portfolio. Total stock market index funds have consistently provided higher returns than the average equity mutual-fund manager.\nEmerging markets other than China tend to have younger populations than the developed world.\nWe have pointed out that cyclically adjusted P/E ratios (CAPEs) tend to have predictable power in forecasting longer-run equity returns in developed markets. The relationship also holds in emerging markets. Emerging market CAPEs were less than half the level in the United States in 2022. Future long-run returns have tended to be generous when stocks could be bought at those valuations.\nI agree with John Bogle, founder of the Vanguard Group:“Investors cut their own throats when they trade ETFs.” If you are tempted, follow the practice of Little Miss Muffet and run far away from the spiders and their siblings.\nFor those who insist on playing the game themselves, the Do-It-Yourself Step may be appealing.\nYou should be an avid reader of the financial pages of daily newspapers,particularly the New York Times and the Wall Street Journal.Weeklies such as Barron’s should be on your “must-read”list as well. Business magazines such as Bloomberg Businessweek, Fortune, and Forbes are also valuable for gaining exposure to investment ideas. The major investment advisory services are good, too. You should, for example, try to have access to Standard & Poor’s Outlook, the Value Line Investment Survey, and Morningstar. Finally, a wealth of information, including security analysts’ recommendations,is available on the Internet.\nFor those of you incurably smitten with the speculative bug,who insist on picking individual stocks in an attempt to beat the market, I offered four rules. The odds are really stacked against you, but you may just get lucky and win big. I also am very skeptical that you can find investment managers who have some talent for finding those rare $100 bills lying around in the marketplace. Never forget that past records are far from reliable guides to future performance.\nInvesting is a bit like lovemaking. Ultimately, it is really an art requiring a certain talent and the presence of a mysterious force called luck. Indeed, luck may be 99 percent responsible for the success of the very few people who have beaten the averages. “Although men flatter themselves with their great actions,” La Rochefoucauld wrote, “they are not so often the result of great design as of chance.”\nThe game of investing is like lovemaking in another important respect, too. It’s much too much fun to give up. If you have the talent to recognize stocks that have good value, and the art to recognize a story that will catch the fancy of others, it’s a great feeling to see the market vindicate you.\nAt the very least, I hope this book makes the game all the more enjoyable.\nThe first decade of the new millennium was one of the most challenging times for investors. Even a broadly diversified total stock market fund devoted solely to U.S. stocks lost money.But even in this horrible decade, following the timeless lessons I have espoused would have produced satisfactory results.",
     "crumbs": [
       "第四篇 投资者的实践指南",
       "<span class='chapter-number'>15</span>  <span class='chapter-title'>指数基金、选股与专业投资管理</span>"

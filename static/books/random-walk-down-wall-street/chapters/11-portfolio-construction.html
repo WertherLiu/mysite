@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>11&nbsp; 智能贝塔、风险平价与 ESG 投资 – 漫步华尔街</title>
+<title>11&nbsp; 构建投资组合的新方法 – 漫步华尔街</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -90,7 +90,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="展开或折叠侧边栏导航" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/08-modern-portfolio-theory.html">第三篇 现代投资理论与组合构建</a></li><li class="breadcrumb-item"><a href="../chapters/11-portfolio-construction.html"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">智能贝塔、风险平价与 ESG 投资</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/08-modern-portfolio-theory.html">第三篇 现代投资理论与组合构建</a></li><li class="breadcrumb-item"><a href="../chapters/11-portfolio-construction.html"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">构建投资组合的新方法</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="搜索" onclick="window.quartoOpenSearch();">
@@ -206,7 +206,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/11-portfolio-construction.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">智能贝塔、风险平价与 ESG 投资</span></span></a>
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">构建投资组合的新方法</span></span></a>
   </div>
 </li>
       </ul>
@@ -248,15 +248,23 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">目录</h2>
+   
+  <ul class="collapse">
+  <li><a href="#smart-beta因子倾斜" id="toc-smart-beta因子倾斜" class="nav-link active" data-scroll-target="#smart-beta因子倾斜"><span class="header-section-number">11.1</span> Smart Beta（因子倾斜）</a></li>
+  <li><a href="#risk-parity风险平价" id="toc-risk-parity风险平价" class="nav-link" data-scroll-target="#risk-parity风险平价"><span class="header-section-number">11.2</span> Risk Parity（风险平价）</a></li>
+  <li><a href="#esg投资" id="toc-esg投资" class="nav-link" data-scroll-target="#esg投资"><span class="header-section-number">11.3</span> ESG投资</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/08-modern-portfolio-theory.html">第三篇 现代投资理论与组合构建</a></li><li class="breadcrumb-item"><a href="../chapters/11-portfolio-construction.html"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">智能贝塔、风险平价与 ESG 投资</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/08-modern-portfolio-theory.html">第三篇 现代投资理论与组合构建</a></li><li class="breadcrumb-item"><a href="../chapters/11-portfolio-construction.html"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">构建投资组合的新方法</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">智能贝塔、风险平价与 ESG 投资</span></h1>
+<h1 class="title"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">构建投资组合的新方法</span></h1>
 </div>
 
 
@@ -273,9 +281,70 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><em>本章读书笔记待整理。</em></p>
+<blockquote class="blockquote">
+<p>Results? Why, man, I have gotten a lot of results. I know several thousand things that won’t work.</p>
+<p><span class="epigraph-source">— Thomas A. Edison</span></p>
+</blockquote>
+<p>随着21世纪第二个十年接近尾声，越来越多的投资者开始怀疑传统选股方法能否产生一个投资组合，该投资组合优于成本低廉、税收有优势、以大型指数为基准的指数基金。数千亿美元的投资资金开始由主动管理型共同基金转向被动管理型指数基金。但是，有一类新型投资组合经理认为，要战胜市场，无须成为会挑选股票的人。你可以管理相对被动（换股率低）的投资组合，以便更可靠地实现良好的投资成果，而不会承担额外风险。</p>
+<p>有三种新型投资策略，分别是聪明的β、风险平价和ESG投资。由于带有能够改善投资组合表现的隐含承诺，这三种策略已吸引数千亿美元投入其中。本章要问：聪明的β果真聪明吗？风险平价是否风险太大？ESG基金通过为人类行善，在投资上能做到有善果吗？</p>
+<section id="smart-beta因子倾斜" class="level2" data-number="11.1">
+<h2 data-number="11.1" class="anchored" data-anchor-id="smart-beta因子倾斜"><span class="header-section-number">11.1</span> Smart Beta（因子倾斜）</h2>
+<section id="核心逻辑与评估工具" class="level3" data-number="11.1.1">
+<h3 data-number="11.1.1" class="anchored" data-anchor-id="核心逻辑与评估工具"><span class="header-section-number">11.1.1</span> 核心逻辑与评估工具</h3>
+<p>传统宽基指数（比如跟踪全美股票的指数）遵循的是<strong>市值加权</strong>：公司越大、股价越高，在组合里占得越重。但如果市场偶尔出现定价偏差，市值加权会不会自动超配那些已经被炒贵的股票？</p>
+<p>Smart Beta 改用估值、规模、动量、波动率等指标来重新分配权重，多因子思路做成规则化产品，按某些特征给股票倾斜权重（书中叫“口味 / tilts”），再用<strong>夏普比率</strong>（单位波动率换来的超额收益）来评判值不值得多偏这一步。目的在于使用相对被动的以规则为依据的投资策略，但承担的风险不高于低成本的整体股市指数基金。</p>
+<p>在评估投资组合向任一方向倾斜或向多个方向倾斜的有利作用时，我们会运用一个通常被学者和从业者使用的统计数字。这一统计数字被称为夏普比率，由威廉·夏普首创(William Sharpe)，他是资本资产定价模型的开发者之一。我们知道，投资者渴望高回报（高收益）和低风险（低波动性）。夏普比率将这两个因素融于一个统计数字之中。在夏普比率公式中，分子是投资策略带来的收益率，或者按照更常见的说法，是超过无风险利率（通常指3个月期美国国债利率）的超额收益率。分母是投资策略的风险或波动性，由收益率标准差（即随着时间推移收益率产生的波动）来衡量。如果策略A产生10％的额外收益率，波动率为20％，而策略B产生同样的收益率，波动率为30％，我们便可以说，策略A会受人偏爱，因为该策略具有更高的夏普比率，即每单位风险收益率更高。</p>
+<p>采用“聪明的β”策略的投资经理会让我们相信，纯粹的指数化投资，即每家公司在投资组合中的权重由该公司总市值来确定，并不是一个最优策略。投资者可以找到一个更好的风险收益平衡（即更高的夏普比率）。窍门在于，让投资组合向某个方向倾斜（或者说让投资组合具有某方面特色），譬如向“价值型股票”或“增长型股票”倾斜、向市值大或市值小的股票倾斜、向相对趋势强或弱的股票倾斜。</p>
+<p>还有建议做其他类型倾斜或体现其他特色的，包括“公司品质高”（含销售额稳定、盈利增长稳定、杠杆率低之类的特点）、盈利能力强、股价波动性低、股价呈上升趋势，以及股票流动性好。正如良好的厨艺会将数种食物特色融合，有些“聪明的β”投资组合会将两种或两种以上的特色混合在一起使用。因此，除了将刚刚提及的特色中的数种混合在一起之外，还有将“价值型”和“小市值”混合在一起的策略。</p>
+<p>“聪明的β”投资策略与第9章讨论的多因素分析模型有关。的确，这一策略常被称作基于不同因素进行的投资(factor-based investing)。如果我们假定资本资产定价模型的β不能完全衡量风险，那么上述所列投资组合的投资倾斜或投资特色便可以被视为额外的风险因素。例如，通过将投资组合向市值较小的公司倾斜，投资者便是在赌市值较小公司的风险溢价能够带来收益的增加。在此，“聪明的β”策略被解释为一种通过承担额外风险而增加收益的投资策略。</p>
+</section>
+<section id="四大典型因子与历史表现" class="level3" data-number="11.1.2">
+<h3 data-number="11.1.2" class="anchored" data-anchor-id="四大典型因子与历史表现"><span class="header-section-number">11.1.2</span> 四大典型因子与历史表现</h3>
+<section id="价值" class="level4" data-number="11.1.2.1">
+<h4 data-number="11.1.2.1" class="anchored" data-anchor-id="价值"><span class="header-section-number">11.1.2.1</span> 价值</h4>
+<p>我挑选股票所秉持的原则之一，就是寻找有良好增长前景的股票，而且股票的这种前景尚未被市场发现，因此该股票具有相当低的市盈率。这种投资方法常被描述为“以合理价格购买增长型股票”(growth at a reasonable price, GARP)。</p>
+<p>我一再提醒投资者，要注意防范风靡一时的高市盈率股票中存在的风险。盈利增长尤其难以预测，因此持有低市盈率股票会好得多。如果增长得以实现，那么盈利和市盈率将可能双双上升，从而给投资者带来双重益处。购买高市盈率股票，其盈利增长未能实现，会让投资者遭受双重打击。盈利和市盈率将双双下跌。</p>
+<p>历史证据表明，由低市盈率股票构成的投资组合（以及由低市净率、低市现率和/或低市销率股票构成的投资组合），即便用资本资产定价模型测量的风险进行调整，也会产生高于市场平均水平的收益。</p>
+<p>市盈率和市净率之所以低，可能说明了风险因素已在股价中表现出来。处在某种程度财务困境中的公司，其股票交易价格相对于其盈利和账面净值可能会较低。</p>
+<p>价值这一因素的标准测量值被称为HML—市净率最高的30％的股票收益率减去市净率最低的30％的股票收益率。1927～2020年，持有价值型股票可获得的年风险溢价是4.0％。还有一个测量价值溢价的方法，是计算夏普比率。自1927年以来，价值因素（由HML衡量）产生了0.34的夏普比率—对于和前面讨论的β市场因素近乎一样高的风险率，这是一个很可观的回报。</p>
+</section>
+<section id="规模" class="level4" data-number="11.1.2.2">
+<h4 data-number="11.1.2.2" class="anchored" data-anchor-id="规模"><span class="header-section-number">11.1.2.2</span> 规模</h4>
+<p>从长期来看，小型公司的股票，较大型公司的股票，往往会使投资者产生更多收益。这是研究调查者发现的又一个收益率可预测模式。</p>
+<p>小市值股票可能比市值更大的股票风险更高，理应为投资者带来更高收益率。因此，市值规模是一个应以额外收益而非定价无效性补偿的风险因素。</p>
+</section>
+<section id="动量" class="level4" data-number="11.1.2.3">
+<h4 data-number="11.1.2.3" class="anchored" data-anchor-id="动量"><span class="header-section-number">11.1.2.3</span> 动量</h4>
+<p>在股价变化之中，似乎存在着某些股价运行模式。在短时间持有股票期间，有一些证据表明股市中存在着趋势。股价出现上涨，紧随其后的上涨可能性要稍大于下跌。在较长时间的持有期间，看上去存在均值回归的现象。经过为期数月或数年的大幅上涨之后，随之而来的常常是剧烈反转。</p>
+<p>已有人提出两个可能存在的原因，解释为何股价运行中存在着趋势：第一个原因建立在行为金融学的思考之上；第二个原因是市场对新信息反应迟缓。罗伯特·希勒是行为金融学领域主要研究者之一，他于2000年强调说，心理反馈机制使得股价被赋予了一定程度的趋势，在市场热情极为高涨期间，尤其如此。个人投资者看到股票价格正在上涨，便在一种“从众追涨效应”(bandwagon effect)的影响下，被吸引过来进了场。第二种解释基于这样的观点：当新消息出现时，投资者未立即调整自己的预期，尤其是关于公司盈利的消息超过（或未达到）自己的预期时。盈利出现积极的意外消息之后，股票收益率常常异常走高，股票价格看上去在对盈利信息逐渐做出反应。</p>
+</section>
+</section>
+<section id="实践中的混合基金" class="level3" data-number="11.1.3">
+<h3 data-number="11.1.3" class="anchored" data-anchor-id="实践中的混合基金"><span class="header-section-number">11.1.3</span> 实践中的混合基金</h3>
+<p>多因素基金的长期业绩记录一直显示多因素基金有前途。因为它们一直能得益于因素之间较低或负相关的系数，其中有些基金一直能够带来一定程度的收益提升，其夏普比率非常接近大型股市指数。然而，矛盾的是，在截至2022年的十年间，多因素基金的表现甚至劣于单一因素基金（见表11-3）。这些基金在税收优势上也可能稍逊一筹，因为在执行投资策略时会涉及调整所持股票，产生应税资本利得。</p>
+<p>即使在这些基金获得超额收益或者更为有利的夏普比率的时段，超额收益和夏普比率也应解读为承担一组不同风险所带来的回报。对投资者而言，“聪明的β”投资组合可能并不代表一种更好的“捕鼠夹子”。投资者应该警惕，不要让自己被风险更大的“捕鼠夹子”给夹住了。</p>
+</section>
+</section>
+<section id="risk-parity风险平价" class="level2" data-number="11.2">
+<h2 data-number="11.2" class="anchored" data-anchor-id="risk-parity风险平价"><span class="header-section-number">11.2</span> Risk Parity（风险平价）</h2>
+<ul>
+<li>投资策略必须“基于证据”，必须经受他人热烈辩论和批评的检验，书中这样的观点无可辩驳。</li>
+<li>桥水公司最大的成功之一，是开发了“风险平价”投资技术。风险平价技术赖以存在的基于证据的原则是，相对安全的资产所提供的收益常常高于其风险水平所要求的收益，而风险更高的资产相对定价过高，回报低于其应有水平。因此，为了提高风险和收益，投资者可以给低风险资产加杠杆，用借入的资金购买低风险资产来提升收益。</li>
+<li>股市和赛马场的回报有一个引人注目的相似之处：人们往往会对风险高而收益可能奇高的投资投入过多资金。非常安全的股票所提供的收益，看起来会高于其风险所必然要求的收益。</li>
+</ul>
+</section>
+<section id="esg投资" class="level2" data-number="11.3">
+<h2 data-number="11.3" class="anchored" data-anchor-id="esg投资"><span class="header-section-number">11.3</span> ESG投资</h2>
+<ul>
+<li>没有任何令人信服的研究表明，ESG投资会提供一贯胜出一筹的长期投资收益。</li>
+<li>ESG基金管理人声称会提高你的收益之时，更大的可能是，其更高的管理费会得到补充。</li>
+<li>萨姆·亚当斯(Sam Adams)和拉里·斯韦德罗，对ESG投资收益做过最为全面的调查。他们发现，虽然不同的研究得出显著不同的结论，但有毫不含糊的证据表明，可持续发展型投资会提升长期投资收益。他们表示，短期和长期投资之间的收益差距可以解释为何出现不同的实证结果。符合ESG理念的投资需求增长，可以造成股价上升，从而能提升可持续发展型基金的投资收益。不过话又说回来，所谓的“绿色环保”股会在更高市盈率和更低长期必要收益率水平的价位上进行交易。因此，任何短期收益的实现，均以损失长期收益为代价。那些希望进行可持续发展型投资的投资者，应当有合理预期，包括接受更低的长期收益。</li>
+<li>显然，投资者中存在着一种强烈需求，即确保其投资与其伦理原则相一致。除了实现财务目标，还有潜在的来自投资的情感收益。人们想要将其投资策略与社会价值观保持一致。如果人们在提高投资收益的同时，又能推动其投资的公司改善社会效益，那么这毫无疑问会有利于人们意愿的实现。但是，那些在广告中宣传自己既能帮你拯救世界，同时又能提高你的投资收益的以大型指数为基础的投资产品，并没有兑现承诺。</li>
+<li>而且，不要误以为，绿色环保型投资会产生打败市场的收益。善果是不易获得的。</li>
+</ul>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
